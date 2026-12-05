@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>飛利浦 5000 系列蒸氣滑軌氣炸鍋 7.2L NA547 使用手冊（中文速查）</title>
+<style>
+  :root {
+    --bg: #f5f7fa; --card: #ffffff; --ink: #1c2430; --muted: #5d6775;
+    --accent: #0b5ed7; --accent-soft: #e7f0fc; --line: #dfe4ea;
+    --warn: #b3261e; --warn-soft: #fdecea; --ok: #1e7a4c; --ok-soft: #e6f4ec;
+    --info: #1d5fa8; --info-soft: #e8f0fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #13171c; --card: #1d232a; --ink: #e9edf2; --muted: #a6b0bc;
+      --accent: #5b9dff; --accent-soft: #1b2a40; --line: #313a45;
+      --warn: #ff8a80; --warn-soft: #3d2322; --ok: #7dd3a8; --ok-soft: #1f3329;
+      --info: #8fb8ee; --info-soft: #1d2a3b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.7; font-size: 16px;
+  }
+  header.hero {
+    background: linear-gradient(135deg, #1c2430, #34404f); color: #fff;
+    padding: 28px 20px 22px;
+  }
+  header.hero h1 { margin: 0 0 4px; font-size: 1.5rem; letter-spacing: .02em; }
+  header.hero p { margin: 0; opacity: .85; font-size: .95rem; }
+  header.hero .tag {
+    display: inline-block; background: #0b5ed7; color: #fff; border-radius: 999px;
+    padding: 2px 10px; font-size: .8rem; margin-bottom: 8px;
+  }
+  nav.toc {
+    position: sticky; top: 0; z-index: 10; background: var(--card);
+    border-bottom: 1px solid var(--line); overflow-x: auto; white-space: nowrap;
+    padding: 8px 12px; -webkit-overflow-scrolling: touch;
+  }
+  nav.toc a {
+    display: inline-block; color: var(--ink); text-decoration: none; font-size: .9rem;
+    padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); margin-right: 6px;
+  }
+  nav.toc a:hover { background: var(--accent); color: #fff; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 18px 10px; margin: 16px 0;
+  }
+  h2 { margin: 0 0 10px; font-size: 1.25rem; display: flex; align-items: center; gap: 8px; }
+  h2 .num {
+    background: var(--accent); color: #fff; width: 28px; height: 28px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center; font-size: .9rem; flex: none;
+  }
+  h3 { font-size: 1.05rem; margin: 18px 0 6px; }
+  ol, ul { padding-left: 1.3em; margin: 6px 0 12px; }
+  li { margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: .93rem; }
+  th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); white-space: nowrap; }
+  .table-wrap { overflow-x: auto; }
+  .box { border-radius: 10px; padding: 10px 14px; margin: 10px 0 14px; font-size: .95rem; }
+  .box.warn { background: var(--warn-soft); border-left: 4px solid var(--warn); }
+  .box.tip  { background: var(--ok-soft);   border-left: 4px solid var(--ok); }
+  .box.info { background: var(--info-soft); border-left: 4px solid var(--info); }
+  .box strong:first-child { display: block; margin-bottom: 2px; }
+  kbd {
+    display: inline-block; font-family: inherit; font-size: .85em; font-weight: 600;
+    border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px;
+    padding: 0 6px; background: var(--bg); white-space: nowrap;
+  }
+  kbd.go { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin: 10px 0 14px; }
+  .chip { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: var(--bg); }
+  .chip b { display: block; }
+  .chip small { color: var(--muted); }
+  .muted { color: var(--muted); font-size: .88rem; }
+  .tbc { display: inline-block; background: #fff4d6; color: #7a5300; border-radius: 6px; padding: 0 6px; font-size: .8em; font-weight: 700; white-space: nowrap; }
+  @media (prefers-color-scheme: dark) { .tbc { background: #3d3216; color: #f3d48a; } }
+  footer { text-align: center; color: var(--muted); font-size: .82rem; padding: 10px 16px 40px; }
+  footer a, section a { color: var(--accent); }
+  .quick ol li { margin: 6px 0; }
+  .photo { display: block; width: 100%; max-width: 360px; margin: 6px auto 12px; border-radius: 12px; border: 1px solid var(--line); }
+  /* 面板示意 */
+  .panel {
+    background: #111; color: #eee; border-radius: 0 0 120px 120px / 0 0 60px 60px;
+    padding: 16px 14px 26px; margin: 10px 0 14px; font-size: .74rem; text-align: center;
+    display: grid; grid-template-columns: 1fr 2.6fr 1fr; gap: 10px; align-items: center;
+  }
+  .panel .col { display: grid; gap: 8px; }
+  .panel .k { background: #262626; border-radius: 8px; padding: 6px 4px; line-height: 1.3; }
+  .panel .k b { display: block; color: #fff; font-size: .82rem; }
+  .panel .k span { color: #aaa; font-size: .68rem; }
+  .panel .start { background: #0b5ed7; }
+  .panel .start b, .panel .start span { color: #fff; }
+  .panel .screen { background: #000; border-radius: 50%; aspect-ratio: 1.6 / 1; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 2px dashed #444; padding: 8px; }
+  .panel .digits { color: #f2f2f2; font-family: monospace; font-size: 1.6rem; letter-spacing: .1em; }
+  .panel .ring { color: #9aa4b1; font-size: .66rem; line-height: 1.4; }
+  .panel .modes { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  @media (max-width: 560px) {
+    .panel { grid-template-columns: 1fr; border-radius: 14px; }
+    .panel .col { grid-template-columns: repeat(3, 1fr); }
+    .panel .modes { grid-template-columns: repeat(3, 1fr); }
+  }
+  .m-sf { background: #6a3fb5; } .m-af { background: #c2410c; } .m-st { background: #0e7490; }
+  .mode { display: inline-block; padding: 0 7px; border-radius: 6px; font-size: .8em; font-weight: 700; color: #fff; white-space: nowrap; }
+  /* 食譜卡 */
+  .recipe { border-top: 1px dashed var(--line); padding: 6px 0 4px; margin-top: 14px; scroll-margin-top: 64px; }
+  .recipe h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 8px 0 10px; }
+  .facts div { border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; background: var(--bg); font-size: .9rem; }
+  .facts b { display: block; color: var(--muted); font-size: .78rem; font-weight: 600; }
+  ol.steps li { margin: 5px 0; }
+  .recipe p.tip { background: var(--ok-soft); border-left: 4px solid var(--ok); border-radius: 8px; padding: 6px 12px; font-size: .93rem; }
+  .src { display: inline-block; border-radius: 6px; padding: 0 6px; font-size: .74em; font-weight: 700; white-space: nowrap; }
+  .src.o { background: var(--ok-soft); color: var(--ok); border: 1px solid var(--ok); }
+  .src.s { background: #fff4d6; color: #7a5300; border: 1px solid #e6c46b; }
+  @media (prefers-color-scheme: dark) { .src.s { background: #3d3216; color: #f3d48a; border-color: #7a6326; } }
+  .rlist { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+  .rlist a { text-decoration: none; font-size: .88rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--accent); }
+  .rlist a:hover { background: var(--accent); color: #fff; }
+  tr[id] { scroll-margin-top: 64px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="tag">蒸氣氣炸鍋</span>
+  <h1>飛利浦 5000 系列蒸氣滑軌氣炸鍋 7.2L</h1>
+  <p>型號 NA547（台灣版 NA547/07，通路名「星視界 Plus 蒸氣透視海星氣炸鍋」）・RapidAir Plus・中文速查手冊</p>
+</header>
+
+<nav class="toc">
+  <a href="#quick">⚡ 快速上手</a>
+  <a href="#first">首次使用</a>
+  <a href="#parts">面板與部位</a>
+  <a href="#modes">三種模式</a>
+  <a href="#presets">★ 預設程式</a>
+  <a href="#airfry">氣炸</a>
+  <a href="#steamfry">蒸炸</a>
+  <a href="#steam">蒸氣</a>
+  <a href="#extras">保溫/最愛</a>
+  <a href="#food">料理時間表</a>
+  <a href="#recipes">★ 常用食譜流程</a>
+  <a href="#clean">清潔</a>
+  <a href="#descale">除垢</a>
+  <a href="#trouble">疑難排解</a>
+  <a href="#safety">安全</a>
+  <a href="#buy">耗材</a>
+  <a href="#spec">規格</a>
+  <a href="#sources">來源</a>
+</nav>
+
+<main>
+
+<!-- 速查 -->
+<section id="quick" class="quick">
+  <h2><span class="num">⚡</span>最常用快速上手</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>我要…</th><th>怎麼按</th></tr>
+    <tr><td>開機／關機</td><td>點 <kbd>⏻ 開/關</kbd>（20 分鐘沒按任何鍵會自動關機）</td></tr>
+    <tr><td>一般氣炸（薯條、雞塊、炸物）</td><td>食材放進炸籃 → 推回 → <kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → <kbd>🌡 溫度</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd> → <kbd>🕘 時間</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd> → <kbd class="go">▶❚❚ 開始/暫停</kbd></td></tr>
+    <tr><td>外酥內嫩（雞腿、魚、麵包）</td><td><b>水箱先加純淨水到 MAX 並裝好</b> → <kbd>蒸炸 Steamfry</kbd> → 調溫度、時間 → <kbd class="go">▶❚❚</kbd></td></tr>
+    <tr><td>純蒸（蔬菜、海鮮、水餃、米飯）</td><td>水箱加水 → <kbd>蒸氣 Steam</kbd> → <kbd>🕘 時間</kbd> 調整（<b>溫度固定 100°C，不能調</b>）→ <kbd class="go">▶❚❚</kbd></td></tr>
+    <tr><td>用預設程式</td><td>先選模式（氣炸／蒸炸／蒸氣）→ 點螢幕周圍的食物圖示 → <kbd class="go">▶❚❚</kbd>。<a href="#presets">預設表 →</a></td></tr>
+    <tr><td>常用菜、回烤剩菜</td><td>冷凍薯條、炸雞回烤、披薩、便當、包子、水煮蛋… <a href="#recipes">逐步食譜 →</a></td></tr>
+    <tr><td>中途翻面／搖一搖</td><td>直接拉出炸鍋（會自動暫停）→ 放耐熱墊上搖晃 → 推回自動繼續</td></tr>
+    <tr><td>暫停／繼續</td><td>按 <kbd class="go">▶❚❚</kbd></td></tr>
+    <tr><td>開爐內燈看熟度</td><td>點 <kbd>☼ 照明</kbd>（從上方透視窗看，不用拉出炸鍋）</td></tr>
+    <tr><td>煮好自動保溫</td><td>烹調前或烹調中點 <kbd>保溫</kbd></td></tr>
+    <tr><td>蒸氣清潔（軟化油垢）</td><td>水箱加滿 → <kbd>蒸氣清潔</kbd> → <kbd class="go">▶❚❚</kbd> → 嗶聲後拉出清洗 → 推回 → <kbd class="go">▶❚❚</kbd> 烘乾 5 分鐘。<a href="#clean">詳細 →</a></td></tr>
+    <tr><td>除垢（除垢燈閃）</td><td>水箱加 60 ml CA6700 ＋水到 MAX → <b>長按 <kbd>蒸氣清潔</kbd> 2 秒</b> → <kbd class="go">▶❚❚</kbd>。<a href="#descale">詳細 →</a></td></tr>
+  </table>
+  </div>
+  <div class="box warn"><strong>⚠ 最重要的三條</strong>
+    <ol>
+      <li><b>炸鍋裡不能倒油或任何液體</b>（會起火）；油脂只能噴/刷在食材上。</li>
+      <li>蒸炸、蒸氣、蒸氣清潔、除垢都要用<b>純淨水／蒸餾水</b>，不要用硬水；除垢<b>只能用飛利浦 CA6700</b>，不可用醋。</li>
+      <li>機身背後與兩側留 <b>15 cm 以上</b>、上方不放東西；<b>出風口不要對著插座</b>（蒸氣會凝結）。</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 首次使用 -->
+<section id="first">
+  <h2><span class="num">1</span>第一次使用前</h2>
+  <img class="photo" src="photos/S__45203476_0.jpg" alt="飛利浦 NA547 蒸氣氣炸鍋正面（透視窗＋RapidAir Plus）">
+  <ol>
+    <li><b>拆掉所有包裝材料</b>，撕掉機身上的貼紙或標籤。</li>
+    <li><b>徹底清洗</b>會碰到食物的零件：炸籃、炸鍋、水箱（溫水＋洗碗精＋軟海綿）。</li>
+    <li><b>擺放位置</b>：平穩、耐熱的檯面；背後離牆 <b>≥15 cm</b>；炸鍋拉出時滑軌會往前延伸，<b>導軌尖端與檯面邊緣要留 ≥2 cm</b>。不要放在其他爐具旁、牆邊或吊櫃正下方（高溫蒸氣會凝結往下流）。</li>
+    <li><b>裝水箱</b>：水箱放在機身右側的底座上（從機身底部拉出水箱底座），蓋好水箱蓋。</li>
+    <li>建議第一次先跑一次 <a href="#clean">蒸氣清潔</a>，把水路與烹調室洗一遍（原廠建議）。</li>
+  </ol>
+  <div class="box info"><strong>先知道</strong>
+    <ul>
+      <li>第一次使用時可能會冒一點煙、有味道，屬正常，幾分鐘內會散。</li>
+      <li><b>本機不用預熱</b>，食材放進去直接開始即可。</li>
+      <li>插頭為接地三孔；功率高（1600 W），<b>不要和電熱水壺、電烤爐等同一迴路同時使用</b>，以免跳電。延長線要用接地 3 芯、額定值相同的。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 面板與部位 -->
+<section id="parts">
+  <h2><span class="num">2</span>控制面板與各部位</h2>
+  <div class="grid">
+    <div class="chip"><b>① 控制面板</b><small>上方觸控面板，傾角設計</small></div>
+    <div class="chip"><b>② 透視窗＋爐內燈</b><small>從上方看食物狀態</small></div>
+    <div class="chip"><b>③ 導軌（滑軌）</b><small>拉出炸鍋時往前延伸</small></div>
+    <div class="chip"><b>④ 炸鍋（外鍋）</b><small>接油、裝蒸氣凝結水</small></div>
+    <div class="chip"><b>⑤ 炸籃（內籃）</b><small>不沾塗層，放食材，有 MAX 線</small></div>
+    <div class="chip"><b>⑥ 水箱＋⑦ 水箱蓋</b><small>機身右側外掛，可拆，有 MAX 線</small></div>
+    <div class="chip"><b>⑧ 電源線</b><small>短線設計</small></div>
+  </div>
+
+  <h3>面板按鍵示意（依原廠快速指南排列）</h3>
+  <div class="panel">
+    <div class="col">
+      <div class="k"><b>🌡</b><span>溫度</span></div>
+      <div class="k"><b>⇆</b><span>搖晃提醒</span></div>
+      <div class="k"><b>保溫</b><span>Keep warm</span></div>
+      <div class="k"><b>⏻</b><span>開/關</span></div>
+      <div class="k"><b>☼</b><span>照明燈</span></div>
+    </div>
+    <div class="screen">
+      <div class="digits">20<small style="font-size:.6em">min</small></div>
+      <div class="ring">螢幕周圍一圈＝9 個預設圖示<br>冷凍薯條・馬鈴薯・肉排・早餐・馬芬<br>雞腿・什錦蔬菜・魚・水餃</div>
+      <div class="ring">缺水 💧／除垢 指示燈</div>
+    </div>
+    <div class="col">
+      <div class="k"><b>🕘</b><span>時間</span></div>
+      <div class="k"><b>︿ ﹀</b><span>增加／減少</span></div>
+      <div class="k start"><b>▶❚❚</b><span>開始/暫停</span></div>
+      <div class="k"><b>☆</b><span>最愛</span></div>
+    </div>
+    <div class="modes">
+      <div class="k" style="background:#4a2f80"><b>蒸炸</b><span>Steamfry</span></div>
+      <div class="k" style="background:#8a3209"><b>氣炸</b><span>Airfry</span></div>
+      <div class="k" style="background:#0b5563"><b>蒸氣</b><span>Steam</span></div>
+      <div class="k"><b>蒸氣清潔</b><span>長按 2 秒＝除垢</span></div>
+      <div class="k"><b>☆ 最愛</b><span>長按＝儲存</span></div>
+    </div>
+  </div>
+  <p class="muted">位置為依原廠圖示整理的示意，實際配置以機器為準。照片未拍到面板，按鍵名稱來自原廠繁中手冊。</p>
+
+  <div class="table-wrap">
+  <table>
+    <tr><th>按鍵／指示</th><th>功能</th></tr>
+    <tr><td><kbd>⏻ 開/關</kbd></td><td>開啟或關閉電源</td></tr>
+    <tr><td><kbd class="go">▶❚❚ 開始/暫停</kbd></td><td>開始、暫停、繼續烹調</td></tr>
+    <tr><td><kbd>氣炸 Airfry</kbd></td><td>循環熱風，外皮酥脆</td></tr>
+    <tr><td><kbd>蒸炸 Steamfry</kbd></td><td>熱風＋蒸氣，內嫩外酥（需水箱）</td></tr>
+    <tr><td><kbd>蒸氣 Steam</kbd></td><td>純蒸氣溫和加熱，100°C 固定（需水箱）</td></tr>
+    <tr><td><kbd>🌡 溫度</kbd> / <kbd>🕘 時間</kbd></td><td>先點它進入調整，再用 <kbd>︿</kbd><kbd>﹀</kbd> 改數值；螢幕會輪流顯示時間與溫度</td></tr>
+    <tr><td><kbd>⇆ 搖晃提醒</kbd></td><td>開/關「中途搖一搖」提醒；開啟時會嗶一聲、按鍵閃爍</td></tr>
+    <tr><td><kbd>保溫</kbd></td><td>烹調前或中途點，煮完自動轉保溫</td></tr>
+    <tr><td><kbd>☼ 照明</kbd></td><td>開/關烹調室內的燈</td></tr>
+    <tr><td><kbd>蒸氣清潔</kbd></td><td>短按＋開始＝蒸氣清潔；<b>長按 2 秒＝除垢程式</b></td></tr>
+    <tr><td><kbd>☆ 最愛</kbd></td><td>長按到嗶聲＝儲存目前的模式＋溫度＋時間</td></tr>
+    <tr><td>💧 無水指示</td><td>水箱水不夠或沒裝好時亮／閃</td></tr>
+    <tr><td>除垢指示</td><td>蒸氣類功能累積使用 20 小時後亮起閃爍</td></tr>
+  </table>
+  </div>
+</section>
+
+<!-- 三種模式 -->
+<section id="modes">
+  <h2><span class="num">3</span>三種模式：什麼時候用哪個</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>模式</th><th>原理</th><th>適合</th><th>要水箱？</th><th>可調</th></tr>
+    <tr><td><span class="mode m-af">氣炸</span> Airfry</td><td>RapidAir Plus 高速熱風</td><td>薯條、炸雞、春捲、漢堡肉、零食</td><td>不用</td><td>溫度＋時間</td></tr>
+    <tr><td><span class="mode m-sf">蒸炸</span> Steamfry</td><td>熱風＋蒸氣同時</td><td>雞腿、全雞、魚排、雞胸、自製麵包、馬鈴薯</td><td><b>要</b></td><td>溫度＋時間</td></tr>
+    <tr><td><span class="mode m-st">蒸氣</span> Steam</td><td>純蒸氣 100°C</td><td>蔬菜、海鮮、水餃、排骨、地瓜、米飯</td><td><b>要</b></td><td>只能調時間</td></tr>
+  </table>
+  </div>
+  <div class="box tip"><strong>💡 怎麼選（一般經驗）</strong>
+    想要「炸」的口感選氣炸；肉容易乾柴（雞胸、魚、全雞）或想要麵包外脆內軟選蒸炸；想取代電鍋蒸東西選蒸氣。冷掉的麵包、包子用蒸氣或蒸炸回熱比氣炸不易變硬。
+  </div>
+</section>
+
+<!-- 預設 -->
+<section id="presets">
+  <h2><span class="num">★</span>9 種預設程式（110V 台灣版時間）</h2>
+  <div class="box info"><strong>用法</strong>先點模式鍵（<span class="mode m-sf">蒸炸</span>／<span class="mode m-af">氣炸</span>／<span class="mode m-st">蒸氣</span>）→ 點螢幕周圍的食物圖示 → <kbd class="go">▶❚❚</kbd>。不是每個預設都支援三種模式，表中「—」＝該模式沒有此預設。</div>
+  <div class="table-wrap">
+  <table>
+    <tr><th>預設</th><th>建議量</th><th><span class="mode m-sf">蒸炸</span></th><th><span class="mode m-af">氣炸</span></th><th><span class="mode m-st">蒸氣</span></th><th>搖晃提醒</th></tr>
+    <tr><td><b>冷凍薯條</b></td><td>1000 g</td><td>—</td><td>32 分・180°C</td><td>—</td><td>2 次</td></tr>
+    <tr><td><b>新鮮馬鈴薯／自製薯條</b></td><td>500 g <span class="tbc">待確認</span></td><td>34 分・180°C<span class="muted">（手冊）</span></td><td>34 分・180°C</td><td>29 分・100°C<span class="muted">（手冊）</span></td><td>2 次</td></tr>
+    <tr><td><b>肉排</b></td><td>4 片 × 190 g</td><td>—</td><td>20 分・200°C</td><td>—</td><td>1 次</td></tr>
+    <tr><td><b>早餐</b>（吐司＋蛋）</td><td>吐司 3 片、蛋 4 顆</td><td>—</td><td>蛋共 12 分，<b>第 6 分鐘再放吐司</b>・160°C</td><td>—</td><td>—</td></tr>
+    <tr><td><b>馬芬</b></td><td>9 杯 × 30 g</td><td>—</td><td>16 分・160°C</td><td>—</td><td>—</td></tr>
+    <tr><td><b>雞腿</b></td><td>10 支 × 125 g</td><td>35 分・180°C</td><td>35 分・180°C</td><td>33 分・100°C</td><td>2 次</td></tr>
+    <tr><td><b>什錦蔬菜／花椰菜</b></td><td>氣炸 1000 g；蒸炸/蒸氣 600 g</td><td>19 分・180°C</td><td>12 分・180°C</td><td>13 分・100°C</td><td>2 次</td></tr>
+    <tr><td><b>全魚</b></td><td>2 條 × 300–400 g</td><td>18 分・200°C</td><td>15 分・200°C</td><td>19 分・100°C</td><td>1 次</td></tr>
+    <tr><td><b>水餃</b></td><td>370 g</td><td>16 分・160°C</td><td>—</td><td>14 分・100°C</td><td>—</td></tr>
+  </table>
+  </div>
+  <p class="muted">數值取自原廠快速指南（ROW 版）的 110V 欄；220V 機種部分時間較短（例如冷凍薯條 27 分）。「新鮮馬鈴薯」快速指南寫 500 g、完整手冊寫 1000 g，且手冊另列蒸炸／蒸氣版本，兩份原廠文件不一致，標為待確認。</p>
+</section>
+
+<!-- 氣炸 -->
+<section id="airfry">
+  <h2><span class="num">4</span>氣炸模式（Airfry）</h2>
+  <ol>
+    <li>食材放入炸籃，<b>不要超過 MAX 線</b>，把炸鍋推回機器。</li>
+    <li>點 <kbd>⏻</kbd> 開機。</li>
+    <li>點 <kbd>氣炸 Airfry</kbd>。</li>
+    <li>點 <kbd>🌡 溫度</kbd>，用 <kbd>︿</kbd><kbd>﹀</kbd> 選溫度（40～200°C）。</li>
+    <li>點 <kbd>🕘 時間</kbd>，用 <kbd>︿</kbd><kbd>﹀</kbd> 選時間。<span class="muted">（或直接點預設圖示）</span></li>
+    <li>按 <kbd class="go">▶❚❚</kbd> 開始。</li>
+    <li>需要翻面時：拉出炸鍋（自動暫停）→ 放耐熱墊上搖晃或翻面 → 推回自動繼續。</li>
+    <li>完成會響鈴，小心拉出炸鍋，取出食物。</li>
+  </ol>
+  <div class="box warn"><strong>⚠ 取出時</strong>炸籃、炸鍋、機身內部與食物都很燙，<b>一律放在耐熱平面</b>（隔熱墊、鍋架）。炸鍋底部會積油，倒油時戴隔熱手套。不要把炸鍋或炸籃放在面板上。</div>
+  <div class="box tip"><strong>💡 炸得更好（一般經驗）</strong>
+    <ul>
+      <li>食材表面拍乾、裹粉要壓實，比較不會冒白煙。</li>
+      <li>新鮮食材薄刷或噴一點油更酥；冷凍炸物通常不用再加油。</li>
+      <li>份量大時中途搖 2–3 次；不要堆太高。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 蒸炸 -->
+<section id="steamfry">
+  <h2><span class="num">5</span>蒸炸模式（Steamfry）</h2>
+  <ol>
+    <li>食材放入炸籃，推回機器。</li>
+    <li><b>水箱裝純淨水／蒸餾水到 MAX</b>。</li>
+    <li>從機身底部拉出水箱底座，<b>蓋緊水箱蓋</b>，把水箱放上底座（按壓確認裝牢）。</li>
+    <li>點 <kbd>⏻</kbd> 開機 → 點 <kbd>蒸炸 Steamfry</kbd>。</li>
+    <li>點 <kbd>🌡 溫度</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd>；點 <kbd>🕘 時間</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd>。</li>
+    <li>按 <kbd class="go">▶❚❚</kbd> 開始；需要時中途拉出翻面。</li>
+    <li>完成響鈴後小心拉出——<b>會有熱蒸氣冒出</b>，臉和手保持距離。</li>
+  </ol>
+  <p class="muted">蒸炸可設定的溫度範圍原廠手冊未寫明 <span class="tbc">待確認</span>；預設程式使用 160–200°C。</p>
+  <div class="box warn"><strong>⚠ 蒸氣燙傷</strong>拉出炸鍋時先停一下讓蒸氣散開；出風口也會排出熱蒸氣。</div>
+</section>
+
+<!-- 蒸氣 -->
+<section id="steam">
+  <h2><span class="num">6</span>蒸氣模式（Steam）</h2>
+  <ol>
+    <li>食材放入炸籃（米飯等要裝在耐熱容器裡），推回機器。</li>
+    <li>水箱加純淨水到 MAX，裝回底座、蓋好。</li>
+    <li>點 <kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd>。</li>
+    <li>點 <kbd>🕘 時間</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd> 設時間。<b>蒸氣模式不能調溫度</b>（固定 100°C）。</li>
+    <li>按 <kbd class="go">▶❚❚</kbd>；完成響鈴後小心拉出。</li>
+  </ol>
+  <div class="box info"><strong>用完會有水</strong>烹調後烹調室內有少量凝結水是正常的，用軟濕布擦乾即可。蒸氣過程中附近牆面也可能出現水氣。</div>
+</section>
+
+<!-- 保溫/最愛/搖晃 -->
+<section id="extras">
+  <h2><span class="num">7</span>保溫、最愛、搖晃提醒、照明</h2>
+  <h3>保溫（Keep warm）</h3>
+  <p>烹調前或烹調中點 <kbd>保溫</kbd>，煮完會自動切換到保溫。保溫溫度與時間長度原廠未寫明 <span class="tbc">待確認</span>。</p>
+  <h3>☆ 最愛（存一組常用設定）</h3>
+  <ol>
+    <li>選模式（氣炸／蒸炸／蒸氣）。</li>
+    <li>設好溫度與時間。</li>
+    <li><b>長按 <kbd>☆ 最愛</kbd> 直到嗶一聲</b>＝已儲存。要改就照同樣步驟重存。</li>
+  </ol>
+  <h3>⇆ 搖晃提醒</h3>
+  <p>點 <kbd>⇆</kbd> 開/關。開啟時中途會響鈴＋圖示閃，提醒你拉出炸鍋搖一搖或翻面，再推回去即繼續。原廠食物表有些項目建議「關閉提醒、改在指定分鐘手動搖」，見下一節。</p>
+  <h3>☼ 照明</h3>
+  <p>點 <kbd>☼</kbd> 開/關爐內燈，從上方透視窗看熟度，不用拉出炸鍋散熱。</p>
+</section>
+
+<!-- 料理時間表 -->
+<section id="food">
+  <h2><span class="num">8</span>料理時間表（原廠建議＋台灣常見情境）</h2>
+  <div class="box info"><strong>看表方式</strong>原廠數值僅供參考，依食材大小、份量、品牌調整。份量大（薯條、蝦、雞腿、冷凍點心）時中途搖 2–3 次。標 <b>建議</b> 的是一般使用經驗，不是原廠數值。</div>
+
+  <h3><span class="mode m-af">氣炸</span> 原廠食物表</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>食物</th><th>份量</th><th>溫度</th><th>時間</th><th>備註</th></tr>
+    <tr><td>冷凍細薯條（7×7 mm）小份量</td><td>830 g</td><td>200°C</td><td>22 分</td><td>關搖晃提醒，於第 11、14、17、20 分手動搖</td></tr>
+    <tr><td>冷凍細薯條 大份量</td><td>1250 g</td><td>200°C</td><td>30 分</td><td>於第 14、18、22、27 分手動搖</td></tr>
+    <tr><td>冷凍春捲</td><td>800 g</td><td>200°C</td><td>15 分</td><td>搖/翻 1–2 次</td></tr>
+    <tr><td>漢堡肉（約 150 g）</td><td>6 片</td><td>200°C</td><td>16–25 分</td><td>翻 1–2 次</td></tr>
+    <tr><td>香烤肉捲</td><td>1400 g</td><td>150°C</td><td>65–70 分</td><td></td></tr>
+    <tr><td>無骨肉排（約 190 g）</td><td>4 片</td><td>200°C</td><td>16–25 分</td><td>翻 1–2 次</td></tr>
+    <tr><td>雞胸肉（約 160 g）</td><td>5 片</td><td>180°C</td><td>20–28 分</td><td>翻 1–2 次</td></tr>
+    <tr><td>全雞</td><td>1200 g</td><td>180°C</td><td>50–60 分</td><td>翻 1 次</td></tr>
+    <tr><td>預烤麵包／麵包捲（約 75 g）</td><td>4 個</td><td>180°C</td><td>8 分</td><td></td></tr>
+    <tr><td>雞腿（約 100 g）小份量</td><td>4 支</td><td>180°C</td><td>26 分</td><td>第 13 分手動翻</td></tr>
+    <tr><td>馬芬（約 40 g）</td><td>6 個</td><td>160°C</td><td>16 分</td><td></td></tr>
+    <tr><td>綜合蔬菜（切塊）大份量</td><td>1300 g</td><td>180°C</td><td>15 分</td><td>第 8、12 分手動搖</td></tr>
+  </table>
+  </div>
+
+  <h3><span class="mode m-sf">蒸炸</span> 原廠食物表</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>食物</th><th>份量</th><th>溫度</th><th>時間</th><th>備註</th></tr>
+    <tr><td>新鮮馬鈴薯塊</td><td>1000 g</td><td>180°C</td><td>34 分</td><td>搖/翻 1–2 次</td></tr>
+    <tr><td>雞胸肉（約 160 g）</td><td>5 片</td><td>160°C</td><td>29 分</td><td>翻 1–2 次</td></tr>
+    <tr><td>魚排（約 125 g）</td><td>6 片</td><td>160°C</td><td>22 分</td><td>翻 1–2 次</td></tr>
+    <tr><td>自製麵包</td><td>500 g</td><td>180°C</td><td>30 分</td><td>麵糰攤平，避免膨脹碰到加熱元件燒焦</td></tr>
+    <tr><td>全雞</td><td>1200 g</td><td>180°C</td><td>50 分</td><td>翻 1 次</td></tr>
+  </table>
+  </div>
+
+  <h3 id="rice"><span class="mode m-st">蒸氣</span> 原廠食物表（含煮白飯）</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>食物</th><th>份量</th><th>溫度</th><th>時間</th><th>備註</th></tr>
+    <tr><td>新鮮馬鈴薯塊</td><td>1000 g</td><td>100°C</td><td>29–35 分</td><td></td></tr>
+    <tr><td>整顆馬鈴薯（250–300 g）</td><td>4 顆</td><td>100°C</td><td>50–60 分</td><td></td></tr>
+    <tr><td>排骨</td><td>300 g</td><td>100°C</td><td>25–35 分</td><td></td></tr>
+    <tr><td><b>米飯</b></td><td>米 320 g</td><td>100°C</td><td>35–40 分</td><td>裝在烤盅／矽膠盤等容器；加 <b>320 ml 水</b>，原廠標示米:水 = 1:1.2</td></tr>
+    <tr><td>山藥／地瓜（約 100 g）</td><td>8 塊</td><td>100°C</td><td>50–75 分</td><td></td></tr>
+  </table>
+  </div>
+  <p class="muted">米飯：原廠寫「320 g 米加 320 ml 水，比例 1:1.2」，數字本身不一致（1:1.2 應約 384 ml）<span class="tbc">待確認</span>。建議先照 1:1.2 試，偏硬再加水。</p>
+
+  <h3>台灣家常情境（建議值，非原廠）</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>情境</th><th>模式</th><th>建議設定</th><th>小技巧</th></tr>
+    <tr><td>冷凍雞塊／薯餅</td><td><span class="mode m-af">氣炸</span></td><td>200°C・10–15 分</td><td>中途搖 1 次，不用加油</td></tr>
+    <tr><td>回烤鹹酥雞／炸雞</td><td><span class="mode m-af">氣炸</span></td><td>180°C・4–6 分</td><td>不用加油，回酥很快</td></tr>
+    <tr><td>醃好的雞腿排</td><td><span class="mode m-sf">蒸炸</span></td><td>180°C・18–22 分</td><td>皮朝上，最後 3 分可改氣炸 200°C 上色</td></tr>
+    <tr><td>鮭魚排</td><td><span class="mode m-sf">蒸炸</span></td><td>160°C・12–15 分</td><td>參考原廠魚排 22 分（6 片），少量要縮短</td></tr>
+    <tr><td>冷凍水餃</td><td><span class="mode m-st">蒸氣</span>／<span class="mode m-sf">蒸炸</span></td><td>用「水餃」預設</td><td>蒸炸＝煎餃口感；蒸氣＝蒸餃</td></tr>
+    <tr><td>冷掉的包子、饅頭、麵包</td><td><span class="mode m-st">蒸氣</span></td><td>8–12 分</td><td>比氣炸回熱不乾硬</td></tr>
+    <tr><td>地瓜</td><td><span class="mode m-af">氣炸</span></td><td>200°C・35–45 分</td><td>想要烤地瓜焦糖感用氣炸；要鬆軟用蒸氣（原廠表 50–75 分）</td></tr>
+    <tr><td>青花菜等時蔬</td><td><span class="mode m-st">蒸氣</span></td><td>用「什錦蔬菜」預設（13 分）</td><td>蒸完拌油鹽或蒜末</td></tr>
+  </table>
+  </div>
+  <div class="box warn"><strong>⚠ 不要放</strong>烘焙紙、輕的包材等輕量物品（會被熱風吹到加熱元件上）。新鮮馬鈴薯不要超過 180°C，炸到金黃不要到焦黑（減少丙烯醯胺）。</div>
+</section>
+
+<!-- 常用食譜流程 -->
+<section id="recipes">
+  <h2><span class="num">★</span>常用食譜流程（逐步按鍵）</h2>
+  <div class="box info"><strong>怎麼看這一節</strong>
+    每道菜都照「① 模式 → ② 溫度 → ③ 時間 → ④ 開始」的順序寫。標 <span class="src o">原廠</span> 的數值取自 NA547 原廠手冊／快速指南；標 <span class="src s">建議值</span> 的是一般使用經驗或可信料理來源整理，<b>依份量微調</b>。原廠說明：<b>本機不用預熱</b>，以下除特別註明外都是冷鍋直接放。
+  </div>
+  <div class="rlist">
+    <a href="#r-frozen-fries">冷凍薯條</a><a href="#r-frozen-nuggets">冷凍雞塊</a><a href="#r-reheat-fries">冷掉薯條</a><a href="#r-reheat-chicken">炸雞／鹹酥雞回烤</a><a href="#r-dumplings">水餃／煎餃</a><a href="#r-pizza">披薩</a><a href="#r-chicken-thigh">雞腿排</a><a href="#r-wings">雞翅</a><a href="#r-salmon">鮭魚</a><a href="#r-veggies">烤蔬菜</a><a href="#r-sweet-potato">地瓜</a><a href="#r-bento">隔夜便當</a><a href="#r-buns">包子饅頭</a><a href="#r-eggs">蛋</a>
+  </div>
+
+  <div class="box tip"><strong>💡 回烤剩菜選模式口訣（善用蒸炸）</strong>
+    <ul>
+      <li><b>本來就乾、要脆的</b>（薯條、薄片披薩、餅乾類）→ <span class="mode m-af">氣炸</span>，加蒸氣反而變軟。</li>
+      <li><b>有肉、有厚度、怕乾柴的</b>（炸雞、雞腿、厚披薩、煎餃）→ 先 <span class="mode m-sf">蒸炸</span> 讓裡面回濕熱透，最後 2–4 分改 <span class="mode m-af">氣炸</span> 把外皮逼脆。飛利浦官方也說這系列可用蒸炸／蒸氣／氣炸三種方式回熱剩菜。</li>
+      <li><b>澱粉類、要軟的</b>（包子、饅頭、白飯、便當）→ <span class="mode m-st">蒸氣</span>。</li>
+      <li><b>兩段式怎麼按</b>：第一段時間到響鈴後，直接點 <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd><kbd>︿</kbd><kbd>﹀</kbd> → <kbd>🕘</kbd><kbd>︿</kbd><kbd>﹀</kbd> → <kbd class="go">▶❚❚</kbd>。（若螢幕已回待機，先點 <kbd>⏻</kbd> 再選模式。）</li>
+    </ul>
+  </div>
+
+  <!-- 1 冷凍薯條 -->
+  <div class="recipe" id="r-frozen-fries">
+    <h3>🍟 冷凍薯條 <span class="mode m-af">氣炸</span> <span class="src o">原廠</span></h3>
+    <div class="facts">
+      <div><b>份量</b>預設 1000 g；手冊 830 g／1250 g</div>
+      <div><b>溫度</b>預設 180°C；手冊 200°C</div>
+      <div><b>時間</b>預設 32 分；手冊 830 g＝22 分、1250 g＝30 分</div>
+      <div><b>預熱</b>不用，不用退冰</div>
+      <div><b>搖籃</b>預設會提醒 2 次</div>
+    </div>
+    <p><b>A. 懶人：用預設</b></p>
+    <ol class="steps">
+      <li>冷凍薯條直接倒進炸籃（<b>不超過 MAX 線</b>，不用加油）→ 推回。</li>
+      <li><kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → 點螢幕周圍的 <kbd>冷凍薯條</kbd> 圖示（自動帶 180°C・32 分）。</li>
+      <li><kbd class="go">▶❚❚</kbd>；搖晃提醒響時拉出炸鍋搖一搖，推回自動繼續。</li>
+    </ol>
+    <p><b>B. 照手冊食物表（更酥）</b>：<kbd>氣炸</kbd> → <kbd>🌡</kbd> 調到 <b>200°C</b> → <kbd>🕘</kbd> 調到 <b>22 分</b>（830 g）→ 點 <kbd>⇆</kbd> 關掉搖晃提醒 → <kbd class="go">▶❚❚</kbd> → 第 <b>11、14、17、20</b> 分各拉出搖一次。</p>
+    <p><b>小份量（300–400 g）</b> <span class="src s">建議值</span>：200°C・<b>14–18 分</b>，第 7、12 分搖。</p>
+    <p><b>熟了沒：</b>表面金黃、邊角微焦、搖的時候發出「沙沙」清脆聲；拿一根折斷，中心鬆軟不冰。</p>
+    <p class="tip">💡 量少就縮時間，從透視窗＋<kbd>☼</kbd> 看顏色；細薯條比粗薯條快 3–5 分。</p>
+  </div>
+
+  <!-- 2 冷凍雞塊 -->
+  <div class="recipe" id="r-frozen-nuggets">
+    <h3>🍗 冷凍雞塊（麥克雞塊型）<span class="mode m-af">氣炸</span> <span class="src s">建議值，依份量微調</span></h3>
+    <div class="facts">
+      <div><b>份量</b>300–600 g，盡量單層</div>
+      <div><b>溫度</b>200°C</div>
+      <div><b>時間</b>10–12 分（600 g 約 13–15 分）</div>
+      <div><b>預熱</b>不用，不用退冰</div>
+      <div><b>翻面</b>第 6 分搖 1 次</div>
+    </div>
+    <ol class="steps">
+      <li>雞塊平鋪在炸籃，不要疊太多層 → 推回。</li>
+      <li><kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd> + <kbd>︿</kbd> 到 <b>200°C</b> → <kbd>🕘</kbd> + <kbd>︿</kbd><kbd>﹀</kbd> 到 <b>11 分</b>。</li>
+      <li>（可選）點 <kbd>⇆</kbd> 開搖晃提醒 → <kbd class="go">▶❚❚</kbd>。</li>
+      <li>第 6 分拉出搖一次（自動暫停），推回繼續。</li>
+    </ol>
+    <p><b>熟了沒：</b>外皮金黃、捏起來硬脆；切開中心冒熱氣、不冰；用溫度計中心 ≥ 75°C。</p>
+    <p class="tip">💡 冷凍炸物本身有油，<b>不用噴油</b>。帶骨的冷凍炸雞腿塊比較厚，改 <span class="mode m-sf">蒸炸</span> 180°C・18–20 分＋最後 <span class="mode m-af">氣炸</span> 200°C・3 分，骨邊才會熱透。</p>
+  </div>
+
+  <!-- 3 冷掉薯條 -->
+  <div class="recipe" id="r-reheat-fries">
+    <h3>🍟 冷掉的薯條回烤 <span class="mode m-af">氣炸</span> <span class="src s">建議值，依份量微調</span></h3>
+    <div class="facts">
+      <div><b>份量</b>1–2 份速食薯條，平鋪</div>
+      <div><b>溫度</b>200°C</div>
+      <div><b>時間</b>4–6 分（冷藏過的 6–8 分）</div>
+      <div><b>預熱</b>不用</div>
+      <div><b>搖籃</b>第 3 分搖 1 次</div>
+    </div>
+    <ol class="steps">
+      <li>薯條撥散鋪平在炸籃 → 推回。</li>
+      <li><kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd> 到 <b>200°C</b> → <kbd>🕘</kbd> 到 <b>5 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li>第 3 分拉出搖一下 → 推回；從透視窗看到變金黃就可以提早拉出。</li>
+    </ol>
+    <p><b>熟了沒：</b>表面重新變硬脆、敲碗有聲音；中心熱。</p>
+    <p class="tip">💡 薯條要「乾」——<b>不要用蒸炸／蒸氣</b>，會變軟爛。已經很軟塌的薯條，回烤前薄噴一點油會更像現炸。</p>
+  </div>
+
+  <!-- 4 炸雞 / 鹹酥雞 -->
+  <div class="recipe" id="r-reheat-chicken">
+    <h3>🍗 冷掉的炸雞塊／鹹酥雞回烤 <span class="mode m-sf">蒸炸</span>→<span class="mode m-af">氣炸</span> <span class="src s">建議值，依份量微調</span></h3>
+    <div class="table-wrap">
+    <table>
+      <tr><th>種類</th><th>第 1 段</th><th>第 2 段</th><th>份量</th></tr>
+      <tr><td><b>帶骨炸雞</b>（大塊、冷藏過）</td><td><span class="mode m-sf">蒸炸</span> 160°C・<b>6–8 分</b></td><td><span class="mode m-af">氣炸</span> 200°C・<b>3–4 分</b></td><td>4–6 塊，單層</td></tr>
+      <tr><td><b>鹹酥雞、雞米花、無骨小塊</b></td><td colspan="2"><span class="mode m-af">氣炸</span> 180°C・<b>4–6 分</b>（冷藏過的 6–8 分），一段就好</td><td>1–2 包，撥散</td></tr>
+      <tr><td><b>雞排</b>（大片）</td><td><span class="mode m-sf">蒸炸</span> 160°C・<b>5 分</b></td><td><span class="mode m-af">氣炸</span> 200°C・<b>3 分</b></td><td>1–2 片平放</td></tr>
+    </table>
+    </div>
+    <p><b>步驟（帶骨炸雞）</b></p>
+    <ol class="steps">
+      <li><b>水箱加純淨水到 MAX</b>、裝好。炸雞皮朝上單層放炸籃 → 推回。</li>
+      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> 到 <b>160°C</b> → <kbd>🕘</kbd> 到 <b>7 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li>響鈴後點 <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd> 到 <b>200°C</b> → <kbd>🕘</kbd> 到 <b>3 分</b> → <kbd class="go">▶❚❚</kbd>（不用翻面）。</li>
+    </ol>
+    <p><b>熟了沒：</b>筷子插進最厚的地方停 5 秒，拔出來碰下唇是燙的；骨頭邊的肉不冰、肉汁是透明的；外皮按下去有脆聲。</p>
+    <p class="tip">💡 蒸炸先讓肉「回濕熱透」，最後乾熱把麵衣的油逼出來變脆，比單純氣炸不容易乾柴。九層塔先挑掉，最後 1 分再丟回去。不要加油。</p>
+  </div>
+
+  <!-- 5 水餃 / 煎餃 -->
+  <div class="recipe" id="r-dumplings">
+    <h3>🥟 冷凍水餃／煎餃（鍋貼）<span class="mode m-st">蒸氣</span>／<span class="mode m-sf">蒸炸</span> <span class="src o">原廠</span>＋<span class="src s">建議值</span></h3>
+    <div class="facts">
+      <div><b>份量</b>原廠 370 g（約 15–18 顆），單層</div>
+      <div><b>蒸餃口感</b>蒸氣 100°C・14 分 <span class="src o">原廠預設</span></div>
+      <div><b>煎餃口感</b>蒸炸 160°C・16 分 <span class="src o">原廠預設</span></div>
+      <div><b>預熱</b>不用，不用退冰</div>
+      <div><b>翻面</b>不用</div>
+    </div>
+    <p><b>A. 蒸餃（軟 Q）</b></p>
+    <ol class="steps">
+      <li>水箱加水到 MAX。冷凍水餃單層排在炸籃，<b>彼此留一點空隙</b>（會膨脹黏在一起）。</li>
+      <li><kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd> → 點 <kbd>水餃</kbd> 圖示（自動 14 分）→ <kbd class="go">▶❚❚</kbd>。</li>
+    </ol>
+    <p><b>B. 煎餃口感（不用油鍋）</b></p>
+    <ol class="steps">
+      <li>水箱加水到 MAX。水餃或冷凍鍋貼排好，<b>表面薄刷或噴一層油</b>（皮才會金黃、不乾硬）。</li>
+      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → 點 <kbd>水餃</kbd> 圖示（160°C・16 分）→ <kbd class="go">▶❚❚</kbd>。</li>
+      <li><span class="src s">建議值</span> 想要底部更脆：響鈴後 <kbd>氣炸</kbd> → <b>200°C・3 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+    </ol>
+    <p><b>熟了沒：</b>皮由白霧變半透明、按下去有彈性；切一顆看肉餡不帶粉紅、肉汁透明、中心燙口。</p>
+    <p class="tip">💡 炸籃表面先抹一點油，餃子底部比較不會黏。份量多時寧可分兩批，疊起來的地方會不熟。</p>
+  </div>
+
+  <!-- 6 披薩 -->
+  <div class="recipe" id="r-pizza">
+    <h3>🍕 冷凍披薩與冷掉披薩 <span class="mode m-af">氣炸</span>／<span class="mode m-sf">蒸炸</span> <span class="src s">建議值，依份量微調</span></h3>
+    <div class="box info"><strong>先分清楚</strong>
+      <b>冷凍熟披薩</b>（包裝寫「已烤過／只需加熱」）、<b>冷凍生披薩</b>（餅皮是生麵團）、<b>冷掉的外送／隔夜披薩</b>，做法不同。整片要放得進炸籃（炸籃尺寸 <span class="tbc">待確認</span>），放不下就切成 2–4 塊。
+    </div>
+    <div class="table-wrap">
+    <table>
+      <tr><th>披薩</th><th>模式・溫度・時間</th><th>重點</th></tr>
+      <tr id="r-pizza-frozen"><td><b>冷凍熟披薩</b>（7–8 吋）</td><td><span class="mode m-af">氣炸</span> <b>180°C・8–12 分</b></td><td>不用退冰；拆掉塑膠膜與紙托</td></tr>
+      <tr><td><b>冷凍生披薩</b></td><td><span class="mode m-af">氣炸</span> 包裝溫度<b>減 10–20°C</b>（約 180–190°C），時間約包裝的 <b>7–8 成</b></td><td>氣炸鍋熱風比烤箱強，最後 3 分從透視窗盯</td></tr>
+      <tr id="r-pizza-leftover"><td><b>冷掉披薩・薄片</b></td><td><span class="mode m-af">氣炸</span> <b>180°C・3–4 分</b></td><td>薄片乾熱最快就脆</td></tr>
+      <tr><td><b>冷掉披薩・厚片／芝心</b>（冷藏過）</td><td><span class="mode m-sf">蒸炸</span> <b>160°C・3–4 分</b> → <span class="mode m-af">氣炸</span> <b>180°C・2–3 分</b></td><td>蒸炸讓餅皮和起司回軟不硬，最後氣炸把底烤脆</td></tr>
+    </table>
+    </div>
+    <p><b>步驟（冷掉的厚片披薩）</b></p>
+    <ol class="steps">
+      <li>水箱加水到 MAX。披薩單層放炸籃（不要疊）→ 推回。</li>
+      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> 到 <b>160°C</b> → <kbd>🕘</kbd> 到 <b>3 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li>響鈴 → <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd> 到 <b>180°C</b> → <kbd>🕘</kbd> 到 <b>3 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+    </ol>
+    <p><b>步驟（冷凍熟披薩）</b>：拆包裝 → 放炸籃 → <kbd>⏻</kbd> → <kbd>氣炸</kbd> → <b>180°C</b> → <b>10 分</b> → <kbd class="go">▶❚❚</kbd> → 第 8 分開 <kbd>☼</kbd> 從透視窗看。</p>
+    <p><b>熟了沒：</b>起司完全融化、冒小泡；餅皮底部拿起來不軟垂、敲有聲；中心不冰。</p>
+    <p class="tip">💡 料多的披薩配料可能被熱風吹動，<b>不要單獨放烘焙紙</b>（會被吹到加熱元件，原廠警告）。起司滴到炸籃很正常，趁溫熱泡水好洗。</p>
+  </div>
+
+  <!-- 7 雞腿排 -->
+  <div class="recipe" id="r-chicken-thigh">
+    <h3>🍗 去骨雞腿排 <span class="mode m-sf">蒸炸</span>→<span class="mode m-af">氣炸</span> <span class="src s">建議值，依份量微調</span></h3>
+    <div class="facts">
+      <div><b>份量</b>2 片 × 250–300 g</div>
+      <div><b>溫度</b>蒸炸 180°C → 氣炸 200°C</div>
+      <div><b>時間</b>18–20 分＋3 分</div>
+      <div><b>預熱</b>不用</div>
+      <div><b>翻面</b>不用，全程皮朝上</div>
+    </div>
+    <ol class="steps">
+      <li>雞腿排用紙巾擦乾，抹鹽、胡椒（或醃 30 分），<b>皮朝上</b>平放炸籃 → 推回。</li>
+      <li>水箱加水到 MAX。</li>
+      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> 到 <b>180°C</b> → <kbd>🕘</kbd> 到 <b>18 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li>響鈴 → <kbd>氣炸 Airfry</kbd> → <b>200°C</b> → <b>3 分</b> → <kbd class="go">▶❚❚</kbd>，把雞皮烤到金黃起泡。</li>
+    </ol>
+    <p><b>熟了沒：</b>最厚處用溫度計 <b>≥ 75°C</b>；沒溫度計就用筷子刺穿最厚處，流出<b>透明</b>肉汁、不帶粉紅血水。</p>
+    <p class="tip">💡 醃料有糖或蜂蜜（照燒、蜜汁）容易焦，第 2 段改 180°C。<b>帶骨棒棒腿</b>可直接用原廠 <kbd>雞腿</kbd> 預設：<span class="mode m-sf">蒸炸</span> 180°C・35 分（10 支 × 125 g，搖 2 次）<span class="src o">原廠</span>，量少時縮短到 22–26 分。</p>
+  </div>
+
+  <!-- 8 雞翅 -->
+  <div class="recipe" id="r-wings">
+    <h3>🍗 雞翅（二節翅／雞翅中）<span class="mode m-sf">蒸炸</span>→<span class="mode m-af">氣炸</span> <span class="src s">建議值，依份量微調</span></h3>
+    <div class="facts">
+      <div><b>份量</b>8–12 支（約 500–700 g）</div>
+      <div><b>溫度</b>蒸炸 180°C → 氣炸 200°C</div>
+      <div><b>時間</b>16 分＋4–5 分</div>
+      <div><b>預熱</b>不用</div>
+      <div><b>翻面</b>第 8 分翻 1 次</div>
+    </div>
+    <ol class="steps">
+      <li>雞翅擦乾、醃好（醃料多的先瀝乾），盡量單層、不重疊 → 推回；水箱加水到 MAX。</li>
+      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> <b>180°C</b> → <kbd>🕘</kbd> <b>16 分</b> → <kbd>⇆</kbd> 開搖晃提醒 → <kbd class="go">▶❚❚</kbd>。</li>
+      <li>第 8 分（或提醒響時）拉出翻面 → 推回。</li>
+      <li>響鈴 → <kbd>氣炸 Airfry</kbd> → <b>200°C</b> → <b>4 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+    </ol>
+    <p><b>熟了沒：</b>翅膀關節處肉不帶粉紅、筷子刺入肉汁透明；外皮金黃收緊、有小泡；中心 ≥ 75°C。</p>
+    <p class="tip">💡 不想用水箱：純 <span class="mode m-af">氣炸</span> 180°C・18 分（第 9 分翻）＋200°C・4 分也可以，只是肉會稍乾。皮表面拍一點點玉米粉或泡打粉會更脆。</p>
+  </div>
+
+  <!-- 9 鮭魚 -->
+  <div class="recipe" id="r-salmon">
+    <h3>🐟 鮭魚排 <span class="mode m-sf">蒸炸</span> <span class="src o">原廠</span>＋<span class="src s">建議值</span></h3>
+    <div class="facts">
+      <div><b>份量</b>原廠：魚排 6 片 × 125 g；建議：2 片 × 150–200 g</div>
+      <div><b>溫度</b>160°C <span class="src o">原廠</span></div>
+      <div><b>時間</b>原廠 6 片 22 分；2 片 <b>12–15 分</b> <span class="src s">建議值</span></div>
+      <div><b>預熱</b>不用</div>
+      <div><b>翻面</b>原廠寫翻 1–2 次；鮭魚易碎，建議<b>皮朝上不翻</b></div>
+    </div>
+    <ol class="steps">
+      <li>鮭魚擦乾，抹少許鹽，<b>皮朝上</b>放炸籃（炸籃先抹點油防黏）→ 推回；水箱加水到 MAX。</li>
+      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> <b>160°C</b> → <kbd>🕘</kbd> <b>13 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li>（想要脆皮）響鈴 → <kbd>氣炸</kbd> → <b>200°C・2–3 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+    </ol>
+    <p><b>熟了沒：</b>肉色由半透明轉成不透明的粉橘色；用叉子從側面輕壓會一片片分開；中心溫度約 <b>60–63°C</b>（全熟為 63°C）。</p>
+    <p class="tip">💡 厚度超過 3 cm 每多 1 cm 加 2–3 分。整條魚用原廠 <kbd>魚</kbd> 預設：<span class="mode m-sf">蒸炸</span> 200°C・18 分（2 條 × 300–400 g）<span class="src o">原廠</span>。</p>
+  </div>
+
+  <!-- 10 烤蔬菜 -->
+  <div class="recipe" id="r-veggies">
+    <h3>🥦 烤蔬菜（花椰菜／甜椒）<span class="mode m-af">氣炸</span>／<span class="mode m-sf">蒸炸</span> <span class="src o">原廠</span></h3>
+    <div class="facts">
+      <div><b>預設「什錦蔬菜」</b>氣炸 180°C・12 分（1000 g）</div>
+      <div><b>蒸炸版</b>180°C・19 分（600 g）</div>
+      <div><b>手冊大份量</b>氣炸 180°C・15 分（1300 g，第 8、12 分搖）</div>
+      <div><b>預熱</b>不用</div>
+      <div><b>搖籃</b>2 次</div>
+    </div>
+    <ol class="steps">
+      <li>花椰菜切小朵、甜椒切 3 cm 塊，拌 <b>1 大匙油＋鹽</b>（可加蒜粉、黑胡椒）→ 倒入炸籃。</li>
+      <li><b>花椰菜／青花菜</b>：水箱加水 → <kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → 點 <kbd>什錦蔬菜</kbd> 圖示（180°C・19 分）→ <kbd class="go">▶❚❚</kbd>。梗會熟軟、花朵邊緣焦香。</li>
+      <li><b>甜椒、櫛瓜、洋蔥</b>（含水多、易熟）：<kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → 點 <kbd>什錦蔬菜</kbd> 圖示（180°C・12 分）→ <kbd class="go">▶❚❚</kbd>；份量少（300–400 g）改 <b>8–10 分</b> <span class="src s">建議值</span>。</li>
+      <li>搖晃提醒響時拉出搖一搖。</li>
+    </ol>
+    <p><b>熟了沒：</b>邊緣微焦、甜椒皮起皺；叉子可輕鬆刺入花椰菜梗。</p>
+    <p class="tip">💡 兩種一起烤時，甜椒在第 6–7 分才加進去，免得太軟。</p>
+  </div>
+
+  <!-- 11 地瓜 -->
+  <div class="recipe" id="r-sweet-potato">
+    <h3>🍠 地瓜 <span class="mode m-st">蒸氣</span>／<span class="mode m-sf">蒸炸</span> <span class="src o">原廠</span>＋<span class="src s">建議值</span></h3>
+    <div class="table-wrap">
+    <table>
+      <tr><th>想要</th><th>模式・溫度・時間</th><th>份量</th></tr>
+      <tr><td><b>蒸地瓜</b>（鬆軟）</td><td><span class="mode m-st">蒸氣</span> 100°C・<b>50–75 分</b> <span class="src o">原廠</span></td><td>8 塊 × 約 100 g</td></tr>
+      <tr><td><b>烤地瓜</b>（綿密＋焦糖）</td><td><span class="mode m-sf">蒸炸</span> 180°C・<b>30–40 分</b> → <span class="mode m-af">氣炸</span> 200°C・<b>8–10 分</b> <span class="src s">建議值</span></td><td>中型 3–4 條 × 200–300 g</td></tr>
+    </table>
+    </div>
+    <ol class="steps">
+      <li>地瓜洗淨、<b>連皮擦乾</b>，不用包鋁箔，單層放炸籃 → 推回；水箱加水到 MAX。</li>
+      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> <b>180°C</b> → <kbd>🕘</kbd> <b>35 分</b> → <kbd class="go">▶❚❚</kbd>；第 18 分左右翻面一次。</li>
+      <li>響鈴 → <kbd>氣炸 Airfry</kbd> → <b>200°C</b> → <b>10 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+    </ol>
+    <p><b>熟了沒：</b>筷子或竹籤從最粗的地方插進去<b>毫無阻力</b>；外皮起皺、有點冒糖汁。</p>
+    <p class="tip">💡 粗細差很多時，細的先拿出來。蒸炸讓中心熟透綿密，氣炸段負責烤出焦糖香；純氣炸 200°C・35–45 分也可以，但比較乾。</p>
+  </div>
+
+  <!-- 12 便當 -->
+  <div class="recipe" id="r-bento">
+    <h3>🍱 隔夜便當加熱 <span class="mode m-st">蒸氣</span>（＋<span class="mode m-af">氣炸</span>）<span class="src s">建議值，依份量微調</span></h3>
+    <div class="facts">
+      <div><b>份量</b>1 個便當（約 400–500 g）</div>
+      <div><b>溫度</b>蒸氣 100°C（固定）</div>
+      <div><b>時間</b>冷藏 <b>12–15 分</b>；室溫 8–10 分</div>
+      <div><b>預熱</b>不用</div>
+      <div><b>翻面</b>不用；中途可翻鬆白飯</div>
+    </div>
+    <ol class="steps">
+      <li><b>換容器</b>：飯菜放進<b>不鏽鋼便當盒、陶瓷或耐熱玻璃碗</b>（不加蓋），整個放進炸籃。<b>塑膠盒、保鮮膜、紙盒不要放</b>。</li>
+      <li>白飯表面灑 <b>1 大匙水</b>，用筷子把飯撥鬆一點（中心才熱得透）。</li>
+      <li>水箱加水到 MAX。<kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd> → <kbd>🕘</kbd> + <kbd>︿</kbd> 到 <b>12 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li><b>便當裡有炸排骨／雞排</b>：先夾出來，飯菜蒸完後，把炸物放炸籃 → <kbd>氣炸</kbd> <b>200°C・3–4 分</b> → 放回便當上。</li>
+    </ol>
+    <p><b>熟了沒：</b>筷子插進飯的正中央停 5 秒，拔出來是燙的；整盒冒熱氣；中心 ≥ 75°C。</p>
+    <p class="tip">💡 綠葉青菜蒸太久會變黃，可最後 5 分再放。容器很燙，用夾子或隔熱手套拿。</p>
+  </div>
+
+  <!-- 13 包子饅頭 -->
+  <div class="recipe" id="r-buns">
+    <h3>🥟 蒸包子、饅頭 <span class="mode m-st">蒸氣</span>／<span class="mode m-sf">蒸炸</span> <span class="src s">建議值，依份量微調</span></h3>
+    <div class="table-wrap">
+    <table>
+      <tr><th>狀態</th><th>軟 Q 版：<span class="mode m-st">蒸氣</span> 100°C</th><th>外酥內軟版：<span class="mode m-sf">蒸炸</span> 160°C</th></tr>
+      <tr><td>冷藏／隔夜</td><td><b>8–10 分</b></td><td><b>8–10 分</b></td></tr>
+      <tr><td>冷凍（不用退冰）</td><td><b>15–18 分</b></td><td><b>14–16 分</b></td></tr>
+    </table>
+    </div>
+    <ol class="steps">
+      <li>水箱加水到 MAX。包子連<b>底紙</b>放進炸籃，<b>彼此間隔 2 cm</b>（會膨脹）→ 推回。</li>
+      <li><b>軟 Q 版</b>：<kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd> → <kbd>🕘</kbd> 到 <b>10 分</b>（冷凍 16 分）→ <kbd class="go">▶❚❚</kbd>。</li>
+      <li><b>外酥內軟版</b>（像烤饅頭）：<kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> <b>160°C</b> → <kbd>🕘</kbd> <b>9 分</b>（冷凍 15 分）→ <kbd class="go">▶❚❚</kbd>。</li>
+    </ol>
+    <p><b>熟了沒：</b>按壓中央會慢慢回彈、不硬；掰開中心冒熱氣、肉餡燙口。</p>
+    <p class="tip">💡 <b>不要用氣炸</b>回熱包子饅頭，外皮會變硬殼。底紙被包子壓著不會飛，但不要放空的烘焙紙。</p>
+  </div>
+
+  <!-- 14 蛋 -->
+  <div class="recipe" id="r-eggs">
+    <h3>🥚 蛋：水煮蛋／半熟蛋／溫泉蛋 <span class="mode m-st">蒸氣</span> <span class="src s">建議值，依份量微調</span></h3>
+    <div class="table-wrap">
+    <table>
+      <tr><th>想要</th><th><span class="mode m-st">蒸氣</span> 100°C 時間</th><th>口感</th></tr>
+      <tr><td><b>流心半熟蛋</b></td><td><b>6–7 分</b></td><td>蛋白剛凝固、蛋黃流動</td></tr>
+      <tr><td><b>溏心蛋</b>（拉麵蛋）</td><td><b>8–9 分</b></td><td>蛋黃濃稠如膏</td></tr>
+      <tr><td><b>全熟水煮蛋</b></td><td><b>12–14 分</b></td><td>蛋黃全凝、好剝殼</td></tr>
+    </table>
+    </div>
+    <p class="muted">以冰箱冷藏中型蛋（約 55–60 g）、單層 4–8 顆為準；室溫蛋少 1 分，大顆或放更多顆多 1–2 分。</p>
+    <ol class="steps">
+      <li>水箱加水到 MAX。冷藏蛋<b>直接</b>單層放炸籃（不用加水、不用容器）→ 推回。</li>
+      <li><kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd> → <kbd>🕘</kbd> 調時間（見上表）→ <kbd class="go">▶❚❚</kbd>。</li>
+      <li>響鈴<b>馬上</b>用夾子撈出泡<b>冰水 3–5 分</b>（止熟、好剝殼）。</li>
+    </ol>
+    <p id="r-eggs-onsen"><b>溫泉蛋：</b>真正的溫泉蛋需要 <b>65–68°C 低溫泡 30 分鐘左右</b>，本機蒸氣固定 100°C 做不到；最接近的是上表「流心半熟蛋」蒸 <b>5–6 分</b>後立刻泡冰水（蛋白比溫泉蛋凝固）。蒸炸能否設到 65°C 原廠未載明 <span class="tbc">待確認</span>，不建議用乾熱模式長時間低溫烤蛋。</p>
+    <p><b>熟了沒：</b>第一次先多蒸 1 顆當「試吃蛋」，剝開看熟度再調整下一批時間。</p>
+    <p class="tip">💡 <b>不要用氣炸做水煮蛋</b>（乾熱容易爆、蛋白變韌）。蛋殼有裂痕的不要蒸。</p>
+  </div>
+
+  <div class="box warn"><strong>⚠ 共通安全</strong>
+    <ul>
+      <li>炸鍋裡<b>不能倒水或油</b>（蒸氣靠水箱）；湯汁多的菜要裝在耐熱容器裡。</li>
+      <li>蒸炸、蒸氣後拉出炸鍋會冒熱蒸氣，臉手先讓開；容器、蛋、炸籃都很燙。</li>
+      <li>雞肉、豬肉、剩菜回熱中心都要到 <b>75°C 以上</b>才安全；剩菜只回熱一次。</li>
+    </ul>
+  </div>
+  <p class="muted">原廠數值：NA547 繁中手冊食物表、ROW 版快速指南 110V 預設表（見 <a href="#sources">資料來源</a>）。蒸炸／蒸氣／氣炸三種方式回熱剩菜的說法見飛利浦 5000 系列蒸氣氣炸鍋產品資料。其餘標「建議值」的時間溫度是依原廠食物表比例推算並參考一般蒸烤爐與氣炸鍋料理經驗（含食品安全中心溫度 75°C 的通用建議），請依份量、大小與品牌微調。</p>
+</section>
+
+<!-- 清潔 -->
+<section id="clean">
+  <h2><span class="num">9</span>清潔保養</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>頻率</th><th>要做的事</th></tr>
+    <tr><td><b>每次使用後</b></td><td>關機拔插頭、放涼 → 倒掉炸鍋底部的油 → 炸籃、炸鍋、水箱用溫水＋洗碗精＋軟海綿清洗 → 機身內外用微濕軟布擦</td></tr>
+    <tr><td><b>每次用蒸氣後</b></td><td>擦乾烹調室內的凝結水；水箱倒掉剩水晾乾</td></tr>
+    <tr><td><b>油垢累積時</b></td><td>跑一次「蒸氣清潔」（下方步驟）</td></tr>
+    <tr><td><b>加熱板有殘渣</b></td><td>用軟～中硬毛刷清（不可用鋼刷、硬刷）</td></tr>
+    <tr><td><b>第一次使用／很久沒用</b></td><td>原廠建議跑一次蒸氣清潔，清水路與烹調室</td></tr>
+    <tr><td><b>除垢燈閃（蒸氣累積 20 小時）</b></td><td>執行 <a href="#descale">除垢</a></td></tr>
+  </table>
+  </div>
+
+  <h3>哪些可以進洗碗機</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>零件</th><th>水龍頭沖洗</th><th>洗碗機</th><th>擦拭</th><th>菜瓜布</th></tr>
+    <tr><td>水箱、水箱蓋</td><td>✔</td><td>✘</td><td>✔</td><td>✘</td></tr>
+    <tr><td>炸鍋、炸籃</td><td>✔</td><td>✔</td><td>✔</td><td>✘</td></tr>
+    <tr><td>機身（含導軌）</td><td>✘</td><td>✘</td><td>✔</td><td>✘</td></tr>
+  </table>
+  </div>
+  <p class="muted">依原廠快速指南的清潔圖表。機身絕對不能泡水或在水龍頭下沖。</p>
+  <div class="box tip"><strong>💡 頑固殘渣</strong>炸籃或炸鍋泡在加洗碗精的熱水裡 10–15 分鐘再洗；油漬洗不掉可用油汙清潔劑。<b>不要用鹼性清潔劑、金屬鏟或研磨性用品</b>（會傷不沾塗層）。</div>
+
+  <h3>蒸氣清潔（SteamClean）步驟</h3>
+  <ol>
+    <li>確認出風口沒對著插座、旁邊沒其他家電、離牆 ≥15 cm。</li>
+    <li>水箱加純淨水到 MAX，裝回底座、蓋好。</li>
+    <li>點 <kbd>⏻</kbd> → 點 <kbd>蒸氣清潔</kbd> → 按 <kbd class="go">▶❚❚</kbd>。</li>
+    <li>蒸氣階段結束時機器會<b>連續嗶聲、蒸氣清潔圖示閃爍</b>。</li>
+    <li>戴隔熱手套拉出炸鍋與炸籃，倒掉水並清洗（油垢還在就用洗碗精＋海綿再洗）。</li>
+    <li>把炸籃與炸鍋推回 → 按 <kbd class="go">▶❚❚</kbd> 開始 <b>5 分鐘烘乾</b>。</li>
+    <li>再嗶聲＝完成。</li>
+  </ol>
+  <p class="muted">時間：完整手冊寫「20 分鐘蒸氣＋5 分鐘烘乾，共 25 分鐘」；快速指南寫「15 分鐘後（螢幕剩 5 分）嗶聲提醒」，兩份不一致 <span class="tbc">待確認</span>，以機器嗶聲為準。蒸氣清潔時背後會冒比平常多的蒸氣，屬正常。</p>
+</section>
+
+<!-- 除垢 -->
+<section id="descale">
+  <h2><span class="num">10</span>除垢（Descaling）</h2>
+  <div class="box info"><strong>什麼時候要做</strong>
+    <ul>
+      <li>蒸氣類功能累積使用 <b>20 小時</b>，螢幕除垢提醒會亮起閃爍。</li>
+      <li>手冊另一處寫「每使用蒸氣功能 10 小時後必須除垢」，兩處不一致 <span class="tbc">待確認</span>；台灣自來水偏硬的地區建議提早做。</li>
+      <li>出現 <b>E15</b> 或蒸氣變少、缺水燈閃但水是滿的，也要除垢。</li>
+      <li><b>沒有除垢、或用非飛利浦除垢劑，保固會失效。</b></li>
+    </ul>
+  </div>
+  <h3>步驟（全程約 25 分鐘以上）</h3>
+  <ol>
+    <li>水箱倒入 <b>60 ml 飛利浦除垢劑 CA6700</b>（另購），再加純淨水到 MAX，攪拌均勻。</li>
+    <li>拉出水箱底座，水箱蓋蓋緊，放回底座。</li>
+    <li>點 <kbd>⏻</kbd> 開機。</li>
+    <li><b>長按 <kbd>蒸氣清潔</kbd> 2 秒</b> → 按 <kbd class="go">▶❚❚</kbd> 開始除垢。</li>
+    <li>約 25 分鐘後嗶聲 → 戴隔熱手套拉出炸鍋，<b>倒掉裡面的水</b>。</li>
+    <li>倒空水箱剩下的水，<b>改裝清水</b>（純淨水）到 MAX，裝回。</li>
+    <li>炸籃、炸鍋推回 → 按 <kbd class="go">▶❚❚</kbd> 繼續（清水沖洗階段）。</li>
+    <li>再嗶聲＝除垢結束，除垢圖示熄滅。拉出炸籃、炸鍋，連同水箱用水沖乾淨。</li>
+  </ol>
+  <div class="box warn"><strong>⚠ 不能用醋</strong>不可用含硫酸、鹽酸、磺胺酸或醋酸（醋）的除垢液，會傷水路又溶不掉水垢。手冊另提到：若用檸檬酸，可用 <b>40 g 食品級檸檬酸粉＋800 ml 水</b>調成除垢液——但同一份手冊也寫「只能用 CA6700，否則保固失效」，為保固起見建議用 CA6700。</div>
+</section>
+
+<!-- 疑難排解 -->
+<section id="trouble">
+  <h2><span class="num">11</span>錯誤碼與疑難排解</h2>
+  <h3>錯誤碼</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>顯示</th><th>原因</th><th>處理</th></tr>
+    <tr><td><b>E1</b></td><td>機器放在太冷的地方</td><td>室溫靜置至少 15 分鐘再插電；仍顯示就聯絡客服</td></tr>
+    <tr><td><b>E4～E12</b></td><td>裝置可能故障</td><td>拔插頭再插回；沒好就聯絡客服</td></tr>
+    <tr><td><b>E15</b></td><td>內部水管堵塞</td><td>執行 <a href="#descale">除垢</a>；沒好就聯絡客服</td></tr>
+    <tr><td>💧 無水燈閃</td><td>水箱沒水／沒裝好／水管堵塞</td><td>加純淨水；按壓水箱確認裝牢；仍閃就除垢</td></tr>
+    <tr><td>除垢圖示閃</td><td>除垢提醒</td><td>執行除垢</td></tr>
+  </table>
+  </div>
+  <h3>常見問題</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>問題</th><th>可能原因</th><th>解決方法</th></tr>
+    <tr><td rowspan="3">無法開機</td><td>沒插電</td><td>確認插頭插好</td></tr>
+    <tr><td>同插座接太多電器</td><td>換插座、檢查保險絲／斷路器</td></tr>
+    <tr><td>沒按開關</td><td>點 <kbd>⏻</kbd></td></tr>
+    <tr><td rowspan="4">冒白煙</td><td>食材油脂多</td><td>小心倒掉炸鍋多餘的油再繼續</td></tr>
+    <tr><td>炸鍋有上次的油垢</td><td>每次用完徹底清潔炸鍋與炸籃</td></tr>
+    <tr><td>麵包粉／裹粉沒黏牢</td><td>裹粉後壓實</td></tr>
+    <tr><td>醃料、肉汁噴濺</td><td>入鍋前把食材拍乾</td></tr>
+    <tr><td rowspan="3">自製薯條不好吃</td><td>馬鈴薯品種不對</td><td>用偏粉質的新鮮馬鈴薯，別冰冰箱</td></tr>
+    <tr><td>放太多</td><td>依手冊份量</td></tr>
+    <tr><td>沒中途搖</td><td>中途拉出搖晃</td></tr>
+    <tr><td rowspan="4">蒸氣量不足</td><td>水箱水不夠</td><td>加水</td></tr>
+    <tr><td>水箱沒裝好</td><td>按壓水箱確認裝牢</td></tr>
+    <tr><td>進水口髒或堵塞</td><td>徹底清洗沖洗</td></tr>
+    <tr><td>蒸氣產生器水垢</td><td>除垢；沒改善就聯絡客服</td></tr>
+    <tr><td rowspan="2">漏水</td><td>水箱沒裝好或破裂</td><td>重新安裝、檢查裂痕；破了聯絡客服</td></tr>
+    <tr><td>摔過、內部管路受損</td><td>聯絡客服</td></tr>
+    <tr><td>用完烹調室有水</td><td>蒸氣凝結</td><td>正常，用軟濕布擦乾</td></tr>
+    <tr><td>牆面有水氣</td><td>蒸氣、蒸氣清潔、除垢時排出較多蒸氣</td><td>正常；離牆 ≥15 cm、出風口不對插座、旁邊不放家電、擦乾</td></tr>
+    <tr><td>內部有怪聲</td><td>風扇與水泵運轉</td><td>正常；聲音明顯變大才聯絡客服</td></tr>
+    <tr><td>炸鍋內有小片剝落點</td><td>放入炸籃時角度歪、撞到鍋壁</td><td>垂直放入炸籃；材質符合食品安全，不會造成傷害</td></tr>
+    <tr><td>外殼使用時會燙</td><td>內部熱度傳到外部</td><td>正常；有高溫圖示的地方不要碰</td></tr>
+  </table>
+  </div>
+  <p class="muted">飛利浦廚房家電客服（台灣飛軒理）：<b>0800-231-368</b>（週一～五 9:00–20:00、週六 9:00–18:00，國定假日及週日休息；時間依官網公告）。</p>
+</section>
+
+<!-- 安全 -->
+<section id="safety">
+  <h2><span class="num">12</span>安全注意事項（原廠重點整理）</h2>
+  <ul>
+    <li>不要放在瓦斯爐、電爐、電熱板旁或烤箱裡；<b>機身不可泡水或沖水</b>，不要讓水進入機身。</li>
+    <li><b>炸鍋裡不可裝油</b>；食材一定放在炸籃裡，不要碰到加熱板；不超過 MAX 線。</li>
+    <li>運作時不要蓋住進／出風口；手和臉遠離出風口蒸氣；拉出炸鍋時小心熱蒸氣。</li>
+    <li>只接<b>接地插座</b>並有漏電斷路器保護；電源線遠離高溫表面；電源線損壞要由飛利浦或授權維修更換。</li>
+    <li>背後、兩側、上方留 ≥15 cm；正面導軌離檯面邊緣 ≥2 cm；<b>出風口不朝插座</b>；不要讓電扇或冷氣直吹出風口。</li>
+    <li>使用環境 5～40°C；不可無人看顧；孩童需監督。</li>
+    <li>用完拔插頭，清潔或搬動前放涼約 30 分鐘；搬動時水平拿穩、支撐前方。</li>
+    <li>搖晃或移動炸鍋時<b>不要按炸籃釋放鈕</b>；倒出食物時小心配件掉出。</li>
+    <li>只限家用；不要用外接定時器或遙控插座操作。</li>
+    <li>20 分鐘沒按鍵會自動斷電。</li>
+  </ul>
+</section>
+
+<!-- 耗材 -->
+<section id="buy">
+  <h2><span class="num">13</span>耗材、App 與購買</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>品項</th><th>說明</th></tr>
+    <tr><td><b>飛利浦除垢劑 CA6700/55</b></td><td>除垢專用，每次 60 ml；不隨機附贈，飛利浦家電官方購物網（philips-da.com.tw）等通路有售</td></tr>
+    <tr><td>純淨水／蒸餾水</td><td>蒸氣、蒸炸、清潔、除垢都建議用，可減少水垢</td></tr>
+    <tr><td>耐熱容器（烤盅、矽膠盤）</td><td>蒸米飯、蒸蛋、湯汁多的料理用</td></tr>
+    <tr><td>原廠配件（炸籃、水箱等）</td><td>可向客服或授權維修中心詢問 <span class="tbc">待確認</span></td></tr>
+  </table>
+  </div>
+  <div class="box info"><strong>App（HomeID）</strong>說明書封面的 QR code 連到 <b>home.id</b>：註冊產品、下載 <b>HomeID App</b>（食譜與逐步教學）、快速上手影片、數位手冊、客服。<b>本機沒有 Wi-Fi／藍牙連線</b>（原廠資料未列連網功能），App 不能遙控機器，只看食譜。</div>
+  <div class="box tip"><strong>保固</strong>原廠全球 2 年保固；官網購買免登錄，其他通路請到 home.id 或飛利浦家電官網登錄。誤用、未除垢或使用非原廠除垢劑會使保固失效。</div>
+</section>
+
+<!-- 規格 -->
+<section id="spec">
+  <h2><span class="num">14</span>產品規格（台灣版 NA547/07）</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>項目</th><th>規格</th></tr>
+    <tr><td>產品名稱</td><td>飛利浦 5000 系列蒸氣滑軌氣炸鍋 7.2 公升（通路名：星視界 Plus 蒸氣透視海星氣炸鍋）</td></tr>
+    <tr><td>型號</td><td>NA547/07</td></tr>
+    <tr><td>容量</td><td>7.2 L（單一炸籃）</td></tr>
+    <tr><td>電源／功率</td><td>110V／60Hz、1600 W</td></tr>
+    <tr><td>尺寸（寬×深×高）</td><td>約 41 × 46 × 33 cm（通路標示）</td></tr>
+    <tr><td>重量</td><td>約 5.9 kg（通路標示）<span class="tbc">待確認</span></td></tr>
+    <tr><td>溫度範圍</td><td>40～200°C（蒸氣模式固定 100°C）</td></tr>
+    <tr><td>定時範圍</td><td>1 分鐘～24 小時（通路標示）</td></tr>
+    <tr><td>烹調模式</td><td>氣炸、蒸炸、蒸氣；9 種預設圖示（通路稱「17 種料理模式」）</td></tr>
+    <tr><td>其他功能</td><td>保溫、最愛、搖晃提醒、爐內照明、透視窗、蒸氣清潔、除垢程式、20 分鐘自動斷電</td></tr>
+    <tr><td>技術</td><td>RapidAir Plus 熱風、海星底盤（通路說法）</td></tr>
+    <tr><td>水箱</td><td>右側外掛、可拆；容量 <span class="tbc">待確認</span></td></tr>
+    <tr><td>塗層</td><td>不沾塗層（通路標示 PFAS Free 陶瓷塗層）</td></tr>
+    <tr><td>連網</td><td>無</td></tr>
+    <tr><td>BSMI</td><td>R3D904（通路標示）</td></tr>
+    <tr><td>保固</td><td>2 年</td></tr>
+  </table>
+  </div>
+</section>
+
+<!-- 來源 -->
+<section id="sources">
+  <h2><span class="num">15</span>資料來源</h2>
+  <ul>
+    <li><a href="https://dam.versuni.com/m/6970327a6d0cd5c7/original/KA_2025_NA547_User-Manual_ROW.pdf" target="_blank" rel="noopener">NA547 原廠使用手冊（ROW 版，含繁體中文 p.265–296）</a>：操作步驟、食物表、預設表、清潔、除垢、疑難排解</li>
+    <li><a href="https://dam.versuni.com/m/557fe354ddbe73b7/original/KA_2025_NA547_IIB-QSG_ROW.pdf" target="_blank" rel="noopener">NA547 原廠快速指南（ROW 版，含 110V 預設時間表、面板圖、清潔圖表）</a></li>
+    <li><a href="https://dam.versuni.com/m/741ee446df251aeb/original/KA_2025_NA547_QSG_EU.pdf" target="_blank" rel="noopener">NA547 快速指南（EU 版）</a></li>
+    <li><a href="https://www.philips.com.tw/c-p/NA547_07/novaplus-philips-airfryer-5000-series-with-steam-and-rail-7.2L" target="_blank" rel="noopener">飛利浦台灣官方產品頁 NA547/07</a></li>
+    <li><a href="https://www.philips-da.com.tw/products/na547" target="_blank" rel="noopener">飛利浦家電官方購物網 NA547 商品頁（台灣規格表、FAQ）</a></li>
+    <li><a href="https://www.home.id/zh-TW/NA547" target="_blank" rel="noopener">home.id NA547 支援頁</a></li>
+    <li><a href="https://www.philips-da.com.tw/pages/%E5%8F%B0%E7%81%A3%E9%A3%9B%E5%88%A9%E6%B5%A6%E6%8E%88%E6%AC%8A%E7%B6%AD%E4%BF%AE%E6%9C%8D%E5%8B%99%E4%B8%AD%E5%BF%83" target="_blank" rel="noopener">台灣飛利浦授權維修服務中心／客服專線</a></li>
+  </ul>
+  <p class="muted">照片：photos/S__45203476_0.jpg（機身正面）、photos/S__45203474_0.jpg（說明書封面，型號 NA547）。</p>
+</section>
+
+</main>
+
+<footer>
+  依原廠 NA547 繁中手冊與快速指南整理；標「建議」「一般經驗」者非原廠數值，標「待確認」者原廠資料不一致或未載明。整理日期 2026-12-05。
+</footer>
+
+
+<a href="../index.html" id="hub-back" style="position:fixed;right:14px;bottom:14px;z-index:99;background:#2f6f5e;color:#fff;padding:9px 14px;border-radius:999px;text-decoration:none;font:600 14px/1 -apple-system,'Microsoft JhengHei',sans-serif;box-shadow:0 3px 10px rgba(0,0,0,.25)">🏠 全部家電</a>
+</body>
+</html>

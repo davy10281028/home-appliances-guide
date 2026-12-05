@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIGER 虎牌 壓力IH電子鍋 JRI-C060〈炊きたて〉使用手冊（中文速查）</title>
+<style>
+  :root {
+    --bg: #f6f7f8; --card: #ffffff; --ink: #1f2328; --muted: #5f6670;
+    --accent: #d9690b; --accent-soft: #fdf0e3; --line: #e2e5e9;
+    --warn: #b3261e; --warn-soft: #fdecea; --ok: #1e7a4c; --ok-soft: #e6f4ec;
+    --info: #1d5fa8; --info-soft: #e8f0fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15171a; --card: #1f2226; --ink: #eceef1; --muted: #a7aeb8;
+      --accent: #ffa24d; --accent-soft: #3a2a1a; --line: #33373d;
+      --warn: #ff8a80; --warn-soft: #3d2322; --ok: #7dd3a8; --ok-soft: #1f3329;
+      --info: #8fb8ee; --info-soft: #1d2a3b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.7; font-size: 16px;
+  }
+  header.hero {
+    background: linear-gradient(135deg, #1f2328, #3b4048); color: #fff;
+    padding: 28px 20px 22px;
+  }
+  header.hero h1 { margin: 0 0 4px; font-size: 1.5rem; letter-spacing: .02em; }
+  header.hero p { margin: 0; opacity: .85; font-size: .95rem; }
+  header.hero .tag {
+    display: inline-block; background: #d9690b; color: #fff; border-radius: 999px;
+    padding: 2px 10px; font-size: .8rem; margin-bottom: 8px;
+  }
+  nav.toc {
+    position: sticky; top: 0; z-index: 10; background: var(--card);
+    border-bottom: 1px solid var(--line); overflow-x: auto; white-space: nowrap;
+    padding: 8px 12px; -webkit-overflow-scrolling: touch;
+  }
+  nav.toc a {
+    display: inline-block; color: var(--ink); text-decoration: none; font-size: .9rem;
+    padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); margin-right: 6px;
+  }
+  nav.toc a:hover { background: var(--accent); color: #fff; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 18px 10px; margin: 16px 0;
+  }
+  h2 { margin: 0 0 10px; font-size: 1.25rem; display: flex; align-items: center; gap: 8px; }
+  h2 .num {
+    background: var(--accent); color: #fff; width: 28px; height: 28px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center; font-size: .9rem; flex: none;
+  }
+  h3 { font-size: 1.05rem; margin: 18px 0 6px; }
+  ol, ul { padding-left: 1.3em; margin: 6px 0 12px; }
+  li { margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: .93rem; }
+  th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); white-space: nowrap; }
+  .table-wrap { overflow-x: auto; }
+  .box { border-radius: 10px; padding: 10px 14px; margin: 10px 0 14px; font-size: .95rem; }
+  .box.warn { background: var(--warn-soft); border-left: 4px solid var(--warn); }
+  .box.tip  { background: var(--ok-soft);   border-left: 4px solid var(--ok); }
+  .box.info { background: var(--info-soft); border-left: 4px solid var(--info); }
+  .box strong:first-child { display: block; margin-bottom: 2px; }
+  kbd {
+    display: inline-block; font-family: inherit; font-size: .85em; font-weight: 600;
+    border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px;
+    padding: 0 6px; background: var(--bg); white-space: nowrap;
+  }
+  kbd.go { background: var(--accent); color: #fff; border-color: var(--accent); }
+  kbd.menu { background: #3b4048; color: #fff; border-color: #3b4048; border-radius: 999px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin: 10px 0 14px; }
+  .chip { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: var(--bg); }
+  .chip b { display: block; }
+  .chip small { color: var(--muted); }
+  .muted { color: var(--muted); font-size: .88rem; }
+  .pend { display: inline-block; font-size: .75em; font-weight: 700; color: #fff; background: #8a5a14; border-radius: 6px; padding: 0 6px; margin-left: 2px; white-space: nowrap; }
+  .src { display: inline-block; font-size: .75em; font-weight: 700; border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+  .src.o { background: var(--ok-soft); color: var(--ok); border: 1px solid var(--ok); }
+  .src.s { background: var(--info-soft); color: var(--info); border: 1px solid var(--info); }
+  footer { text-align: center; color: var(--muted); font-size: .82rem; padding: 10px 16px 40px; }
+  footer a, section a { color: var(--accent); }
+  .quick ol li { margin: 6px 0; }
+  figure { margin: 10px 0 14px; text-align: center; }
+  figure img { max-width: 100%; max-height: 420px; border-radius: 10px; border: 1px solid var(--line); }
+  figcaption { color: var(--muted); font-size: .82rem; margin-top: 4px; }
+  .photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+
+  /* 操作面板示意 */
+  .panel {
+    background: linear-gradient(180deg, #2b2f35, #17191c); color: #eee; border-radius: 28px;
+    padding: 16px 14px 18px; margin: 10px auto 14px; max-width: 520px; font-size: .78rem;
+  }
+  .panel .brand { text-align: center; color: #cfd3d8; letter-spacing: .15em; font-weight: 700; margin-bottom: 8px; }
+  .panel .row1 { display: grid; grid-template-columns: 1fr 3fr 1fr; gap: 10px; align-items: center; }
+  .panel .side { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+  .panel .side .lab { color: #aaa; font-size: .7rem; }
+  .panel .k {
+    background: #34383e; border: 1px solid #4a4f56; border-radius: 12px; padding: 6px 4px; text-align: center;
+    width: 100%; max-width: 92px; line-height: 1.25;
+  }
+  .panel .k small { display: block; color: #b9bec5; font-size: .64rem; }
+  .panel .k .lamp { display: block; width: 14px; height: 3px; border-radius: 2px; background: #888; margin: 0 auto 3px; }
+  .panel .screen { background: #b9c0b4; color: #1d2320; border-radius: 8px; padding: 6px 8px; min-height: 112px; }
+  .panel .screen .menus { font-size: .6rem; line-height: 1.35; letter-spacing: .02em; }
+  .panel .screen .menus b { border: 1px solid #1d2320; padding: 0 2px; }
+  .panel .screen .digits { font-family: monospace; font-size: 1.8rem; text-align: center; letter-spacing: .08em; margin: 2px 0 0; }
+  .panel .screen .onigiri { font-size: .6rem; }
+  .panel .row2 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 14px auto 10px; max-width: 360px; }
+  .panel .row2 .k { max-width: none; padding: 10px 4px; font-size: .9rem; font-weight: 700; color: #fff; }
+  .panel .row2 .k.cook { background: #d9690b; border-color: #d9690b; }
+  .panel .hook { width: 110px; height: 34px; margin: 0 auto; border-radius: 10px; background: linear-gradient(180deg, #d5d8dc, #8d939b); color: #222; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .72rem; }
+  .panel .cap { text-align: center; color: #aaa; font-size: .7rem; margin-top: 4px; }
+  ol.steps { margin: 0; padding-left: 1.2em; font-size: .93rem; }
+  ol.steps li { margin: 2px 0; }
+  .cycle { font-size: .88rem; background: var(--bg); border: 1px dashed var(--line); border-radius: 10px; padding: 8px 12px; margin: 8px 0 12px; line-height: 2; }
+  .cycle span { white-space: nowrap; }
+  .grid a.chip { color: var(--ink); text-decoration: none; }
+  .grid a.chip:hover { border-color: var(--accent); }
+  #recipes h3 { border-top: 1px dashed var(--line); padding-top: 14px; margin-top: 22px; }
+  td.c, th.c { text-align: center; }
+  @media (max-width: 560px) {
+    .panel .row1 { grid-template-columns: 1fr 2.4fr 1fr; gap: 6px; }
+    .panel .screen .digits { font-size: 1.4rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="tag">壓力IH電子鍋・日本內銷 100V</span>
+  <h1>TIGER 虎牌 壓力IH電子鍋〈炊きたて〉ご泡火炊き</h1>
+  <p>型號 JRI-C060（JRI-C 型，3.5 合／約 1～3.5 人份，日本國內 100V 專用）・中文速查手冊</p>
+</header>
+
+<nav class="toc">
+  <a href="#quick">⚡ 30 秒速查</a>
+  <a href="#first">首次使用</a>
+  <a href="#parts">面板</a>
+  <a href="#rice">煮白飯</a>
+  <a href="#menu">16 種選單</a>
+  <a href="#best">★ 什麼米用哪個</a>
+  <a href="#keep">保溫/再加熱</a>
+  <a href="#timer">預約</a>
+  <a href="#cook">調理</a>
+  <a href="#recipes">★ 常用食譜</a>
+  <a href="#settings">設定</a>
+  <a href="#clean">清潔</a>
+  <a href="#trouble">故障排除</a>
+  <a href="#safety">安全</a>
+  <a href="#taiwan">★ 台灣 110V 使用</a>
+  <a href="#supplies">耗材</a>
+  <a href="#spec">規格</a>
+</nav>
+
+<main>
+
+<!-- 速查 -->
+<section id="quick" class="quick">
+  <h2><span class="num">⚡</span>30 秒速查：最常用的操作</h2>
+  <p class="muted">本機操作邏輯：<b>按 <kbd class="menu">メニュー ◀|▶</kbd> 選選單</b>（螢幕上的選單名稱會被框起來）→（白米可再按 <kbd>炊きわけ</kbd> 調軟硬）→ 按 <kbd class="go">炊飯 / 無洗米</kbd> 開始。要停止任何動作都按 <kbd>取消</kbd>。開蓋按前方銀色的 <b>フックボタン（開蓋鈕）</b>。</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>我要…</th><th>怎麼做</th></tr>
+    <tr><td>煮一鍋白飯</td><td>用<b>附的量杯</b>量米 → 洗米 → 水加到內鍋「白米」刻度 → 內鍋放回、關蓋、插電 → <kbd class="menu">メニュー ◀|▶</kbd> 選「白米」→ <kbd class="go">炊飯 / 無洗米</kbd> 按 <b>1 次</b>（約 43～57 分）（<a href="#rice">詳細步驟</a>）</td></tr>
+    <tr><td>煮免洗米（無洗米）</td><td>同上，但 <kbd class="go">炊飯 / 無洗米</kbd> 按 <b>2 次</b>，螢幕亮「無洗米」</td></tr>
+    <tr><td>趕時間，只煮 1 碗（0.5～1 合）</td><td>選「<b>少量高速</b>」→ <kbd class="go">炊飯</kbd>，約 <b>15～20 分</b>（不能預約）</td></tr>
+    <tr><td>趕時間，量比較多</td><td>選「<b>早炊き</b>（快煮）」→ <kbd class="go">炊飯</kbd>，約 25～39 分，口感偏硬</td></tr>
+    <tr><td>早上起床／下班回家剛好煮好</td><td>選選單 → <kbd>予約</kbd> 選「予約1」或「予約2」→ <kbd>時 | 分</kbd> 設定<b>煮好的時間</b> → <kbd class="go">炊飯</kbd>（<a href="#timer">預約步驟</a>，12 小時以內）</td></tr>
+    <tr><td>白飯要偏 Q 或偏乾爽</td><td>選「白米」後按 <kbd>炊きわけ</kbd>：<b>しゃっきり</b>（乾爽）／標準／<b>もっちり</b>（Q 黏）</td></tr>
+    <tr><td>吃之前把保溫中的飯加熱</td><td>保溫燈亮著 → 飯先翻鬆、灑 1～2 大匙水 → <kbd class="go">炊飯 / 無洗米</kbd>，完成嗶 3 聲（<a href="#keep">再加熱</a>）</td></tr>
+    <tr><td>停止保溫／取消</td><td>按 <kbd>取消</kbd>（保溫燈熄滅）</td></tr>
+    <tr><td>煮粥／糙米／燉煮</td><td>選「おかゆ（粥）」「玄米（糙米）」或「調理（燉煮）」（<a href="#menu">選單一覽</a>、<a href="#cook">調理</a>）</td></tr>
+    <tr><td>內鍋有異味／煮完料理後</td><td>選「クリーニング（清潔）」：內鍋加水到「白米」刻度 1 → <kbd class="go">炊飯</kbd>，約 27 分（<a href="#cleaning">清潔程序</a>）</td></tr>
+  </table>
+  </div>
+  <div class="box warn"><strong>⚠ 最重要的三條</strong>
+    <ul>
+      <li><b>煮飯中絕對不要開蓋</b>：這是壓力鍋（約 1.25 大氣壓），內容物會噴出燙傷。螢幕「圧力」字樣亮著時都不能開。</li>
+      <li><b>蒸氣孔（蓋子後方）不要靠近臉和手</b>，上方不要有櫃子；不可蓋布、不可放在 IH 爐上或地毯上。</li>
+      <li>本機是<b>日本 100V 專用</b>，台灣是 110V，建議加裝 <b>110V→100V 降壓器（1500W 級）</b>；日本保固在台灣<b>無效</b>（<a href="#taiwan">詳見台灣使用注意</a>）。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 首次使用 -->
+<section id="first">
+  <h2><span class="num">1</span>第一次使用前要做的事</h2>
+  <ol>
+    <li><b>清點配件</b>：飯匙（しゃもじ，可直立）、量杯（計量カップ，一杯＝1 合＝0.18 L≈150 g 米）。</li>
+    <li><b>清洗</b>：內鍋、內蓋（內ぶた）、飯匙、量杯用中性洗碗精＋軟海綿洗淨、擦乾（<a href="#clean">清潔方法</a>）。</li>
+    <li><b>設定時鐘</b>：出廠沒設時間，螢幕「0:00」閃爍 → 按 <kbd>時 | 分</kbd> 進入時鐘設定（時鐘圖示亮）→ <kbd>時</kbd> 調小時、<kbd>分</kbd> 調分鐘（長按快轉）→ <kbd class="go">炊飯 / 無洗米</kbd> 確定。時間是 24 小時制。<b>時鐘沒設好就不能預約。</b></li>
+    <li><b>（台灣使用者）先接好降壓器</b>再插電（<a href="#taiwan">怎麼選</a>）。</li>
+  </ol>
+  <div class="box info"><strong>內建鋰電池</strong>拔掉插頭後時鐘和預約時間仍會記住。鋰電池壽命約 4～5 年（拔插頭狀態下），沒電時插電會出現「0:00」閃爍；一般煮飯仍可用，但時鐘、預約、保溫經過時間會在拔插頭後消失。<b>電池不能自行更換</b>（需送修、付費）。</div>
+  <div class="box tip"><strong>💡 實用建議（非原廠手冊內容）</strong>
+    <ul>
+      <li>新機剛開始可能有塑膠味，屬正常；在意的話先跑一次 <a href="#cleaning">クリーニング</a>。</li>
+      <li>量米一定要用本機附的量杯；其他電鍋的米杯容量可能不同，水量會不準。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 面板 -->
+<section id="parts">
+  <h2><span class="num">2</span>操作面板與各部位</h2>
+  <div class="panel" aria-label="操作面板示意圖">
+    <div class="brand">TIGER</div>
+    <div class="row1">
+      <div class="side">
+        <span class="lab">圧力IH</span>
+        <div class="k"><span class="lamp"></span>保温<small>保溫</small></div>
+        <div class="k">時 | 分<small>時鐘/時間</small></div>
+      </div>
+      <div class="screen">
+        <div class="menus"><b>エコ炊き</b> 白米 極うま 早炊き 少量高速<br>少量炊き 冷凍ご飯 雑穀 麦めし 玄米<br>おかゆ おこわ 炊込み 調理 クリーニング</div>
+        <div class="digits">9:35</div>
+        <div class="onigiri">おにぎり</div>
+      </div>
+      <div class="side">
+        <span class="lab">炊きたて</span>
+        <div class="k">炊きわけ<small>軟硬</small></div>
+        <div class="k">メニュー<br>◀ | ▶<small>選單</small></div>
+      </div>
+    </div>
+    <div class="row2">
+      <div class="k">取消<small>取消/停止</small></div>
+      <div class="k cook"><span class="lamp" style="background:#fff"></span>炊飯<small style="color:#fff">無洗米</small></div>
+      <div class="k"><span class="lamp"></span>予約<small>預約</small></div>
+    </div>
+    <div class="hook">フックボタン</div>
+    <div class="cap">↑ 開蓋鈕：按下蓋子彈開</div>
+  </div>
+  <p class="muted" style="text-align:center">↑ 依實機照片與原廠說明書 P.15 描繪。「おにぎり（飯糰）」印在螢幕左下角，選到它時螢幕下方會亮▼。</p>
+
+  <div class="table-wrap">
+  <table>
+    <tr><th>按鍵／燈</th><th>功能</th></tr>
+    <tr><td><kbd>保温</kbd>（保溫）＋保溫燈</td><td>手動開始保溫。煮好會自動保溫，燈亮＝保溫中。保溫中按住 <kbd>時</kbd> 可看已保溫幾小時（最多顯示 24h）</td></tr>
+    <tr><td><kbd>時 | 分</kbd></td><td>設定時鐘、預約時間、預約吸水時間、調理時間。左半邊＝時（加），右半邊＝分（加／減，依功能而定），長按快轉</td></tr>
+    <tr><td><kbd>炊きわけ</kbd>（炊煮軟硬）</td><td>只對「白米」有效：しゃっきり（乾爽）→ 標準 → もっちり（Q 黏）三段循環，螢幕上用點點表示</td></tr>
+    <tr><td><kbd class="menu">メニュー ◀|▶</kbd></td><td>切換選單，每按一下框框（或▼）移動一格；選到後約 10 秒會顯示該選單的預估炊煮時間</td></tr>
+    <tr><td><kbd>取消</kbd></td><td>停止炊煮、停止保溫、取消設定。鍵中央有凸點（方便視障者辨識）</td></tr>
+    <tr><td><kbd class="go">炊飯 / 無洗米</kbd>＋炊飯燈</td><td>開始炊煮（也是各種設定的「確定」鍵）。<b>按 1 次＝一般米、按 2 次＝免洗米</b>（約 20 秒內再按一次可取消無洗米）。保溫中按＝再加熱</td></tr>
+    <tr><td><kbd>予約</kbd>（預約）＋預約燈</td><td>每按一下切換「予約1」→「予約2」→「吸水予約」。長按約 3 秒進入隱藏設定（<a href="#settings">音量等</a>）</td></tr>
+    <tr><td>フックボタン（開蓋鈕）</td><td>蓋子前方銀色按鈕，按下開蓋。搬動本機時<b>不要按到</b>，也不要抓蓋子搬</td></tr>
+  </table>
+  </div>
+
+  <h3>螢幕常見顯示</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>顯示</th><th>意思</th></tr>
+    <tr><td>約 48 分</td><td>選單的預估炊煮時間（選單後約 10 秒）或開始後的剩餘時間</td></tr>
+    <tr><td>圧力</td><td>正在加壓，<b>不能開蓋</b>；洩壓後約 3 分鐘熄滅</td></tr>
+    <tr><td>保温中 ＋ 時間</td><td>保溫中；按 <kbd>時</kbd> 可看保溫經過時數（0h～24h）</td></tr>
+    <tr><td>あと 5 分</td><td>再加熱或調理剩餘時間</td></tr>
+    <tr><td>0:00 閃爍</td><td>時鐘未設定，或鋰電池沒電（<a href="#trouble">見故障排除</a>）</td></tr>
+    <tr><td>E:02</td><td>內部過熱（吸／排氣孔被堵或室溫太高）（<a href="#errors">錯誤碼</a>）</td></tr>
+  </table>
+  </div>
+
+  <h3>各部位名稱</h3>
+  <div class="grid">
+    <div class="chip"><b>ふた（上蓋）</b><small>內側有蓋墊圈大／中／小（ふたパッキン），<b>不可拆</b>，不要硬拉</small></div>
+    <div class="chip"><b>蒸気孔（蒸氣孔）</b><small>上蓋後方中央，煮飯時噴出高溫蒸氣</small></div>
+    <div class="chip"><b>内ぶた（內蓋）</b><small>可拆洗、<b>可進洗碗機</b>。表面有調壓孔、負壓墊圈；背面有安全閥、減壓孔</small></div>
+    <div class="chip"><b>内ぶた着脱ボタン</b><small>上蓋內側上方的內蓋拆卸鈕，往上拉即可取下內蓋</small></div>
+    <div class="chip"><b>内なべ（內鍋）</b><small>有提把；內側有各選單水位刻度。<b>只能手洗</b></small></div>
+    <div class="chip"><b>上枠（上框）／フック部（鉤部）</b><small>常沾飯粒，沾到會關不緊、漏氣</small></div>
+    <div class="chip"><b>センターセンサー（中央感測器）</b><small>本體底部中央的溫度感測器，要保持乾淨</small></div>
+    <div class="chip"><b>電源コード（電源線）</b><small>捲線式：拉出時抓插頭，<b>不要拉超過色帶</b>；收線時拉一下再放</small></div>
+    <div class="chip"><b>持ち手（把手）</b><small>本體兩側下方凹槽，搬動時用這裡</small></div>
+    <div class="chip"><b>吸気孔・排気孔</b><small>本體底部／背面，不可堵住（否則 E:02）</small></div>
+  </div>
+
+  <div class="photos">
+    <figure><img src="photos/S__45203477_0.jpg" alt="JRI-C 實機操作面板照片"><figcaption>實機面板：左 保温・時|分；右 炊きわけ・メニュー◀|▶；下排 取消・炊飯|無洗米・予約</figcaption></figure>
+    <figure><img src="photos/S__45203475_0.jpg" alt="JRI-C 型日文說明書封面"><figcaption>原廠日文說明書封面（JRI-C型，附保證書）</figcaption></figure>
+  </div>
+</section>
+
+<!-- 煮白飯 -->
+<section id="rice">
+  <h2><span class="num">3</span>煮白飯：完整 8 步驟</h2>
+  <ol>
+    <li><b>量米</b>：用附的量杯，<b>平杯（刮平）1 杯＝1 合</b>。白米 0.5～3.5 合（少量炊き 0.5～1 合）。</li>
+    <li><b>洗米</b>（內鍋可直接洗）：先倒大量水快速攪一下、馬上倒掉；再換水 2～3 次到水不太混濁。用<b>冷水</b>、動作要快。<b>不可用 35°C 以上的溫水</b>洗米或加水。</li>
+    <li><b>加水</b>：內鍋放平、米鋪平，水加到內鍋內側<b>對應選單的刻度</b>（例：煮 2 合白米 → 「白米」刻度 2）。增減水量不要超過 1/3 格（會溢出）。</li>
+    <li><b>放入內鍋、關蓋、插電</b>：先把內鍋外側水滴擦乾；清掉上框、鉤部的飯粒；<b>雙手</b>確實壓下關蓋。保溫燈若亮著先按 <kbd>取消</kbd>。</li>
+    <li><b>選選單</b>：按 <kbd class="menu">メニュー ◀|▶</kbd> 到「白米」（或其他選單）。</li>
+    <li><b>（白米才有）選軟硬</b>：按 <kbd>炊きわけ</kbd> 選 しゃっきり／標準／もっちり。</li>
+    <li><b>開始</b>：按 <kbd class="go">炊飯 / 無洗米</kbd>（免洗米按 2 次）。白米「嗶嗶」兩聲、其他選單「嗶」一聲，螢幕顯示剩餘時間。</li>
+    <li><b>煮好後馬上翻鬆</b>：嗶 8 聲後自動轉保溫。開蓋時注意蒸氣，戴隔熱手套壓住，用飯匙把飯整個翻鬆、鍋邊不要留飯粒。用完按 <kbd>取消</kbd>、拔插頭、放涼再清洗。</li>
+  </ol>
+  <div class="box info"><strong>不用先泡米</strong>每個選單（「早炊き」「少量高速」除外）都已包含吸水時間，洗好直接煮即可。想泡久一點可用 <a href="#timer">吸水予約</a>。</div>
+  <div class="box warn"><strong>⚠ 真的必須中途停止時</strong>
+    <ol>
+      <li>確認蒸氣孔附近沒有人。</li>
+      <li>按 <kbd>取消</kbd>（蒸氣孔會猛噴高溫蒸氣）。</li>
+      <li><b>等約 3 分鐘</b>，螢幕「圧力」熄滅、蒸氣停止後才按開蓋鈕。</li>
+    </ol>
+    中途取消後要重煮，<b>請換新的米和水</b>、等本體冷卻再煮；直接重煮會焦或煮不好。<br>
+    <b>連續煮兩鍋或剛停保溫就要煮</b>，也要先讓本體冷卻，否則會煮很久或失敗。
+  </div>
+  <div class="box tip"><strong>💡 實用建議（一般經驗）</strong>
+    <ul>
+      <li>台灣的蓬萊米（粳米）與日本米同類，用「白米」標準水位即可；新米可少一點水、舊米多一點。</li>
+      <li>在來米（秈米）不在原廠選單設計範圍內，口感可能偏乾，水量需自行試<span class="pend">待確認</span>。</li>
+      <li>煮好後鍋中央略凹屬正常（內鍋形狀造成）。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 16 選單 -->
+<section id="menu">
+  <h2><span class="num">4</span>16 種選單一覽</h2>
+  <p class="muted">選單在螢幕上依下面順序循環（按 <kbd class="menu">メニュー ◀|▶</kbd> 前進或後退）：</p>
+  <div class="cycle">
+    <span>エコ炊き ⇄ 白米 ⇄ 極うま ⇄ 早炊き ⇄ 少量高速 ⇄ 少量炊き ⇄</span>
+    <span>冷凍ご飯 ⇄ 雑穀 ⇄ 麦めし ⇄ 玄米 ⇄ 玄米GABA ⇄ おかゆ ⇄</span>
+    <span>おこわ ⇄ 炊込み ⇄ 炊込みおこげ ⇄ 調理 ⇄ クリーニング ⇄ おにぎり ⇄（回到 エコ炊き）</span>
+  </div>
+  <div class="table-wrap">
+  <table>
+    <tr><th>選單（原文）</th><th>中文／用途</th><th>容量（合）</th><th>炊煮時間</th><th>預約</th><th>保溫</th></tr>
+    <tr><td><b>白米</b></td><td>標準白飯；可用 炊きわけ 3 段</td><td>0.5～3.5</td><td>43～57 分</td><td>1 小時以上</td><td>可</td></tr>
+    <tr><td><b>少量炊き</b></td><td>少量白飯，口感較有彈性、甜</td><td>0.5～1</td><td>48～53 分</td><td>55 分以上</td><td>可</td></tr>
+    <tr><td><b>極うま</b></td><td>極致美味：吸水時間是白米的 2 倍，甜、香、黏</td><td>0.5～3.5</td><td>58 分～1 時 12 分</td><td>1 時 15 分以上</td><td>可</td></tr>
+    <tr><td><b>エコ炊き</b></td><td>省電煮（省約 3～25% 電），稍硬；保溫為省電模式</td><td>0.5～3.5</td><td>36～49 分</td><td>55 分以上</td><td>可（省電）</td></tr>
+    <tr><td><b>冷凍ご飯</b></td><td>要冷凍保存的飯，解凍後不乾不黏</td><td>0.5～3.5</td><td>53 分～1 時 4 分</td><td>1 時 10 分以上</td><td>不建議，煮好盡快冷凍</td></tr>
+    <tr><td><b>おにぎり</b></td><td>飯糰用：放涼也好吃的 Q 飯</td><td>0.5～3.5</td><td>53 分～1 時 6 分</td><td>1 時 10 分以上</td><td>可</td></tr>
+    <tr><td><b>早炊き</b></td><td>快煮白飯，偏硬</td><td>0.5～3.5</td><td>25～39 分</td><td>不可</td><td>可</td></tr>
+    <tr><td><b>少量高速</b></td><td>少量快煮，偏硬（可調燜飯時間 <a href="#settings">→設定</a>）</td><td>0.5～1</td><td>15～20 分</td><td>不可</td><td>可</td></tr>
+    <tr><td><b>麦めし</b></td><td>白米＋大麥（押麥／糯麥）1 成或 3 成</td><td>1 成 0.5～2.5／3 成 0.5～2</td><td>49 分～1 時</td><td>1 時 5 分以上</td><td>盡快吃</td></tr>
+    <tr><td><b>雑穀</b></td><td>雜糧飯（小米、稗、黑米、紅米）；<b>發芽米、免洗糙米、胚芽米、分搗米</b>也用這個</td><td>0.5～2.5</td><td>44～54 分</td><td>1 小時以上</td><td>盡快吃</td></tr>
+    <tr><td><b>炊込み／炊込みおこげ</b></td><td>炊飯（日式炊込飯、油飯風）；おこげ＝帶鍋巴</td><td>0.5～3</td><td>35～50 分</td><td>不可</td><td>盡快吃</td></tr>
+    <tr><td><b>おこわ</b></td><td>糯米飯（紅豆糯米飯等）</td><td>0.5～2</td><td>39～46 分</td><td>不可</td><td>盡快吃</td></tr>
+    <tr><td><b>おかゆ</b></td><td>粥：全がゆ（濃粥）、五分がゆ（稀粥）</td><td>全粥 0.5～1（加料 0.5）／五分粥 0.5</td><td>52 分～1 時</td><td>1 小時以上</td><td><b>不能保溫</b></td></tr>
+    <tr><td><b>玄米</b></td><td>糙米</td><td>0.5～2（加料 0.5～1）</td><td>1 時 1 分～1 時 15 分</td><td>1 時 20 分以上</td><td>盡快吃</td></tr>
+    <tr><td><b>玄米GABA</b></td><td>較軟的糙米，GABA 增加（時間更長）</td><td>0.5～2</td><td>1 時 56 分～2 時 7 分</td><td>2 時 10 分以上</td><td>盡快吃</td></tr>
+    <tr><td><b>調理</b></td><td>燉煮料理，自設 1～120 分（<a href="#cook">說明</a>）</td><td>依「白米」刻度</td><td>自設</td><td>不可</td><td>煮完自動保溫（最多 6h）</td></tr>
+    <tr><td><b>クリーニング</b></td><td>清潔、除味（<a href="#cleaning">說明</a>）</td><td>水到白米刻度 1</td><td>約 27 分</td><td>不可</td><td>—</td></tr>
+  </table>
+  </div>
+  <p class="muted">時間為原廠 100V、室溫與水溫 23°C、標準水位下的參考值；選免洗米會再多約 1～5 分。「盡快吃」＝會自動轉保溫，但原廠建議不要保溫、盡快吃完（保溫會變味，且白米／免洗米以外保溫可能讓內鍋塗層起泡，不在保固內）。</p>
+  <div class="box info"><strong>加料（放配料）規則</strong>
+    <ul>
+      <li>只有「炊込み」「炊込みおこげ」「おこわ」「おかゆ（全がゆ）」「玄米」可以放配料，其他選單不要放。</li>
+      <li>每 1 杯米，配料 <b>70 g 以下</b>；<b>先加水對刻度，再放配料</b>，配料鋪在米上面、不要拌進去。</li>
+      <li>調味料（醬油、味醂）要先攪勻、不要太多；<b>番茄醬、番茄醬汁不可用</b>（會焦、煮不好）。</li>
+      <li>煮的中途不要開蓋加料。</li>
+    </ul>
+  </div>
+  <div class="box info"><strong>麦めし 怎麼量（原廠範例：2 合米加 1 成大麥）</strong>量杯量 2 杯白米洗好 → 水加到「麦めし1割」刻度 2 → 用量杯的「大麦1割」刻度 2 量大麥（約 15 g／格；3 成刻度約 45 g／格）→ 大麥鋪在米上 → 選「麦めし」煮。大麥最多白米的 3 成；在意鍋巴就先把大麥洗 2～3 次。</div>
+</section>
+
+<!-- 推薦 -->
+<section id="best">
+  <h2><span class="num">★</span>什麼米、什麼情境用哪個選單</h2>
+  <p class="muted">標 <span class="src o">原廠</span> 是說明書的建議；標 <span class="src s">建議</span> 是一般使用經驗，請依喜好微調。</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>情境／米種</th><th>選單＋設定</th><th>水位</th><th>來源</th></tr>
+    <tr><td>每天的白飯</td><td>白米・標準</td><td>白米刻度</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>咖哩飯、炒飯、壽司飯</td><td>白米・<b>しゃっきり</b></td><td>白米刻度</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>配日式燉菜、做便當</td><td>白米・<b>もっちり</b></td><td>白米刻度</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>週末想吃最好吃的</td><td>極うま</td><td><b>極うま刻度</b></td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>捏飯糰、帶便當吃冷的</td><td>おにぎり</td><td>白米刻度</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>一次煮多、分裝冷凍</td><td>冷凍ご飯 → 趁熱分成每份約 150 g、壓平包保鮮膜 → 放涼 → 冷凍</td><td><b>冷凍ご飯刻度</b></td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>一個人吃 1 碗、15 分鐘要吃到</td><td>少量高速（0.5～1 合）；太硬就延長燜飯時間 +1/+2 分</td><td><b>少量高速刻度</b>（少量炊き 用少量炊き刻度）</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>糙米、五穀米</td><td>玄米；想要軟一點用 玄米GABA</td><td>玄米刻度</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>糙米和白米混合</td><td>糙米較多 → 玄米；一樣多或白米較多 → 白米（糙米先泡 1～2 小時）</td><td>玄米選單 → 玄米刻度；白米選單 → 白米刻度</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>發芽米、胚芽米、免洗糙米、分搗米</td><td>雑穀（包裝寫「可用白米模式」的也選雑穀）</td><td>白米刻度（包裝有水量說明就照包裝）</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>紅豆糯米飯、油飯風糯米</td><td>おこわ</td><td>おこわ刻度（糯米＋白米混合：おこわ與白米刻度之間）</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>台式鹹粥、白粥</td><td>おかゆ（全がゆ），粥料放米上，加料後水位不超過最上面的粥刻度</td><td>おかゆ「全」刻度（五分がゆ 用「五分」刻度）</td><td><span class="src s">建議</span></td></tr>
+    <tr><td>壽司醋飯</td><td>白米・しゃっきり；<b>醋要煮好後倒到別的碗拌</b>，不可在內鍋加醋</td><td>白米刻度</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>日式炊込飯、台式香菇雞肉炊飯、地瓜飯</td><td>炊込み（要鍋巴選 炊込みおこげ），配料鋪米上（<a href="#r-takikomi">食譜</a>）</td><td><b>極うま刻度</b></td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>省電煮</td><td>エコ炊き</td><td><b>エコ刻度</b></td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>趕時間的白飯</td><td>早炊き</td><td>白米刻度</td><td><span class="src o">原廠</span></td></tr>
+  </table>
+  </div>
+  <div class="box tip"><strong>💡 水的選擇（原廠）</strong>台灣自來水或過濾水即可。<b>硬水礦泉水</b>會讓飯偏硬、易焦；<b>鹼性離子水（pH 9 以上）</b>會讓飯偏軟、易焦，都不建議用來煮飯。</div>
+</section>
+
+<!-- 保溫 -->
+<section id="keep">
+  <h2><span class="num">5</span>保溫與再加熱</h2>
+  <h3>保溫</h3>
+  <ul>
+    <li>煮完自動轉保溫（保溫燈亮）。停止保溫按 <kbd>取消</kbd>；要再保溫按 <kbd>保温</kbd>。</li>
+    <li>保溫中按住 <kbd>時</kbd> 可看保溫幾小時；超過 24 小時「24」閃爍、「h」亮。</li>
+    <li>保溫只適合<b>白米、免洗米</b>，建議 <b>24 小時內</b>吃完。</li>
+    <li>「おかゆ」煮好後保溫燈<b>閃爍＝不保溫</b>，請按 <kbd>取消</kbd> 盡快盛出。</li>
+    <li>少量時把飯集中到鍋中央保溫，並盡早吃完。</li>
+  </ul>
+  <div class="box warn"><strong>⚠ 這些保溫方式會造成異味、變色、變乾、變黏</strong>拔插頭保溫／保溫中按取消又放著／冷飯拿來保溫／冷飯加進熱飯／飯匙插在鍋裡保溫／飯量 0.5 合以下／白米以外的飯（炊込み等）／把飯堆成甜甜圈狀／保溫超過 24 小時。<br>保溫中把內鍋拿起來會<b>自動取消保溫</b>。</div>
+  <div class="box info"><strong>「エコ炊き」的省電保溫</strong>用「エコ炊き」煮的飯會以較低溫保溫。如果覺得飯不夠熱、有水滴、有味道，可以解除省電模式（<a href="#settings">設定方法</a>）。</div>
+
+  <h3>再加熱（保溫中的飯吃之前加熱）</h3>
+  <ol>
+    <li>把保溫中的飯翻鬆，均勻灑 <b>1～2 大匙水</b>（防乾）。</li>
+    <li>確認保溫燈亮著（沒亮先按 <kbd>保温</kbd>）。</li>
+    <li>按 <kbd class="go">炊飯 / 無洗米</kbd>（保溫燈熄、炊飯燈閃）。剩 5 分鐘時會顯示倒數，完成嗶 3 聲回到保溫。中途要停按 <kbd>取消</kbd>。</li>
+    <li>加熱後把飯整個翻勻，雙手確實關蓋。</li>
+  </ol>
+  <p class="muted">不能再加熱的情況：飯溫低於約 55°C（嗶嗶警示）、飯量超過內鍋一半、0.5 合以下、剛煮好的熱飯、已連續加熱 3 次以上；「おかゆ」「クリーニング」不能再加熱。</p>
+</section>
+
+<!-- 預約 -->
+<section id="timer">
+  <h2><span class="num">6</span>預約炊飯與預約吸水</h2>
+  <h3>預約炊飯（設定「煮好」的時間）</h3>
+  <p class="muted">可記住兩組常用時間：「予約1」「予約2」。例：予約1 設 13:30 → 13:30 煮好。</p>
+  <ol>
+    <li>米、水放好，內鍋放入、關蓋、插電（保溫燈亮著先按 <kbd>取消</kbd>，否則無法預約）。</li>
+    <li>確認時鐘是正確的。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選選單（白米可再按 <kbd>炊きわけ</kbd>）。</li>
+    <li>按 <kbd>予約</kbd> 選「予約1」或「予約2」（每按切換：予約1 → 予約2 → 吸水予約），會顯示上次設的時間。</li>
+    <li>按 <kbd>時 | 分</kbd> 調整煮好時間（時＝1 小時單位、分＝10 分單位，長按快轉）。時間沿用上次的話可略過。</li>
+    <li>按 <kbd class="go">炊飯 / 無洗米</kbd> 1 次（免洗米 2 次）→ 預約燈亮＝設定完成。設錯就按 <kbd>取消</kbd> 重來。</li>
+  </ol>
+  <div class="box warn"><strong>⚠ 預約注意</strong>
+    <ul>
+      <li>不能預約的選單：<b>早炊き、少量高速、炊込み、炊込みおこげ、おこわ、調理、クリーニング</b>；時鐘「0:00」閃爍或沒放內鍋時也不行。</li>
+      <li>為避免餿掉，預約請在 <b>12 小時以內</b>；台灣夏天室溫高，建議更短<span class="src s">建議</span>。</li>
+      <li>預約時間短於該選單的「預約所需時間」（見<a href="#menu">選單表</a>）可能來不及煮好。</li>
+      <li>預約太久鍋巴可能比較深色，可把米洗乾淨一點。</li>
+    </ul>
+  </div>
+
+  <h3>預約吸水（泡米 10～60 分後才開始煮）</h3>
+  <ol>
+    <li>米、水放好，關蓋插電，選選單。</li>
+    <li>按 <kbd>予約</kbd> 直到「吸水予約」。</li>
+    <li><kbd>時</kbd> 每按 +10 分、<kbd>分</kbd> 每按 −10 分，可設 10～60 分。泡越久飯越軟。</li>
+    <li>按 <kbd class="go">炊飯 / 無洗米</kbd>（免洗米 2 次）。</li>
+  </ol>
+  <p class="muted">按 <kbd>予約</kbd> 後 30 秒沒動作會嗶嗶提醒，但仍可繼續設定。</p>
+</section>
+
+<!-- 調理 -->
+<section id="cook">
+  <h2><span class="num">7</span>調理（燉煮）</h2>
+  <p>先以接近沸騰的高溫燉煮，再降到約 95°C 慢燉，入味又不易煮乾。原廠食譜：<a href="https://www.tiger-forest.com/c/t5yX" target="_blank" rel="noopener">tiger-forest.com/c/t5yX</a>。</p>
+  <ol>
+    <li>食材處理好放入內鍋，份量以內鍋「白米」刻度為準（見下表）；調味料攪勻、不要沉在鍋底；高湯放涼再用。</li>
+    <li>內鍋放入、關蓋、插電。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「調理」，預設 15 分。</li>
+    <li><kbd>時 | 分</kbd> 設時間：1～30 分每格 1 分、30～120 分每格 5 分（時＝加、分＝減）。</li>
+    <li>按 <kbd class="go">炊飯 / 無洗米</kbd> 開始，螢幕顯示剩餘時間。<b>中途不要開蓋。</b></li>
+    <li>完成嗶 8 聲，自動保溫並顯示「0h」（最多顯示 6 小時，超過「6」閃爍，請勿保溫超過 6 小時）。</li>
+  </ol>
+  <div class="table-wrap">
+  <table>
+    <tr><th>調理時間</th><th>最多</th><th>最少</th></tr>
+    <tr><td>15 分以內</td><td>白米刻度 3 以下</td><td>白米刻度 0.5 以上</td></tr>
+    <tr><td>16 分以上</td><td>白米刻度 3 以下</td><td>白米刻度 1 以上</td></tr>
+  </table>
+  </div>
+  <div class="box info"><strong>不夠熟要加煮</strong>保溫燈亮著時 → <kbd>時</kbd> 設加煮時間（最多 30 分）→ <kbd class="go">炊飯</kbd>，最多加煮 3 次。<b>加煮前不要按取消</b>；不小心按了：內鍋拿出放濕布上、拆下內蓋、開著蓋放涼約 10 分，再裝回內蓋從步驟 2 開始。保溫中想加熱到入口溫度，也可直接按 <kbd class="go">炊飯</kbd>。</div>
+  <div class="box warn"><strong>⚠ 禁止的料理（會堵住調壓孔、噴出燙傷）</strong>
+    <ul>
+      <li>果醬、用咖哩塊／燉菜塊的濃稠料理；加小蘇打等會大量起泡的料理</li>
+      <li>坊間「電子鍋食譜書」的料理（原廠只保證官網食譜）；把食材裝塑膠袋加熱</li>
+      <li>莧籽等極小顆雜糧；帶皮番茄、葉菜（皮或葉會堵孔）</li>
+      <li>使用烘焙紙、鋁箔、保鮮膜；麵類、魚漿製品等煮了會膨脹的食材</li>
+      <li>豆類超過內鍋 1/3；大量油</li>
+      <li><b>一定要用「調理」選單</b>，用煮飯選單燉菜會噴出、損壞內鍋。牛奶、豆漿特別容易溢出，建議煮完再加，以 5 分鐘為單位加熱觀察。</li>
+    </ul>
+    調理後當天請跑一次 <a href="#cleaning">クリーニング</a> 去味。
+  </div>
+</section>
+
+<!-- 常用食譜流程 -->
+<section id="recipes">
+  <h2><span class="num">★</span>常用食譜流程（逐步按鍵）</h2>
+  <p class="muted">量米一律用<b>附的量杯（0.18 L＝1 合，平杯刮平）</b>；「白米刻度 2」＝水加到內鍋內側「白米」那排的 2。標 <span class="src o">原廠</span> 是說明書數據；標 <span class="src s">建議值</span> 是一般經驗，請依口味微調。各選單的總表見 <a href="#menu">16 種選單</a>，預約細節見 <a href="#timer">預約</a>，調理規則見 <a href="#cook">調理</a>。</p>
+  <div class="grid">
+    <a class="chip" href="#r-white"><b>🍚 白米飯 1/2/3 合</b><small>白米・少量炊き・少量高速</small></a>
+    <a class="chip" href="#r-musenmai"><b>無洗米（免洗米）</b><small>炊飯鍵按 2 次</small></a>
+    <a class="chip" href="#r-brown-rice"><b>糙米</b><small>玄米・玄米GABA</small></a>
+    <a class="chip" href="#r-grains"><b>五穀雜糧飯</b><small>雑穀／玄米</small></a>
+    <a class="chip" href="#r-congee"><b>白粥・鹹粥</b><small>おかゆ</small></a>
+    <a class="chip" href="#r-sticky"><b>糯米・紅豆飯・油飯</b><small>おこわ</small></a>
+    <a class="chip" href="#r-takikomi"><b>炊込飯（日式／台式香菇雞）</b><small>炊込み・炊込みおこげ</small></a>
+    <a class="chip" href="#r-sweet-potato"><b>地瓜飯</b><small>炊込み</small></a>
+    <a class="chip" href="#r-sushi"><b>壽司醋飯</b><small>白米・しゃっきり</small></a>
+    <a class="chip" href="#r-leftover"><b>隔夜飯・冷凍飯加熱</b><small>保溫再加熱／微波</small></a>
+    <a class="chip" href="#r-morning"><b>早上定時煮好</b><small>予約1／予約2</small></a>
+    <a class="chip" href="#r-stew"><b>燉煮：滷肉・雞湯・溫泉蛋</b><small>調理</small></a>
+  </div>
+
+  <!-- 白米 -->
+  <h3 id="r-white">🍚 白米飯（1 合／2 合／3 合）</h3>
+  <div class="table-wrap"><table>
+    <tr><th>份量</th><th>選單（按鍵）</th><th>水位</th><th>時間</th><th>來源</th></tr>
+    <tr><td>1 合（約 2 碗）</td><td>白米；想更 Q 甜選 <b>少量炊き</b>；趕時間選 <b>少量高速</b></td><td>白米刻度 1／少量炊き刻度 1／少量高速刻度 1</td><td>白米 43～57 分・少量炊き 48～53 分・少量高速 15～20 分</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>2 合（約 4 碗）</td><td>白米（或 極うま）</td><td>白米刻度 2（極うま用「極うま」刻度 2）</td><td>43～57 分（極うま 58 分～1 時 12 分）</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>3 合（約 6 碗）</td><td>白米（或 極うま）</td><td>白米刻度 3</td><td>43～57 分</td><td><span class="src o">原廠</span></td></tr>
+  </table></div>
+  <ol class="steps">
+    <li>量杯量米（平杯）→ 內鍋洗米：第一次水快速攪一下馬上倒掉，再換水 2～3 次。</li>
+    <li>內鍋放平、米鋪平，水加到對應刻度（上表）。偏好軟一點／硬一點，增減不超過 1/3 格。</li>
+    <li>擦乾內鍋外側 → 放入本體 → 雙手壓下關蓋 → 插電。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「白米」（或「少量炊き」「少量高速」「極うま」）。</li>
+    <li>（只有白米）<kbd>炊きわけ</kbd> 選 しゃっきり（Q 彈偏硬）／標準／もっちり（黏軟）。</li>
+    <li><kbd class="go">炊飯 / 無洗米</kbd> 按 1 次 → 嗶 8 聲煮好 → <b>馬上翻鬆</b>。</li>
+  </ol>
+  <p class="muted">浸泡：<b>不用</b>（選單已含吸水，少量高速除外）。預約：白米可（需 1 小時以上）、少量炊き可（55 分以上）、<b>少量高速不可</b>。</p>
+  <div class="box tip"><strong>💡 小技巧</strong>1 合用「白米」也能煮，但「少量炊き」專為 0.5～1 合調過火力，口感更好；<b>少量炊き／少量高速最多 1 合</b>，超過會夾生。少量高速太硬 → 到 <a href="#settings">設定</a> 把燜飯時間 +1/+2 分。</div>
+
+  <!-- 無洗米 -->
+  <h3 id="r-musenmai">無洗米（免洗米）</h3>
+  <ul>
+    <li><b>選單</b>：白米、少量炊き、極うま、エコ炊き、冷凍ご飯、おにぎり、早炊き、少量高速、麦めし、雑穀、炊込み、おかゆ 都可選無洗米；<b>玄米、玄米GABA、おこわ 不可</b>。<span class="src o">原廠</span></li>
+    <li><b>米／水</b>：一樣用附的量杯量，水位<b>用該選單的刻度</b>（白米選單 → 白米刻度、極うま → 極うま刻度、おかゆ → 粥刻度…），和一般米相同。</li>
+  </ul>
+  <ol class="steps">
+    <li>量米入鍋（不用洗）→ 加水到該選單的刻度（白米選單＝白米刻度）→ <b>用飯匙從鍋底徹底攪拌</b>，讓每粒米都吃到水（只從上面倒水會煮不好）。</li>
+    <li>水很白濁的話換水沖 1～2 次（那是澱粉不是米糠，但不沖容易焦、溢出）。</li>
+    <li>關蓋 → <kbd class="menu">メニュー ◀|▶</kbd> 選選單 → <kbd class="go">炊飯 / 無洗米</kbd> 按 <b>2 次</b>，螢幕亮「無洗米」。按錯在約 20 秒內再按一次可取消。</li>
+  </ol>
+  <p class="muted">浸泡：不用。預約：與所選選單相同（白米可）。時間：比該選單多約 1～5 分。</p>
+  <div class="box tip"><strong>💡 小技巧</strong>有些免洗米會偏硬，水位可加到刻度上方 1/3 格以內。免洗米鍋巴會比較深，屬正常。<span class="src o">原廠</span></div>
+
+  <!-- 糙米 -->
+  <h3 id="r-brown-rice">糙米（玄米／玄米GABA）</h3>
+  <div class="table-wrap"><table>
+    <tr><th>項目</th><th>玄米</th><th>玄米GABA（較軟、GABA 較多）</th></tr>
+    <tr><td>容量</td><td>0.5～2 合（加料 0.5～1 合）</td><td>0.5～2 合</td></tr>
+    <tr><td>水位</td><td colspan="2">內鍋「玄米」刻度（例：1.5 合 → 玄米刻度 1.5）</td></tr>
+    <tr><td>時間</td><td>1 時 1 分～1 時 15 分</td><td>1 時 56 分～2 時 7 分</td></tr>
+    <tr><td>預約</td><td>可（1 時 20 分以上）</td><td>可（2 時 10 分以上）</td></tr>
+    <tr><td>無洗米選擇</td><td colspan="2">不可</td></tr>
+  </table></div>
+  <ol class="steps">
+    <li>量杯量糙米 → 輕輕洗 1～2 次（搓洗即可）。</li>
+    <li>水加到「玄米」刻度 → 關蓋。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「玄米」或「玄米GABA」→ <kbd class="go">炊飯 / 無洗米</kbd> 按 1 次。</li>
+    <li>煮好翻鬆，盡快吃（保溫會變味，原廠建議不要長時間保溫）。</li>
+  </ol>
+  <p class="muted">浸泡：不用（選單已含長時間吸水）。<span class="src o">原廠</span></p>
+  <div class="box tip"><strong>💡 小技巧</strong>
+    <ul>
+      <li>包裝寫「可用白米模式煮」的<b>發芽米、免洗糙米、胚芽米</b> → 改用「雑穀」選單、白米刻度。<span class="src o">原廠</span></li>
+      <li><b>糙米＋白米混煮</b>：糙米較多 → 玄米選單；一樣多或白米較多 → 白米選單，糙米先泡 1～2 小時。<span class="src o">原廠</span></li>
+      <li>第一次覺得太硬，下次改 玄米GABA 或水加 1/3 格。<span class="src s">建議值</span></li>
+    </ul>
+  </div>
+
+  <!-- 五穀雜糧 -->
+  <h3 id="r-grains">五穀雜糧飯</h3>
+  <div class="table-wrap"><table>
+    <tr><th>你手上的米</th><th>選單</th><th>米／水</th><th>來源</th></tr>
+    <tr><td>白米＋少量雜糧（小米、黑米、紅米、藜麥、稗…）</td><td><b>雑穀</b></td><td>白米 0.5～2.5 合；<b>雜糧 ≤ 白米的 2 成</b>（例：2 合白米 → 雜糧約 0.4 杯，約 60 g）；水到<b>白米刻度</b>（依白米合數）</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>台灣市售「五穀米／十穀米」（以糙米、燕麥、蕎麥等全穀為主）</td><td><b>玄米</b></td><td>0.5～2 合；水到<b>玄米刻度</b>；包裝有水量說明就照包裝</td><td><span class="src s">建議值</span></td></tr>
+    <tr><td>白米＋大麥（押麥／糯麥）</td><td><b>麦めし</b></td><td>見 <a href="#menu">麦めし 量法</a></td><td><span class="src o">原廠</span></td></tr>
+  </table></div>
+  <ol class="steps">
+    <li>白米洗好、加水到白米刻度（先加水）。</li>
+    <li>雜糧另外沖洗、瀝乾，<b>鋪在白米上面，不要拌進去</b>。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「雑穀」→ <kbd class="go">炊飯 / 無洗米</kbd> 按 1 次（44～54 分）。</li>
+  </ol>
+  <p class="muted">浸泡：雑穀選單不用；薏仁、紅豆等硬豆類建議先泡 2～4 小時或先煮過 <span class="src s">建議值</span>。預約：雑穀可（1 小時以上）。</p>
+  <div class="box warn"><strong>⚠ 不要放莧籽（アマランサス）等極小顆雜糧</strong>會堵住調壓孔。煮完雜糧／大麥後一定要拆下內蓋清洗。<span class="src o">原廠</span></div>
+
+  <!-- 粥 -->
+  <h3 id="r-congee">白粥・台式鹹粥（おかゆ）</h3>
+  <div class="table-wrap"><table>
+    <tr><th>種類</th><th>米量</th><th>水位</th><th>時間</th><th>來源</th></tr>
+    <tr><td>全がゆ（濃粥，像台式稠粥）</td><td>0.5～1 合</td><td>內鍋「おかゆ 全」刻度</td><td>52 分～1 時</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>五分がゆ（稀粥，病中、嬰幼兒）</td><td>只能 0.5 合</td><td>內鍋「おかゆ 五分」刻度</td><td>同上</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>鹹粥（加料的全がゆ）</td><td><b>只能 0.5 合</b></td><td>先加水到「おかゆ 全」0.5，加料後水位<b>不可超過粥刻度最上面一格</b></td><td>同上</td><td><span class="src o">原廠</span></td></tr>
+  </table></div>
+  <ol class="steps">
+    <li>量米洗好 → 水加到粥刻度。</li>
+    <li>（鹹粥）配料 <b>35 g 以下</b>（0.5 合 × 70 g/杯）：如雞肉絲、香菇絲、紅蘿蔔絲、乾魷魚絲，切細、肉類先燙過，<b>鋪在米上</b>。<span class="src o">原廠</span>（份量上限）</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「おかゆ」→ <kbd class="go">炊飯 / 無洗米</kbd>（免洗米 2 次）。</li>
+    <li>煮好時保溫燈<b>閃爍＝不保溫</b> → 按 <kbd>取消</kbd>，馬上盛出。</li>
+    <li>（鹹粥）盛出後再加鹽、白胡椒、芹菜珠、油蔥酥調味。<span class="src s">建議值</span></li>
+  </ol>
+  <p class="muted">浸泡：不用。預約：<b>可</b>（1 小時以上），適合早上起床吃白粥。</p>
+  <div class="box tip"><strong>💡 小技巧</strong>粥放在鍋裡會變成糊、黏鍋，原廠要求煮好盡快吃。要煮給多人吃的鹹粥，電子鍋最多 0.5 合加料，份量不夠建議用瓦斯爐。<b>不要用「調理」選單把冷飯加水煮成粥</b>（米粒膨脹可能堵孔）。<span class="src s">建議值</span></div>
+
+  <!-- 糯米 -->
+  <h3 id="r-sticky">糯米：紅豆糯米飯・台式油飯（おこわ）</h3>
+  <ul>
+    <li><b>選單</b>：おこわ，0.5～2 合，39～46 分，<b>不可預約</b>，無洗米選擇不可。</li>
+    <li><b>水位</b>：全糯米 → 內鍋「おこわ」刻度；糯米＋白米混合 → 「おこわ」與「白米」刻度<b>之間</b>。<span class="src o">原廠</span></li>
+    <li><b>浸泡</b>：不用（選單已含吸水）。</li>
+  </ul>
+  <p><b>A. 紅豆糯米飯（赤飯，原廠食譜・4 人份）</b><span class="src o">原廠</span></p>
+  <ol class="steps">
+    <li>紅豆 50 g 洗淨，加 5 倍水煮滾後倒掉水；再加 5 倍水大火煮到偏硬。</li>
+    <li>紅豆與煮豆水分開，煮豆水用湯杓舀起倒下、讓它接觸空氣快速放涼。</li>
+    <li>糯米 2 杯在內鍋洗好，倒入放涼的煮豆水到「おこわ」刻度 2（不夠補水），攪勻。</li>
+    <li>紅豆鋪在米上 → <kbd class="menu">メニュー ◀|▶</kbd> 選「おこわ」→ <kbd class="go">炊飯</kbd>。</li>
+    <li>煮好輕輕翻勻盛盤，撒芝麻鹽。</li>
+  </ol>
+  <p><b>B. 台式油飯（2 合）</b><span class="src s">建議值</span></p>
+  <ol class="steps">
+    <li>配料先在炒鍋炒香：乾香菇 3 朵（泡軟切絲，<b>香菇水留著</b>）、蝦米 1 大匙、豬肉絲 60 g、紅蔥頭 2 顆，用麻油 1 大匙炒；加醬油 1.5 大匙、米酒 1 大匙、白胡椒少許調味，<b>放涼</b>，盛出時瀝掉多餘油汁。</li>
+    <li>糯米 2 杯在內鍋洗好，倒入放涼的香菇水＋炒料剩下的醬汁，再補水到「おこわ」刻度 2，<b>攪勻（醬汁不要沉底）</b>。</li>
+    <li>炒料（合計 <b>140 g 以下</b>＝2 杯 × 70 g）鋪在米上，不要拌。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「おこわ」→ <kbd class="go">炊飯</kbd>（約 39～46 分）→ 煮好整鍋翻勻，燜 5 分鐘更入味。</li>
+  </ol>
+  <div class="box tip"><strong>💡 小技巧</strong>米要鋪平、<b>不要露出水面</b>。<span class="src o">原廠</span>醬油、米酒加太多會焦或夾生；想更鹹香，煮好後再拌少許醬油膏或油蔥酥。<b>不要加大量油</b>。<span class="src s">建議值</span></div>
+
+  <!-- 炊込み -->
+  <h3 id="r-takikomi">炊込飯：日式五目炊飯・台式香菇雞肉炊飯（炊込み／炊込みおこげ）</h3>
+  <ul>
+    <li><b>選單</b>：炊込み（一般）或 炊込みおこげ（帶香脆鍋巴），0.5～3 合，35～50 分，<b>不可預約</b>，可選無洗米。</li>
+    <li><b>水位</b>：內鍋「<b>極うま</b>」刻度（不是白米刻度）。<span class="src o">原廠</span></li>
+    <li><b>配料</b>：每杯米 70 g 以下；先加水對刻度、調味料攪勻，再把配料鋪在米上。浸泡：不用。</li>
+  </ul>
+  <p><b>A. 五目炊飯（原廠食譜・米 3 杯・6 人份）</b><span class="src o">原廠</span></p>
+  <ol class="steps">
+    <li>雞腿肉 60 g 切 1 cm 丁，抹少許酒、醬油；油豆皮 1/2 片去油切絲；紅蘿蔔 40 g、牛蒡 35 g（削絲泡醋水）、蒟蒻 1/8 塊（燙 4～5 分）切絲；乾香菇 2 朵泡軟切絲。</li>
+    <li>米 3 杯在內鍋洗好 → 加入調味料（醬油 2 大匙、酒 1 大匙、味醂 1/2 大匙、鹽 1/2 小匙）→ 加水到「極うま」刻度 3 → 攪勻。</li>
+    <li>配料（豌豆莢除外）和 3 cm 昆布 1 片鋪在米上 → <kbd class="menu">メニュー ◀|▶</kbd> 選「炊込みおこげ」→ <kbd class="go">炊飯</kbd>。</li>
+    <li>煮好取出昆布，加入燙好切絲的豌豆莢 8 片，整鍋翻勻。</li>
+  </ol>
+  <p><b>B. 台式香菇雞肉炊飯（米 2 杯・約 4 碗）</b><span class="src s">建議值</span>（依原廠五目炊飯比例換算）</p>
+  <ol class="steps">
+    <li>去骨雞腿肉 70 g 切丁，用醬油、米酒各 1 小匙抓醃 10 分；乾香菇 3 朵泡軟切絲（香菇水留著、放涼）；紅蘿蔔 30 g 切絲；喜歡的話加薑絲少許。</li>
+    <li>米 2 杯在內鍋洗好 → 加醬油 1⅓ 大匙、米酒 2 小匙、鹽 1/3 小匙 → 倒入香菇水，再補水到「極うま」刻度 2 → <b>攪勻</b>。</li>
+    <li>雞肉、香菇、紅蘿蔔（合計 <b>140 g 以下</b>）鋪在米上，不要拌。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「炊込み」（要鍋巴選「炊込みおこげ」）→ <kbd class="go">炊飯</kbd>。</li>
+    <li>煮好整鍋翻勻，撒蔥花、白胡椒。</li>
+  </ol>
+  <div class="box warn"><strong>⚠ 炊込飯 3 個不要</strong>①番茄醬、番茄醬汁（會焦、煮不好）②醬油／味醂放太多 ③配料拌進米裡。市售「炊込みの素」調味包可能煮不好，水量要自己抓。<b>不要長時間保溫</b>（會變味，還可能讓內鍋塗層起泡，不在保固內），煮完當天建議跑 <a href="#cleaning">クリーニング</a> 去味。<span class="src o">原廠</span></div>
+
+  <!-- 地瓜飯 -->
+  <h3 id="r-sweet-potato">地瓜飯</h3>
+  <ul>
+    <li><b>選單</b>：<b>炊込み</b>（白米選單不能放配料）。<span class="src o">原廠</span>（加料規則）</li>
+    <li><b>米／水</b>：米 2 杯，水到「極うま」刻度 2；地瓜 <b>140 g 以下</b>（約 1 條小地瓜）。<span class="src s">建議值</span></li>
+    <li><b>浸泡</b>：不用。<b>預約</b>：不可（炊込み不能預約）。<b>時間</b>：35～50 分。</li>
+  </ul>
+  <ol class="steps">
+    <li>地瓜洗淨（可帶皮）切 1.5～2 cm 丁，泡水 5 分鐘去澀、瀝乾。</li>
+    <li>米 2 杯在內鍋洗好 → 水加到「極うま」刻度 2 → 加鹽 1/4 小匙（可省）、米酒 1 小匙，攪勻。</li>
+    <li>地瓜丁鋪在米上 → <kbd class="menu">メニュー ◀|▶</kbd> 選「炊込み」→ <kbd class="go">炊飯 / 無洗米</kbd>。</li>
+    <li>煮好輕輕翻勻（地瓜會稍微碎開），撒黑芝麻。</li>
+  </ol>
+  <div class="box tip"><strong>💡 小技巧</strong>想一早就有地瓜飯：用「白米」預約煮白飯，地瓜另外蒸或烤好，吃前拌入。南瓜飯、芋頭飯同樣做法（芋頭先煎或炸過更香）。<span class="src s">建議值</span></div>
+
+  <!-- 壽司 -->
+  <h3 id="r-sushi">壽司醋飯</h3>
+  <ul>
+    <li><b>選單</b>：白米＋<kbd>炊きわけ</kbd>「しゃっきり」。<span class="src o">原廠</span></li>
+    <li><b>水位</b>：白米刻度（想更硬可降 1/3 格以內）；壽司飯的水通常比一般白飯略少 <span class="src s">建議值</span>。</li>
+    <li><b>浸泡</b>：不用。<b>預約</b>：可（1 小時以上）。<b>時間</b>：43～57 分。</li>
+  </ul>
+  <ol class="steps">
+    <li>米洗好、水到白米刻度（可放 3 cm 昆布 1 片，煮前取出也可）。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「白米」→ <kbd>炊きわけ</kbd> 到「しゃっきり」→ <kbd class="go">炊飯</kbd>。</li>
+    <li>趁煮飯時調壽司醋（每 1 合米）：米醋 20 mL（約 1⅓ 大匙）、糖 2 小匙、鹽 1/3 小匙，攪到溶化。<span class="src s">建議值</span></li>
+    <li>煮好<b>馬上把飯移到木桶或大碗</b>，淋醋、用飯匙切拌，邊拌邊用扇子搧涼。</li>
+  </ol>
+  <div class="box warn"><strong>⚠ 不要在內鍋裡加醋拌飯</strong>醋會傷內鍋塗層、造成異味，損壞不在保固內。<span class="src o">原廠</span></div>
+
+  <!-- 剩飯 -->
+  <h3 id="r-leftover">隔夜冷飯・冷凍飯加熱</h3>
+  <div class="table-wrap"><table>
+    <tr><th>情況</th><th>怎麼做</th><th>來源</th></tr>
+    <tr><td>還在保溫中的飯（同一天）</td><td>翻鬆、灑 1～2 大匙水 → 保溫燈亮著按 <kbd class="go">炊飯 / 無洗米</kbd> → 嗶 3 聲完成（<a href="#keep">再加熱</a>）</td><td><span class="src o">原廠</span></td></tr>
+    <tr><td>冰箱裡的隔夜冷飯</td><td><b>不能放回電子鍋保溫或再加熱</b>（飯溫低於約 55°C 不能再加熱；冷飯加進熱飯會變味）→ 用微波爐：1 碗灑 1 大匙水、蓋上 600W 約 1.5～2 分</td><td>不可用電子鍋：<span class="src o">原廠</span>／微波時間：<span class="src s">建議值</span></td></tr>
+    <tr><td>冷凍飯（每份約 150 g）</td><td>原廠：依微波爐說明書解凍加熱。一般 600W 約 3 分 → 翻面再 30～60 秒</td><td><span class="src o">原廠</span>／時間 <span class="src s">建議值</span></td></tr>
+  </table></div>
+  <p><b>做出好吃的冷凍飯</b><span class="src o">原廠</span></p>
+  <ol class="steps">
+    <li>米洗好、水加到內鍋「<b>冷凍ご飯</b>」刻度 → <kbd class="menu">メニュー ◀|▶</kbd> 選「冷凍ご飯」→ <kbd class="go">炊飯</kbd>（53 分～1 時 4 分，可預約）。</li>
+    <li>煮好<b>不要保溫</b>，趁熱分成每份約 150 g（1 碗），用保鮮膜包成<b>厚度均勻的扁平狀</b>。</li>
+    <li>放到室溫 → 冷凍。</li>
+  </ol>
+  <div class="box tip"><strong>💡 小技巧</strong>冷飯要做炒飯就直接用，不必加熱；要煮成粥請用瓦斯爐，不要放進電子鍋用煮飯或調理選單煮。<span class="src s">建議值</span></div>
+
+  <!-- 早上定時 -->
+  <h3 id="r-morning">早上定時煮好（予約）</h3>
+  <p class="muted">例：晚上 23:00 設定，早上 07:00 有熱飯。予約設定的是「<b>煮好</b>」的時間，不是開始時間。</p>
+  <ol class="steps">
+    <li>睡前洗米、加水到<b>該選單的刻度</b>（白米＝白米刻度、玄米＝玄米刻度、おかゆ＝粥刻度），內鍋放入、關蓋、插電（保溫燈亮著先按 <kbd>取消</kbd>）。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「白米」（或 玄米、雑穀、おかゆ、極うま…）。</li>
+    <li><kbd>予約</kbd> 按 1 次＝「予約1」（再按＝予約2），螢幕顯示上次設定的時間。</li>
+    <li><kbd>時</kbd> 調小時、<kbd>分</kbd> 調 10 分（長按快轉）→ 設為 <b>07:00</b>。</li>
+    <li><kbd class="go">炊飯 / 無洗米</kbd> 按 1 次（免洗米 2 次）→ 預約燈亮＝完成。</li>
+  </ol>
+  <div class="table-wrap"><table>
+    <tr><th>選單</th><th>可預約？</th><th>最短要預留</th></tr>
+    <tr><td>白米・雑穀・おかゆ</td><td>可</td><td>1 小時以上</td></tr>
+    <tr><td>極うま</td><td>可</td><td>1 時 15 分以上</td></tr>
+    <tr><td>玄米／玄米GABA</td><td>可</td><td>1 時 20 分／2 時 10 分以上</td></tr>
+    <tr><td>早炊き・少量高速・炊込み・おこわ・調理</td><td><b>不可</b></td><td>—</td></tr>
+  </table></div>
+  <div class="box tip"><strong>💡 小技巧</strong>把「予約1」固定設 07:00（早餐）、「予約2」設 18:30（晚餐），之後只要按 <kbd>予約</kbd> 選一下就好。預約最長 <b>12 小時</b> <span class="src o">原廠</span>；台灣夏天室溫高，建議 8 小時內、或用冰水加水 <span class="src s">建議值</span>。時鐘「0:00」閃爍時無法預約，先到 <a href="#settings">設定</a> 對時。</div>
+
+  <!-- 調理 -->
+  <h3 id="r-stew">燉煮料理（調理選單）</h3>
+  <p class="muted">共通規則（<a href="#cook">詳見調理章節</a>）：份量以「白米」刻度衡量，<b>最多到刻度 3</b>；16 分以上至少到刻度 1。時間 1～120 分（<kbd>時</kbd>加／<kbd>分</kbd>減），不夠可加煮 30 分 × 3 次。<b>不可預約</b>。煮完自動保溫，放著更入味（最多 6 小時）。<span class="src o">原廠</span></p>
+
+  <p id="r-braised-pork"><b>台式滷肉（約 3～4 人份）</b><span class="src s">建議值</span></p>
+  <ol class="steps">
+    <li>豬五花 400 g 切 2 cm 塊，<b>先汆燙或煎出油、倒掉油</b>（原廠禁止大量油）。</li>
+    <li>放入內鍋：醬油 4 大匙、米酒 2 大匙、冰糖 1 大匙、蒜 4 瓣、紅蔥頭 3 顆（或油蔥酥 1 大匙）、八角 1 顆、水約 300 mL；<b>攪勻、讓糖溶開</b>。整體液面<b>不超過白米刻度 3</b>。</li>
+    <li>可加水煮蛋（剝殼）3～4 顆、豆干。</li>
+    <li>關蓋 → <kbd class="menu">メニュー ◀|▶</kbd> 選「調理」→ <kbd>時</kbd> 加到 <b>60 分</b> → <kbd class="go">炊飯</kbd>。</li>
+    <li>煮好維持保溫 1～2 小時讓它入味；不夠軟 → 保溫中按 <kbd>時</kbd> 設 20～30 分 → <kbd class="go">炊飯</kbd> 加煮（<b>加煮前不要按取消</b>）。</li>
+  </ol>
+  <p class="muted">想做肉燥（絞肉）：同上醬汁，絞肉先炒散去油，調理 40 分。<b>不要勾芡</b>，濃稠的料理會堵孔。<span class="src s">建議值</span></p>
+
+  <p id="r-chicken-soup"><b>香菇雞湯（約 2～3 人份）</b><span class="src s">建議值</span></p>
+  <ol class="steps">
+    <li>雞腿 1 支（約 350 g）剁塊，冷水下鍋汆燙、洗淨。</li>
+    <li>內鍋放雞肉、泡軟的乾香菇 4 朵、薑片 3 片、米酒 1 大匙，加水（或放涼的高湯）到<b>白米刻度 3 以內</b>。</li>
+    <li>關蓋 → 「調理」→ <kbd>時</kbd> 加到 <b>60 分</b>（想要骨肉分離設 90 分）→ <kbd class="go">炊飯</kbd>。</li>
+    <li>煮好開蓋加鹽調味。蛤蜊雞湯：先煮雞 50 分，再用加煮 10 分把蛤蜊煮開。</li>
+  </ol>
+  <p class="muted">不要放葉菜、帶皮番茄（皮與葉會堵調壓孔）；牛奶、豆漿類湯容易溢出。蒜頭、薑、香菇、蘿蔔、玉米、山藥都可以。</p>
+
+  <p id="r-onsen-egg"><b>溫泉蛋：不建議用本機做</b></p>
+  <div class="box warn"><strong>⚠ 原廠調理選單不適合溫泉蛋</strong>「調理」是先接近沸騰、再以約 95°C 慢燉 <span class="src o">原廠</span>，溫泉蛋需要約 65～70°C，會直接變成全熟水煮蛋。用「保温」泡蛋不是原廠用途（保溫只適合白米），本手冊不建議。<br>可行替代：用「調理」做<b>水煮蛋／滷蛋</b>（蛋與水到白米刻度 1～2，調理 12～15 分、取出泡冷水）。<span class="src s">建議值</span>溫泉蛋請用鍋子：水煮滾關火、加 1 碗冷水，放入室溫蛋，蓋鍋燜 12～13 分。<span class="src s">建議值</span></div>
+
+  <div class="box info"><strong>調理後一定要做</strong>當天跑一次 <a href="#cleaning">クリーニング</a>（約 27 分），並把內蓋（内ぶた）拆下清洗，否則下一鍋白飯會有滷汁味。<span class="src o">原廠</span></div>
+</section>
+
+<!-- 設定 -->
+<section id="settings">
+  <h2><span class="num">8</span>時鐘與隱藏設定（音量・省電保溫・少量高速燜飯）</h2>
+  <h3>調整時鐘</h3>
+  <ol>
+    <li>插電 → 按 <kbd>時 | 分</kbd>，時鐘圖示亮＝時鐘設定模式。</li>
+    <li><kbd>時</kbd> 每按 +1 小時、<kbd>分</kbd> 每按 +1 分（長按快轉）。中途放棄按 <kbd>取消</kbd>。</li>
+    <li>按 <kbd class="go">炊飯 / 無洗米</kbd>，圖示熄滅＝完成。</li>
+  </ol>
+  <p class="muted">炊煮、保溫、預約中、調理中等狀態不能調時鐘。時鐘每月可能誤差約 30～120 秒。</p>
+
+  <h3>隱藏設定（共通步驟）</h3>
+  <p class="muted">每一步要在 30 秒內完成，否則回到時鐘畫面需從頭來。螢幕顯示「<b>模式：數值</b>」，例如「3:0」。</p>
+  <ol>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「白米」。</li>
+    <li><b>長按 <kbd>予約</kbd> 約 3 秒</b>，螢幕出現「3:0」並閃爍。</li>
+    <li>按 <kbd>時</kbd> 切換模式到下表的數字。</li>
+    <li>按 <kbd class="go">炊飯 / 無洗米</kbd>。</li>
+    <li>按 <kbd>時 | 分</kbd> 選數值。</li>
+    <li>按 <kbd class="go">炊飯 / 無洗米</kbd>。</li>
+    <li><b>長按 <kbd>予約</kbd> 約 3 秒</b> → 完成、回到時鐘。</li>
+  </ol>
+  <div class="table-wrap">
+  <table>
+    <tr><th>模式</th><th>項目</th><th>數值</th></tr>
+    <tr><td class="c"><b>3</b></td><td>「エコ炊き」保溫省電模式</td><td>0＝省電模式（出廠）／1＝解除省電（保溫溫度較高）</td></tr>
+    <tr><td class="c"><b>4</b></td><td>音量（按鍵音、提示音）</td><td>0＝大（出廠）／−1＝中／−2＝小</td></tr>
+    <tr><td class="c"><b>5</b></td><td>「少量高速」燜飯時間</td><td>0＝不加（出廠）／1＝+1 分／2＝+2 分（覺得太硬就加）</td></tr>
+  </table>
+  </div>
+  <p class="muted">炊煮、保溫、預約、再加熱中不能變更。途中放棄按 <kbd>取消</kbd>。</p>
+</section>
+
+<!-- 清潔 -->
+<section id="clean">
+  <h2><span class="num">9</span>清潔保養</h2>
+  <p>一定要<b>拔插頭、等本體和內鍋冷卻</b>後再清潔；用完<b>當天</b>就洗。</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>頻率</th><th>部位</th><th>怎麼清</th></tr>
+    <tr><td><b>每次使用</b></td><td>內鍋、內蓋、飯匙、量杯</td><td>稀釋中性洗碗精＋溫水、軟海綿洗，清水沖淨後<b>馬上擦乾</b>、充分晾乾。<b>內蓋可進洗碗機</b>（遠離加熱器）；<b>內鍋不可</b>。</td></tr>
+    <tr><td><b>每次使用</b></td><td>內蓋各孔</td><td>
+      <b>調壓孔</b>（表面）有飯粒→流水沖；<b>減壓孔</b>（背面）有飯粒→流水沖；<b>安全閥</b>：從表面用手指輕壓 2～3 次確認不卡，流水沖內部；<b>負壓墊圈、內蓋墊圈</b>裝著直接洗（內蓋墊圈拆了裝不回去）</td></tr>
+    <tr><td><b>髒了就清</b></td><td>本體外側、內側</td><td>擰乾的濕布擦</td></tr>
+    <tr><td><b>髒了就清</b></td><td>上框、鉤部、止擋部、蓋墊圈大／中／小</td><td>清掉飯粒（墊圈大、小拆了裝不回去，不要拆）</td></tr>
+    <tr><td><b>髒了就清</b></td><td>中央感測器、蓋感測器</td><td>中央感測器焦黑的飯粒可用 #320 砂紙輕磨再擦；蓋感測器用布或棉花棒輕擦</td></tr>
+    <tr><td><b>髒了就清</b></td><td>電源線、插頭</td><td>乾布擦（插頭積灰塵有起火風險）</td></tr>
+    <tr><td><b>每月約 1 次</b></td><td>吸氣孔、排氣孔（本體底部背面）</td><td>用吸塵器吸掉灰塵；內鍋、內蓋都乾的狀態下做</td></tr>
+    <tr><td><b>煮過大麥／雜糧後</b></td><td>內蓋</td><td>一定要清洗，避免孔堵住、蓋子打不開、溢出</td></tr>
+    <tr><td><b>有異味、調理後當天</b></td><td>整機</td><td>執行 <a href="#cleaning">クリーニング</a></td></tr>
+  </table>
+  </div>
+  <div class="box warn"><strong>⚠ 不能用</strong>菜瓜布、金屬刷、海綿的研磨面、科技海綿（美耐皿海綿）、非中性洗劑、稀釋劑、去污粉、漂白劑、化學抹布、熱水、烘碗機（內蓋除外）。<b>本體內部絕對不能進水</b>；不可整台水洗。內鍋不要裝碗盤一起泡、不要疊放碗盤晾乾（塗層會刮傷）。</div>
+
+  <h3>內蓋拆裝</h3>
+  <ul>
+    <li><b>拆</b>：把上蓋內側的「内ぶた着脱ボタン」往上拉 → 內蓋往前拿下。</li>
+    <li><b>裝</b>：內蓋左右的卡爪對準溝槽卡好 → 推到「喀」一聲。<b>沒裝內蓋，上蓋關不起來。</b></li>
+    <li><b>負壓墊圈</b>（內蓋表面的小圓墊）若掉了：注意方向，壓入孔中；難裝時沾一點水。沒裝好會煮不好。</li>
+  </ul>
+
+  <h3 id="cleaning">クリーニング（清潔程序，約 27 分）</h3>
+  <ol>
+    <li>內鍋加水到「白米」刻度 1，放入本體、插電。在意味道可加<b>檸檬酸約 20 g</b> 攪勻（除味效果更好）。</li>
+    <li><kbd class="menu">メニュー ◀|▶</kbd> 選「クリーニング」。</li>
+    <li>按 <kbd class="go">炊飯 / 無洗米</kbd> 開始（會加壓，「圧力」亮）。</li>
+    <li>完成嗶 8 聲、保溫燈閃 → 按 <kbd>取消</kbd>、拔插頭 → 冷卻後倒掉熱水，依上面方法清潔。</li>
+  </ol>
+  <p class="muted">做完內鍋和本體很燙。連續做兩次要先拿出內鍋、拆內蓋、讓本體冷卻。有些氣味無法完全去除。</p>
+</section>
+
+<!-- 故障排除 -->
+<section id="trouble">
+  <h2><span class="num">10</span>錯誤碼與故障排除</h2>
+  <h3 id="errors">錯誤碼</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>顯示</th><th>原因</th><th>怎麼辦</th></tr>
+    <tr><td><b>E:02</b>＋「嗶嗶嗶嗶…」</td><td>吸／排氣孔被堵（放在地毯上等），或放在室溫很高的地方，內部過熱、按鍵沒反應</td><td>① 拔插頭 ② 移到不會堵住氣孔、室溫較低的地方 ③ 重新插電再操作。仍無反應＝故障，需送修</td></tr>
+    <tr><td><b>E:02 以外的「E」開頭</b></td><td>可能故障</td><td>拔插頭，聯絡購買店家或 TIGER 客服（<a href="#taiwan">在台灣請見此</a>）</td></tr>
+    <tr><td><b>dEMo</b>（煮不熟、按取消就出現）</td><td>進入展示模式</td><td>需聯絡 TIGER 客服解除<span class="pend">待確認</span>（原廠未公開解除方法）</td></tr>
+    <tr><td><b>0:00</b> 閃爍</td><td>時鐘未設／鋰電池沒電／同時按了 取消＋予約</td><td>重設時鐘；拔插頭後總是重置＝電池沒電，需付費送修更換（煮飯仍可用）</td></tr>
+    <tr><td><b>24</b> 閃爍（保溫中按 時）</td><td>保溫超過 24 小時</td><td>盡快吃完，不要長時間保溫</td></tr>
+    <tr><td><b>6</b> 閃爍（調理保溫中）</td><td>調理後保溫超過 6 小時</td><td>不要再保溫</td></tr>
+  </table>
+  </div>
+
+  <h3>機器狀況</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>狀況</th><th>原因／處理</th></tr>
+    <tr><td>按 炊飯 或 保温 時「嗶嗶」響</td><td>沒放內鍋 → 放入內鍋</td></tr>
+    <tr><td>按鍵沒反應</td><td>插頭沒插好 → 確實插入；保溫燈亮著 → 先按 <kbd>取消</kbd></td></tr>
+    <tr><td>剩餘時間不動，或突然變長變短</td><td>連續煮、本體還熱 → 冷卻後再煮；炊煮中依狀況調整時間屬正常</td></tr>
+    <tr><td>預約的時間沒煮好</td><td>時鐘不準 → 校正；預約時間短於該選單所需時間；煮很久的原因見下表</td></tr>
+    <tr><td>無法預約</td><td>時鐘「0:00」閃爍；選了不能預約的選單（早炊き、少量高速、炊込み、おこわ、調理、クリーニング）</td></tr>
+    <tr><td>無法再加熱</td><td>飯低於約 55°C；保溫燈沒亮（先按 保温）；おかゆ、クリーニング 不能再加熱</td></tr>
+    <tr><td>蓋子關不起來／煮飯中蓋子打開</td><td>沒裝內蓋；上框、內蓋墊圈、鉤部有飯粒 → 清乾淨；剛翻完飯密封度高，慢慢再關一次</td></tr>
+    <tr><td>蓋子和本體有縫，煮飯中縫變大</td><td>構造上會有縫、加壓時蓋子會微微抬起，只要不漏蒸氣就正常</td></tr>
+    <tr><td>上框積水</td><td>正常，乾布擦掉；用「エコ炊き」水滴較多，在意就改用「白米」</td></tr>
+    <tr><td>螢幕起霧</td><td>墊圈或內鍋邊有焦飯粒、內鍋外側濕 → 清潔擦乾；溫差結露，用幾次會改善</td></tr>
+    <tr><td>螢幕有黑色線狀暈開</td><td>靜電，用擰乾的布擦即可</td></tr>
+    <tr><td>「噗—」「嘰—」「啪啦啪啦」「噗咻」「咕嘟咕嘟」聲</td><td>風扇、IH 運作、沸騰的正常聲音；完全不同的怪聲才需送修</td></tr>
+    <tr><td>插頭插拔時有小火花</td><td>IH 機種特性，非故障</td></tr>
+    <tr><td>塑膠味</td><td>新機正常，會慢慢消失；可跑 <a href="#cleaning">クリーニング</a></td></tr>
+    <tr><td>電源線收不回去</td><td>線打結或卡垃圾 → 理順；拉超過色帶 → 送修</td></tr>
+    <tr><td>本體內部進水或米</td><td>停止使用、送修</td></tr>
+  </table>
+  </div>
+
+  <h3>飯煮得不好</h3>
+  <div class="box info"><strong>先檢查</strong>選錯選單？蓋子沒關緊？內蓋或墊圈有飯粒？中央感測器、蓋感測器有焦飯粒或水滴？內鍋變形或外側濕？中途停電？清潔不夠？</div>
+  <div class="table-wrap">
+  <table>
+    <tr><th>狀況</th><th>可能原因</th></tr>
+    <tr><td>漏蒸氣／溢出</td><td>米、配料、大麥或雜糧的量錯、超過最大容量、水量錯；洗米不夠；碎米多；洗好米放在篩子上太久；配料拌進米裡；調味料沒攪勻</td></tr>
+    <tr><td>太硬</td><td>水太少；用硬水礦泉水；用 35°C 以上溫水；沒馬上翻鬆；連續煮或剛停保溫就煮；配料拌進米裡</td></tr>
+    <tr><td>太軟</td><td>水太多；用鹼性離子水；泡太久；預約炊飯；碎米多；沒馬上翻鬆</td></tr>
+    <tr><td>有鍋巴、燒焦</td><td>預約炊飯；水質（硬水、鹼性水）；洗米不夠；泡太久；配料拌進去；調味料沒攪勻</td></tr>
+    <tr><td>夾生、有米心</td><td>超過容量；水太少；連續煮；用完沒取消保溫就直接按炊飯放著</td></tr>
+    <tr><td>有一層薄膜</td><td>澱粉乾掉形成，無害</td></tr>
+    <tr><td>有米糠味</td><td>洗米不夠；預約超過 12 小時</td></tr>
+    <tr><td>保溫中有味道、變色、變乾、變黏</td><td>見 <a href="#keep">保溫注意事項</a>；另外沒翻鬆、再加熱 3 次以上、調理後沒去味</td></tr>
+  </table>
+  </div>
+  <div class="table-wrap">
+  <table>
+    <tr><th>調理狀況</th><th>可能原因</th></tr>
+    <tr><td>沒煮熟</td><td>食材種類／份量錯；超過最大量；時間太短</td></tr>
+    <tr><td>溢出</td><td>食材種類／份量錯；高於最大量或低於最小量</td></tr>
+    <tr><td>煮太乾、燒焦</td><td>份量低於最小量（或高於最大量）；時間太長</td></tr>
+  </table>
+  </div>
+  <h3>停電時</h3>
+  <ul>
+    <li>預約中停電：復電後計時繼續；若已超過設定時間會立刻開始煮。</li>
+    <li>炊煮（再加熱、調理、清潔）中停電：復電後繼續，但可能煮不好。<b>壓力炊煮中停電會猛噴蒸氣</b>，注意。</li>
+    <li>保溫中停電：復電後繼續保溫，溫度可能下降。</li>
+  </ul>
+</section>
+
+<!-- 安全 -->
+<section id="safety">
+  <h2><span class="num">11</span>安全注意事項</h2>
+  <p class="muted">本機以約 1.25 大氣壓加壓炊煮，日本取得壓力鍋同等的 PSC、SG 安全標章。</p>
+  <div class="box warn"><strong>⚠ 警告（可能導致重傷）</strong>
+    <ul>
+      <li><b>煮飯中絕對不要開蓋</b>；非開不可時按取消、等「圧力」熄滅且不再冒蒸氣才開。</li>
+      <li>臉和手不要靠近蒸氣孔，特別注意幼兒；不要讓小孩單獨使用。</li>
+      <li>只做說明書允許的料理（<a href="#cook">禁止料理清單</a>），否則調壓孔、安全閥、減壓孔堵住會噴出。</li>
+      <li>交流 <b>100V</b> 專用（<a href="#taiwan">台灣請看這裡</a>）；使用額定 15A 以上插座<b>單獨插</b>，不要跟其他電器共用延長線。</li>
+      <li>電源線破損、插頭積灰塵、插頭鬆動都不要用；不可用濕手插拔。</li>
+      <li>不可自行拆解修理；不要讓別針、鐵絲等金屬掉入吸／排氣孔。</li>
+      <li>不可整台水洗、不可讓水進入本體內部或底部。</li>
+      <li>電源線發燙、冒煙、焦味、外殼裂開鬆動、內鍋變形 → <b>立刻拔插頭停用</b>、送修。</li>
+    </ul>
+  </div>
+  <div class="box warn"><strong>⚠ 注意</strong>
+    <ul>
+      <li>不要放在：不穩的地方、火源旁、會被水濺到的地方、陽光直射處、牆壁家具旁、不耐熱的桌墊、<b>鋁箔墊或電毯上、地毯或塑膠袋上、IH 爐上</b>、會擋住吸排氣孔的地方、室溫高的地方。</li>
+      <li>放在<b>滑出式電器櫃</b>時，要把整台拉出、蒸氣孔完全露在外面，上方留空間，蒸氣不要噴到面板和插頭。</li>
+      <li>不要在面板上蓋布、放東西；煮飯中不要移動本機。</li>
+      <li>使用中及剛用完，不要碰高溫部位；拿內鍋要戴隔熱手套。</li>
+      <li>搬動時抓兩側<b>把手</b>，不要抓蓋子、不要碰開蓋鈕。</li>
+      <li>有磁力線：電視收音機可能有雜訊，卡片、磁條票卡遠離。<b>裝心律調節器的人</b>使用前請先諮詢醫師。</li>
+      <li>只能用專用內鍋；不要空燒；水不要超過內鍋「MAX」線。</li>
+      <li>不使用時拔掉插頭；拔插頭要抓插頭本體。</li>
+    </ul>
+  </div>
+  <div class="box info"><strong>保護內鍋塗層（違反時塗層保固不適用）</strong>內鍋不可放在瓦斯爐、IH 爐、微波爐上；不在內鍋裡用醋；只用附的飯匙或木製飯匙，不用金屬湯匙、打蛋器；不在內鍋上放篩子；不放入碗盤一起洗；鍋底內外有油污不要使用。塗層隨使用自然磨損剝落對人體無害，介意可購買新內鍋。</div>
+</section>
+
+<!-- 台灣 -->
+<section id="taiwan">
+  <h2><span class="num">★</span>在台灣使用 100V 日規電器的注意事項</h2>
+  <div class="box warn"><strong>⚠ 先講結論</strong>原廠說明書明載：本機為<b>日本國內交流 100V 專用</b>，電壓、頻率不同的海外<b>不可使用</b>，海外<b>也沒有售後服務</b>。在台灣使用屬原廠規格以外，以下是降低風險的做法，<b>風險自負</b>。</div>
+
+  <h3>1. 電壓：台灣 110V vs 本機 100V</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>項目</th><th>本機（日本內銷）</th><th>台灣家用電</th><th>結論</th></tr>
+    <tr><td>電壓</td><td>100V</td><td>110V（實際插座常見 110～120V）</td><td><b>高約 10%</b>，建議降壓</td></tr>
+    <tr><td>頻率</td><td>50-60Hz 通用</td><td>60Hz</td><td>沒問題</td></tr>
+    <tr><td>插頭</td><td>日本 A 型兩平腳</td><td>台灣插座同形狀</td><td>插得上（但插得上≠規格相符）</td></tr>
+    <tr><td>額定消耗功率</td><td>705W</td><td>—</td><td>選降壓器的依據</td></tr>
+  </table>
+  </div>
+  <ul>
+    <li>電熱類負載的功率約與電壓平方成正比：110V 時約為 (110÷100)² ≈ <b>1.21 倍</b>。IH 電子鍋有加熱線圈、溫度感測和控制電路，炊煮火力曲線、說明書的炊煮時間都以 100V 為準。</li>
+    <li>直接插 110V：網路上不少人這樣用也能動，但可能讓零件長期過載、壽命縮短，或過熱出現 E:02；萬一故障也<b>沒有原廠保固</b>。<span class="src s">一般經驗</span></li>
+  </ul>
+
+  <h3>2. 降壓器（變壓器）怎麼選</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>項目</th><th>建議</th></tr>
+    <tr><td><b>方向</b></td><td><b>降壓</b>：輸入 110V → 輸出 100V。<b>千萬不要買到「升壓」（100V→110V/120V）</b>，會燒壞本機。</td></tr>
+    <tr><td><b>容量</b></td><td>本機 705W：<b>最低 1000W，建議 1500W 級</b>。一般原則是降壓器容量 ≥ 電器耗電 × 1.2～1.3（≈ 850～920W），但電子鍋每次滿載運轉約 40 分～1 小時以上，還有 IH 啟動電流，多留餘裕可避免降壓器過熱、跳脫。<span class="src s">一般經驗</span></td></tr>
+    <tr><td><b>種類</b></td><td>線圈式（環形 toroidal 或 EI 型）的家電用降壓器；<b>不要用旅行用的小型「萬用變壓器」</b>（功率不夠、多為電子式，不適合 IH）。</td></tr>
+    <tr><td><b>保護</b></td><td>有過載保護、過溫保護或保險絲；選有品牌、有安規檢驗標示（如經濟部標準檢驗局 BSMI 商品安全標章）的產品。<span class="src s">建議</span></td></tr>
+    <tr><td><b>擺放</b></td><td>放在通風處、<b>不要放在蒸氣孔上方或會被蒸氣噴到的位置</b>，不要壓在電子鍋底下擋住吸排氣孔；降壓器本身也會發熱，周圍留空間。</td></tr>
+    <tr><td><b>插座</b></td><td>降壓器插在牆上插座、<b>單獨使用</b>（原廠要求 15A 以上插座單獨使用），不要接多孔延長線，也不要同一台降壓器再接微波爐、熱水瓶等其他電器。</td></tr>
+    <tr><td><b>待機</b></td><td>降壓器本身有待機耗電；長時間不用可關掉。本機內建鋰電池，拔電後時鐘和預約時間會保留，但<b>預約炊飯、保溫期間一定要持續供電</b>。</td></tr>
+  </table>
+  </div>
+  <div class="box tip"><strong>💡 可以自己確認的事</strong>
+    <ul>
+      <li>用插座型電壓計量家裡插座電壓；若常態高於 115V，更建議用降壓器。<span class="src s">建議</span></li>
+      <li>降壓器輸出端也可以量，確認在 100V 左右再接電子鍋。<span class="src s">建議</span></li>
+      <li>使用中摸降壓器外殼若燙到不能碰，表示容量不夠或通風不良，應停用換更大的。<span class="src s">建議</span></li>
+    </ul>
+  </div>
+
+  <h3>3. 保固與維修</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>項目</th><th>狀況</th></tr>
+    <tr><td>日本原廠保固</td><td>本體 1 年、內鍋內面氟素塗層 3 年（消耗品除外），須持保證書＋購買店蓋章至日本購買店送修。保證書寫明「<b>本書は日本国内においてのみ有効です</b>（僅在日本國內有效）」。帶回台灣後<b>在台灣無法使用這份保固</b>；在 110V 環境故障也可能被視為「異常電壓造成的故障」而不適用。</td></tr>
+    <tr><td>台灣虎牌</td><td>台灣虎牌公告其電器規格皆為 <b>110V/60Hz</b>，保固需台灣購買證明與保固章；在不符電源規格的環境下故障不保固。<b>日規機是否接受付費維修<span class="pend">待確認</span></b>，送修前請先電話詢問。</td></tr>
+    <tr><td>寄回日本修</td><td>可透過原購買店家處理，但國際運費、維修費、往返時間通常不划算。</td></tr>
+    <tr><td>台灣第三方維修</td><td>部分家電維修行可修日規電器，但壓力 IH 機型的零件與安全性需自行評估。<span class="src s">一般經驗</span></td></tr>
+    <tr><td>耗材、零件</td><td>內鍋、內蓋、墊圈可從 TIGER 日本官方零件網站 tiger-shop.jp 購買；是否能直接寄到台灣<span class="pend">待確認</span>，可透過日本代購或集運。原廠補修零件保存期間為停產後 10 年。</td></tr>
+  </table>
+  </div>
+  <div class="box info"><strong>保存好這些</strong>日本購買收據／訂單、填好的保證書（說明書封底）、本體背面型號貼紙（品番：JRI-C060，顏色代碼 KO 黑／WO 白）。訂零件、問維修時都會用到。</div>
+</section>
+
+<!-- 耗材 -->
+<section id="supplies">
+  <h2><span class="num">12</span>耗材與購買</h2>
+  <p>墊圈類是消耗品，會隨使用變差；內鍋塗層也會逐漸磨損。髒污、異味、損傷嚴重時更換。</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>零件</th><th>品番</th><th>日本官方價（含稅）</th></tr>
+    <tr><td>內鍋（内なべ）</td><td>JRI1266</td><td>¥13,200</td></tr>
+    <tr><td>內蓋（内ぶた）</td><td>JRI1327</td><td>¥3,355</td></tr>
+    <tr><td>蓋墊圈 中（ふたパッキン中）</td><td>JRI1092</td><td>¥330</td></tr>
+    <tr><td>負壓墊圈（負圧パッキン）</td><td>JRI1577</td><td>¥275</td></tr>
+  </table>
+  </div>
+  <p class="muted">以上為 TIGER Parts Shop 上 JRI-C060KO（黑色）的零件列表，價格會變動，購買前請以官網為準；白色 WO 版請在官網確認品番<span class="pend">待確認</span>。蓋墊圈大／小、內蓋墊圈無法自行更換，需送修。</p>
+  <div class="box tip"><strong>💡 購買管道</strong>
+    <ul>
+      <li>TIGER 零件官網：<a href="https://www.tiger-shop.jp/products/JRI-C060KO" target="_blank" rel="noopener">tiger-shop.jp（JRI-C060KO 零件頁）</a></li>
+      <li>原廠食譜：<a href="https://www.tiger-forest.com/c/t5yX" target="_blank" rel="noopener">tiger-forest.com/c/t5yX</a></li>
+      <li>檸檬酸（清潔用）：台灣超市、烘焙行即可買到。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 規格 -->
+<section id="spec">
+  <h2><span class="num">13</span>產品規格（日本內銷 JRI-C060）</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>項目</th><th>內容</th></tr>
+    <tr><td>品名</td><td>圧力IHジャー炊飯器〈炊きたて〉ご泡火炊き（壓力IH電子鍋）</td></tr>
+    <tr><td>型號</td><td>JRI-C060（JRI-C 型）；顏色 KO＝オフブラック（霧黑）、WO＝オフホワイト（霧白）</td></tr>
+    <tr><td>容量</td><td>0.63 L（3.5 合）；白米 0.5～3.5 合</td></tr>
+    <tr><td>電源</td><td>交流 100V 50-60Hz（日本國內專用）</td></tr>
+    <tr><td>額定消耗功率</td><td>705 W</td></tr>
+    <tr><td>加熱方式</td><td>壓力 IH（約 1.25 大氣壓，電磁閥式多段壓力）</td></tr>
+    <tr><td>內鍋</td><td>遠赤 9 層土鍋かまどコート釜，厚約 3 mm，鍋底約 2,250 個凸點起泡加工，附提把</td></tr>
+    <tr><td>每次炊飯耗電</td><td>118 Wh（エコ炊き）</td></tr>
+    <tr><td>每小時保溫耗電</td><td>15.2 Wh（エコ炊き）</td></tr>
+    <tr><td>預約待機／待機耗電</td><td>0.83 Wh／0.80 Wh（每小時）</td></tr>
+    <tr><td>年耗電量</td><td>51.0 kWh/年（日本省エネ法測定）</td></tr>
+    <tr><td>外形尺寸（寬×深×高）</td><td>約 23.9 × 28.7 × 20.4 cm；開蓋高度約 41.0 cm</td></tr>
+    <tr><td>重量</td><td>約 5.0 kg</td></tr>
+    <tr><td>電源線</td><td>約 1.0 m（捲線式）</td></tr>
+    <tr><td>配件</td><td>飯匙、量杯（米 1 合、大麥 1 成／3 成刻度）</td></tr>
+    <tr><td>選單</td><td>16 種（白米、少量炊き、極うま、エコ炊き、冷凍ご飯、おにぎり、早炊き、少量高速、麦めし、雑穀、炊込み／炊込みおこげ、おこわ、おかゆ、玄米、玄米GABA、調理）＋クリーニング</td></tr>
+    <tr><td>其他</td><td>炊きわけ 3 段（白米）、予約 2 組＋吸水予約、再加熱、圧力クリーニング、內蓋可用洗碗機、大型液晶、鋰電池記憶時鐘</td></tr>
+    <tr><td>日本保固</td><td>本體 1 年、內鍋塗層 3 年（僅日本國內有效）</td></tr>
+    <tr><td>生產國</td><td>日本</td></tr>
+  </table>
+  </div>
+  <div class="box warn"><strong>⚠ 電源</strong>本機為<b>日本 100V 專用</b>，在台灣建議透過 <b>1500W 級 110V→100V 降壓器</b>使用，插座單獨使用、不接延長線（<a href="#taiwan">詳細說明</a>）。</div>
+</section>
+
+</main>
+
+<footer>
+  資料來源：
+  <a href="https://www.tiger-forest.com/manuals/rice-cooker/jri-c" target="_blank" rel="noopener">TIGER 原廠 JRI-C 型取扱説明書（日文，Tiger Forest）</a>・
+  <a href="https://www.tiger-corporation.com/ja/jpn/product/rice-cooker/jri-gc" target="_blank" rel="noopener">TIGER 日本官網 JRI-C060 產品頁（規格）</a>・
+  <a href="https://www.tiger-corporation.com/ja/jpn/product/rice-cooker/jri-sc" target="_blank" rel="noopener">TIGER 日本官網 JRI-S/JRI-C 產品頁（功能）</a>・
+  <a href="https://www.tiger-shop.jp/products/JRI-C060KO" target="_blank" rel="noopener">TIGER Parts Shop（零件）</a>・
+  <a href="https://www.tiger-corporation.tw/site/page-2033b6" target="_blank" rel="noopener">台灣虎牌 保固說明</a>・
+  <a href="https://goyoutati.com/blogs/shipping/japan-electronic-100v-110v" target="_blank" rel="noopener">日本電器 100V／110V 與變壓器選購（參考）</a>
+  <br>操作步驟、時間與注意事項翻譯整理自原廠日文說明書；標示「建議／一般經驗」者為一般使用經驗，標示「待確認」者尚未查證。如有出入以原廠說明書為準。整理日期 2026-12-05。
+</footer>
+
+
+<a href="../index.html" id="hub-back" style="position:fixed;right:14px;bottom:14px;z-index:99;background:#2f6f5e;color:#fff;padding:9px 14px;border-radius:999px;text-decoration:none;font:600 14px/1 -apple-system,'Microsoft JhengHei',sans-serif;box-shadow:0 3px 10px rgba(0,0,0,.25)">🏠 全部家電</a>
+</body>
+</html>
