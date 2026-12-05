@@ -106,6 +106,36 @@
     .panel .col { grid-template-columns: repeat(3, 1fr); }
     .panel .modes { grid-template-columns: repeat(3, 1fr); }
   }
+  /* 面板示意（NA547 實機排列） */
+  .panel.af { grid-template-columns: auto 1fr 2.8fr 1fr auto; gap: 8px; border-radius: 0 0 50% 50% / 0 0 34% 34%; padding: 14px 12px 34px; }
+  .panel.af .side { display: flex; justify-content: center; }
+  .panel.af .col { gap: 6px; }
+  .panel.af .pk { line-height: 1.2; }
+  .panel.af .kico { width: 30px; height: 30px; color: #f2f2f2; display: inline-block; }
+  .panel.af .lbl { display: block; color: #aaa; font-size: .64rem; }
+  .panel.af .start { background: none; }
+  .panel.af .start .kico { color: #fff; width: 38px; height: 38px; }
+  .panel.af .side .pk .kico { width: 38px; height: 38px; }
+  .panel.af .screen { border-radius: 50%; aspect-ratio: 1.3 / 1; background: #2a2a2a; border: 2px dashed #555; padding: 10px; gap: 4px; }
+  .panel.af .presets { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 6px; }
+  .panel.af .presets span, .panel.af .ind span { display: inline-flex; flex-direction: column; align-items: center; }
+  .panel.af .pico { width: 22px; height: 22px; color: #e6e6e6; }
+  .panel.af small { color: #9aa4b1; font-size: .58rem; line-height: 1.1; }
+  .panel.af .ind { display: flex; gap: 14px; }
+  .panel.af .ind .pico { color: #f0b35a; width: 18px; height: 18px; }
+  .panel.af .digits { font-size: 1.7rem; display: flex; align-items: center; gap: 4px; }
+  .panel.af .digits small { font-size: .5rem; text-align: left; color: #ddd; }
+  .panel.af .modes { grid-column: auto; display: flex; gap: 6px; justify-content: center; background: #1c1c1c; border-radius: 10px; padding: 4px 6px; }
+  .ki { width: 1.5em; height: 1.5em; vertical-align: -.42em; }
+  kbd .ki + .ki { margin-left: -.15em; }
+  h3 .ki { width: 1.4em; height: 1.4em; }
+  .tico { width: 34px; height: 34px; color: var(--ink); }
+  table.icontab td:first-child { white-space: nowrap; text-align: center; }
+  @media (max-width: 560px) {
+    .panel.af { grid-template-columns: auto 1fr auto; border-radius: 14px; padding-bottom: 14px; }
+    .panel.af .screen { grid-column: 1 / -1; grid-row: 1; aspect-ratio: auto; border-radius: 18px; }
+    .panel.af .col { grid-template-columns: repeat(2, 1fr); }
+  }
   .m-sf { background: #6a3fb5; } .m-af { background: #c2410c; } .m-st { background: #0e7490; }
   .mode { display: inline-block; padding: 0 7px; border-radius: 6px; font-size: .8em; font-weight: 700; color: #fff; white-space: nowrap; }
   /* 食譜卡 */
@@ -127,6 +157,33 @@
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="k-power" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="16"/><path d="M15 14.2a8 8 0 1 0 10 0"/><path d="M20 11v8.5"/></g></symbol>
+  <symbol id="k-start" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="16"/><path d="M12.5 14.5v11l8-5.5z" fill="currentColor"/><path d="M24.5 14.5v11M28.5 14.5v11" stroke-width="2.6" stroke-linecap="butt"/></g></symbol>
+  <symbol id="k-airfry" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 9.5l2.7 2.5-2.9 1.9"/><path d="M29.5 9.5l-2.7 2.5 2.9 1.9"/><path d="M13 12C27 15 27 18 20 20.5C13 23 13 26 27 30"/><path d="M27 12C13 15 13 18 20 20.5C27 23 27 26 13 30"/></g></symbol>
+  <symbol id="k-steamfry" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 9.5l2.7 2.5-2.9 1.9"/><path d="M29.5 9.5l-2.7 2.5 2.9 1.9"/><path d="M13 12q7 2.5 14 0"/><path d="M10.5 16.5q2.4-2 4.8 0t4.7 0 4.7 0 4.8 0"/><path d="M12 21.5q2-1.8 4 0t4 0 4 0 4 0"/><path d="M14 26q1.5-1.6 3 0t3 0 3 0 3 0"/><path d="M17 30.5q1.5-1.4 3 0t3 0"/><path d="M20 30.8q-1 2.7 1.5 3"/></g></symbol>
+  <symbol id="k-steam" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><path d="M13.5 19.5a4.2 4.2 0 0 0 .5 8.4h.8a4.3 4.3 0 0 0 5.2 2.4a4.3 4.3 0 0 0 5.2-2.4h.8a4.2 4.2 0 0 0 .5-8.4"/><path d="M16.5 25V12.5M20 26V10.5M23.5 25V12.5"/></g></g></symbol>
+  <symbol id="k-up" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 25l9-9 9 9"/></g></symbol>
+  <symbol id="k-down" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 16l9 9 9-9"/></g></symbol>
+  <symbol id="k-temp" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 23.5V9a2.5 2.5 0 0 1 5 0v14.5a5 5 0 1 1-5 0z"/><circle cx="20" cy="27.5" r="1.8"/><path d="M20 25.7V15"/></g></symbol>
+  <symbol id="k-time" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="13"/><path d="M21 11.5v9.5h-6"/></g></symbol>
+  <symbol id="k-shake" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10.5h18"/><path d="M14 8l-3 2.5 3 2.5M26 8l3 2.5-3 2.5"/><path d="M9 17.5V29h17V17.5"/><path d="M26 20.5h4.5V29"/><g fill="currentColor" stroke="none"><circle cx="13" cy="22" r="1.1"/><circle cx="17.5" cy="22" r="1.1"/><circle cx="22" cy="22" r="1.1"/><circle cx="15.2" cy="25.5" r="1.1"/><circle cx="19.8" cy="25.5" r="1.1"/></g></g></symbol>
+  <symbol id="k-warm" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19v11h24V19"/><path d="M8 30h24" stroke-width="3"/><path d="M15 10q-2 2.2 0 4.4t0 4.4M20 10q-2 2.2 0 4.4t0 4.4M25 10q-2 2.2 0 4.4t0 4.4"/></g></symbol>
+  <symbol id="k-light" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="22" r="6"/><path d="M17.2 12.5h5.6v3.6h-5.6z"/><path d="M8 22h3.5M28.5 22h3.5M20 31.5V35M12 14l2.3 2.3M28 14l-2.3 2.3M12 30l2.3-2.3M28 30l-2.3-2.3"/></g></symbol>
+  <symbol id="k-clean" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.6 16.5A12 12 0 0 1 29.5 12.5"/><path d="M30 8.6l-.3 4.1-4-.6"/><path d="M31.4 23.5A12 12 0 0 1 10.5 27.5"/><path d="M10 31.4l.3-4.1 4 .6"/><g transform="translate(8 7.5) scale(0.6)"><path d="M13.5 19.5a4.2 4.2 0 0 0 .5 8.4h.8a4.3 4.3 0 0 0 5.2 2.4a4.3 4.3 0 0 0 5.2-2.4h.8a4.2 4.2 0 0 0 .5-8.4"/><path d="M16.5 25V12.5M20 26V10.5M23.5 25V12.5"/></g></g></symbol>
+  <symbol id="k-fav" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7l3.9 8.4 9.1 1-6.8 6.2 1.9 9-8.1-4.6-8.1 4.6 1.9-9L7 16.4l9.1-1z"/></g></symbol>
+  <symbol id="i-nowater" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 9l-6.5 10.5a7.5 7.5 0 1 0 13 0z"/><path d="M10 8l20 25"/></g></symbol>
+  <symbol id="i-descale" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.6 16.5A12 12 0 0 1 29.5 12.5"/><path d="M30 8.6l-.3 4.1-4-.6"/><path d="M31.4 23.5A12 12 0 0 1 10.5 27.5"/><path d="M10 31.4l.3-4.1 4 .6"/><g fill="currentColor" stroke="none"><path d="M16 15.5l3.4 1-2.6 2.4z"/><path d="M22 14.5l2.8 2-3.2 1.2z"/><path d="M14.5 22l3.3-.6-1 3.2z"/><path d="M20.5 21l3.4.4-2 2.8z"/><path d="M18.5 25.5l3 .8-2.4 2.2z"/></g></g></symbol>
+  <symbol id="p-fries" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16.5l15 4.5M5 20.5l15.5 2.5M6 24.5l13.5.3M5.5 17.8l-.4 2.3"/><path d="M29 15v14M23 22h12M24.8 17.8l8.4 8.4M33.2 17.8l-8.4 8.4"/><path d="M27.5 16.2L29 17.6l1.5-1.4M27.5 27.8L29 26.4l1.5 1.4"/></g></symbol>
+  <symbol id="p-potato" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16.5l14 4.5M5 20.5l14.5 2.5M6 24.5l12.5.3"/><path d="M22 23c-1-4 2.5-7.5 6.5-8s6.5 2.5 5.5 6-4.5 6-8 5.6S22.5 25 22 23z"/><circle cx="27" cy="19.5" r=".6" fill="currentColor"/><circle cx="30.5" cy="22" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="p-steak" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 32c-5-4-4.5-12 1-17s13-7 16.5-4 1 8-3 10-5 3-6.5 7-5 6-8 4z"/><circle cx="17" cy="25" r="2.8"/><path d="M20 17.5q3-3 7-3.5"/></g></symbol>
+  <symbol id="p-breakfast" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 31V18.5a5 5 0 0 1 1.5-9.5h11a5 5 0 0 1 1.5 9.5"/><path d="M14 13v6M18 13v6"/><path d="M23.5 25a4.5 5.5 0 1 1 9 0"/><path d="M22.5 25.5h11l-2 5.5h-7z"/></g></symbol>
+  <symbol id="p-muffin" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 21a11.5 9.5 0 0 1 23 0z"/><path d="M15 13.5q2-2 4.5-1.5"/><path d="M10 21.5l2.5 10h15l2.5-10"/><path d="M15.5 21.5l1 10M20 21.5v10M24.5 21.5l-1 10"/></g></symbol>
+  <symbol id="p-drumstick" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 25.5c-4.5 4.5-10 3-10.5-1.5s4-7 8-10.5c5-4.5 10-6 12.5-3.5s1 7.5-3.5 12.5"/><path d="M23.5 22.5l4.5 4.5"/><path d="M28 27a2.3 2.3 0 1 1 3.3 3.3a2.3 2.3 0 1 1-3.3-3.3z"/><path d="M12 22q-1.5-3 1-5.5"/></g></symbol>
+  <symbol id="p-veg" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 22a4 4 0 0 1 1-7.5a5 5 0 0 1 9-2a4 4 0 0 1 3 6.5"/><path d="M12 22l2 6h3l2.5-7.5"/><path d="M18 30l11-12.5c1.5-1.5 4 1 2.5 2.5L19 31z"/><path d="M30.5 16.5l3-2.5M31.5 18.5l3.5-.5"/></g></symbol>
+  <symbol id="p-fish" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20.5q9-8 19-1q-10 8-19 1z"/><path d="M26 19.5l7-4.5-2.5 5 2.5 4.5z"/><circle cx="11.5" cy="19.5" r=".9" fill="currentColor"/><path d="M15 17q1.5 2.5 0 5.5"/></g></symbol>
+  <symbol id="p-dumpling" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 27.5a12 9.5 0 0 1 24 0z"/><path d="M13 19.5l1.5 2.5M17.5 18l.5 2.8M22.5 18l-.5 2.8M27 19.5l-1.5 2.5"/><path d="M5.5 31h29"/><path d="M14 13q2-3 4.5-1.5q2-3 4.5 0"/></g></symbol>
+</defs></svg>
 
 <header class="hero">
   <span class="tag">蒸氣氣炸鍋</span>
@@ -163,18 +220,18 @@
   <div class="table-wrap">
   <table>
     <tr><th>我要…</th><th>怎麼按</th></tr>
-    <tr><td>開機／關機</td><td>點 <kbd>⏻ 開/關</kbd>（20 分鐘沒按任何鍵會自動關機）</td></tr>
-    <tr><td>一般氣炸（薯條、雞塊、炸物）</td><td>食材放進炸籃 → 推回 → <kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → <kbd>🌡 溫度</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd> → <kbd>🕘 時間</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd> → <kbd class="go">▶❚❚ 開始/暫停</kbd></td></tr>
-    <tr><td>外酥內嫩（雞腿、魚、麵包）</td><td><b>水箱先加純淨水到 MAX 並裝好</b> → <kbd>蒸炸 Steamfry</kbd> → 調溫度、時間 → <kbd class="go">▶❚❚</kbd></td></tr>
-    <tr><td>純蒸（蔬菜、海鮮、水餃、米飯）</td><td>水箱加水 → <kbd>蒸氣 Steam</kbd> → <kbd>🕘 時間</kbd> 調整（<b>溫度固定 100°C，不能調</b>）→ <kbd class="go">▶❚❚</kbd></td></tr>
-    <tr><td>用預設程式</td><td>先選模式（氣炸／蒸炸／蒸氣）→ 點螢幕周圍的食物圖示 → <kbd class="go">▶❚❚</kbd>。<a href="#presets">預設表 →</a></td></tr>
+    <tr><td>開機／關機</td><td>點 <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd>（20 分鐘沒按任何鍵會自動關機）</td></tr>
+    <tr><td>一般氣炸（薯條、雞塊、炸物）</td><td>食材放進炸籃 → 推回 → <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd>＋<kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd>＋<kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd></td></tr>
+    <tr><td>外酥內嫩（雞腿、魚、麵包）</td><td><b>水箱先加純淨水到 MAX 並裝好</b> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → 調溫度、時間 → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd></td></tr>
+    <tr><td>純蒸（蔬菜、海鮮、水餃、米飯）</td><td>水箱加水 → <kbd><svg class="ki"><use href="#k-steam"/></svg> 蒸氣</kbd> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 調整（<b>溫度固定 100°C，不能調</b>）→ <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd></td></tr>
+    <tr><td>用預設程式</td><td>先選模式（氣炸／蒸炸／蒸氣）→ 點螢幕周圍的食物圖示 → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。<a href="#presets">預設表 →</a></td></tr>
     <tr><td>常用菜、回烤剩菜</td><td>冷凍薯條、炸雞回烤、披薩、便當、包子、水煮蛋… <a href="#recipes">逐步食譜 →</a></td></tr>
     <tr><td>中途翻面／搖一搖</td><td>直接拉出炸鍋（會自動暫停）→ 放耐熱墊上搖晃 → 推回自動繼續</td></tr>
-    <tr><td>暫停／繼續</td><td>按 <kbd class="go">▶❚❚</kbd></td></tr>
-    <tr><td>開爐內燈看熟度</td><td>點 <kbd>☼ 照明</kbd>（從上方透視窗看，不用拉出炸鍋）</td></tr>
-    <tr><td>煮好自動保溫</td><td>烹調前或烹調中點 <kbd>保溫</kbd></td></tr>
-    <tr><td>蒸氣清潔（軟化油垢）</td><td>水箱加滿 → <kbd>蒸氣清潔</kbd> → <kbd class="go">▶❚❚</kbd> → 嗶聲後拉出清洗 → 推回 → <kbd class="go">▶❚❚</kbd> 烘乾 5 分鐘。<a href="#clean">詳細 →</a></td></tr>
-    <tr><td>除垢（除垢燈閃）</td><td>水箱加 60 ml CA6700 ＋水到 MAX → <b>長按 <kbd>蒸氣清潔</kbd> 2 秒</b> → <kbd class="go">▶❚❚</kbd>。<a href="#descale">詳細 →</a></td></tr>
+    <tr><td>暫停／繼續</td><td>按 <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd></td></tr>
+    <tr><td>開爐內燈看熟度</td><td>點 <kbd><svg class="ki"><use href="#k-light"/></svg> 照明</kbd>（從上方透視窗看，不用拉出炸鍋）</td></tr>
+    <tr><td>煮好自動保溫</td><td>烹調前或烹調中點 <kbd><svg class="ki"><use href="#k-warm"/></svg> 保溫</kbd></td></tr>
+    <tr><td>蒸氣清潔（軟化油垢）</td><td>水箱加滿 → <kbd><svg class="ki"><use href="#k-clean"/></svg> 蒸氣清潔</kbd> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd> → 嗶聲後拉出清洗 → 推回 → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd> 烘乾 5 分鐘。<a href="#clean">詳細 →</a></td></tr>
+    <tr><td>除垢（除垢燈閃）</td><td>水箱加 60 ml CA6700 ＋水到 MAX → <b>長按 <kbd><svg class="ki"><use href="#k-clean"/></svg> 蒸氣清潔</kbd> 2 秒</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。<a href="#descale">詳細 →</a></td></tr>
   </table>
   </div>
   <div class="box warn"><strong>⚠ 最重要的三條</strong>
@@ -219,54 +276,62 @@
     <div class="chip"><b>⑧ 電源線</b><small>短線設計</small></div>
   </div>
 
-  <h3>面板按鍵示意（依原廠快速指南排列）</h3>
-  <div class="panel">
+  <h3>面板按鍵示意（依原廠手冊／快速指南面板圖排列）</h3>
+  <div class="panel af">
+    <div class="side"><div class="pk"><svg class="kico"><use href="#k-power"/></svg><span class="lbl">開/關</span></div></div>
     <div class="col">
-      <div class="k"><b>🌡</b><span>溫度</span></div>
-      <div class="k"><b>⇆</b><span>搖晃提醒</span></div>
-      <div class="k"><b>保溫</b><span>Keep warm</span></div>
-      <div class="k"><b>⏻</b><span>開/關</span></div>
-      <div class="k"><b>☼</b><span>照明燈</span></div>
+      <div class="pk"><svg class="kico"><use href="#k-temp"/></svg><span class="lbl">溫度</span></div>
+      <div class="pk"><svg class="kico"><use href="#k-shake"/></svg><span class="lbl">搖晃提醒</span></div>
+      <div class="pk"><svg class="kico"><use href="#k-warm"/></svg><span class="lbl">保溫</span></div>
+      <div class="pk"><svg class="kico"><use href="#k-light"/></svg><span class="lbl">照明</span></div>
     </div>
     <div class="screen">
-      <div class="digits">20<small style="font-size:.6em">min</small></div>
-      <div class="ring">螢幕周圍一圈＝9 個預設圖示<br>冷凍薯條・馬鈴薯・肉排・早餐・馬芬<br>雞腿・什錦蔬菜・魚・水餃</div>
-      <div class="ring">缺水 💧／除垢 指示燈</div>
+      <div class="presets"><span title="冷凍薯條"><svg class="pico"><use href="#p-fries"/></svg><small>冷凍薯條</small></span><span title="馬鈴薯塊"><svg class="pico"><use href="#p-potato"/></svg><small>馬鈴薯塊</small></span><span title="肉排"><svg class="pico"><use href="#p-steak"/></svg><small>肉排</small></span><span title="早餐"><svg class="pico"><use href="#p-breakfast"/></svg><small>早餐</small></span><span title="馬芬"><svg class="pico"><use href="#p-muffin"/></svg><small>馬芬</small></span><span title="雞腿"><svg class="pico"><use href="#p-drumstick"/></svg><small>雞腿</small></span><span title="什錦蔬菜"><svg class="pico"><use href="#p-veg"/></svg><small>什錦蔬菜</small></span><span title="魚"><svg class="pico"><use href="#p-fish"/></svg><small>魚</small></span><span title="水餃"><svg class="pico"><use href="#p-dumpling"/></svg><small>水餃</small></span></div>
+      <div class="ind"><span><svg class="pico"><use href="#i-nowater"/></svg><small>無水</small></span><span><svg class="pico"><use href="#i-descale"/></svg><small>除垢</small></span></div>
+      <div class="digits">888<small>°C<br>min</small></div>
+      <div class="modes"><div class="pk"><svg class="kico"><use href="#k-steamfry"/></svg><span class="lbl">蒸炸</span></div><div class="pk"><svg class="kico"><use href="#k-airfry"/></svg><span class="lbl">氣炸</span></div><div class="pk"><svg class="kico"><use href="#k-steam"/></svg><span class="lbl">蒸氣</span></div><div class="pk"><svg class="kico"><use href="#k-clean"/></svg><span class="lbl">蒸氣清潔</span></div></div>
     </div>
     <div class="col">
-      <div class="k"><b>🕘</b><span>時間</span></div>
-      <div class="k"><b>︿ ﹀</b><span>增加／減少</span></div>
-      <div class="k start"><b>▶❚❚</b><span>開始/暫停</span></div>
-      <div class="k"><b>☆</b><span>最愛</span></div>
+      <div class="pk"><svg class="kico"><use href="#k-time"/></svg><span class="lbl">時間</span></div>
+      <div class="pk"><svg class="kico"><use href="#k-up"/></svg><svg class="kico"><use href="#k-down"/></svg><span class="lbl">增加/減少</span></div>
+      <div class="pk"><svg class="kico"><use href="#k-fav"/></svg><span class="lbl">最愛</span></div>
     </div>
-    <div class="modes">
-      <div class="k" style="background:#4a2f80"><b>蒸炸</b><span>Steamfry</span></div>
-      <div class="k" style="background:#8a3209"><b>氣炸</b><span>Airfry</span></div>
-      <div class="k" style="background:#0b5563"><b>蒸氣</b><span>Steam</span></div>
-      <div class="k"><b>蒸氣清潔</b><span>長按 2 秒＝除垢</span></div>
-      <div class="k"><b>☆ 最愛</b><span>長按＝儲存</span></div>
-    </div>
+    <div class="side"><div class="pk start"><svg class="kico"><use href="#k-start"/></svg><span class="lbl">開始/暫停</span></div></div>
   </div>
-  <p class="muted">位置為依原廠圖示整理的示意，實際配置以機器為準。照片未拍到面板，按鍵名稱來自原廠繁中手冊。</p>
+  <p class="muted">面板上<b>沒有印任何文字</b>，全部是圖示（只有螢幕上的「°C」「min」）。排列照原廠快速指南（ROW 版）第 2 頁面板圖與繁中手冊 p.270–273；實機照片沒拍到面板。螢幕外圈虛線是 9 個預設程式圖示，螢幕下方是三個模式鍵。</p>
 
+  <h3 id="icons">圖示對照表</h3>
   <div class="table-wrap">
-  <table>
-    <tr><th>按鍵／指示</th><th>功能</th></tr>
-    <tr><td><kbd>⏻ 開/關</kbd></td><td>開啟或關閉電源</td></tr>
-    <tr><td><kbd class="go">▶❚❚ 開始/暫停</kbd></td><td>開始、暫停、繼續烹調</td></tr>
-    <tr><td><kbd>氣炸 Airfry</kbd></td><td>循環熱風，外皮酥脆</td></tr>
-    <tr><td><kbd>蒸炸 Steamfry</kbd></td><td>熱風＋蒸氣，內嫩外酥（需水箱）</td></tr>
-    <tr><td><kbd>蒸氣 Steam</kbd></td><td>純蒸氣溫和加熱，100°C 固定（需水箱）</td></tr>
-    <tr><td><kbd>🌡 溫度</kbd> / <kbd>🕘 時間</kbd></td><td>先點它進入調整，再用 <kbd>︿</kbd><kbd>﹀</kbd> 改數值；螢幕會輪流顯示時間與溫度</td></tr>
-    <tr><td><kbd>⇆ 搖晃提醒</kbd></td><td>開/關「中途搖一搖」提醒；開啟時會嗶一聲、按鍵閃爍</td></tr>
-    <tr><td><kbd>保溫</kbd></td><td>烹調前或中途點，煮完自動轉保溫</td></tr>
-    <tr><td><kbd>☼ 照明</kbd></td><td>開/關烹調室內的燈</td></tr>
-    <tr><td><kbd>蒸氣清潔</kbd></td><td>短按＋開始＝蒸氣清潔；<b>長按 2 秒＝除垢程式</b></td></tr>
-    <tr><td><kbd>☆ 最愛</kbd></td><td>長按到嗶聲＝儲存目前的模式＋溫度＋時間</td></tr>
-    <tr><td>💧 無水指示</td><td>水箱水不夠或沒裝好時亮／閃</td></tr>
-    <tr><td>除垢指示</td><td>蒸氣類功能累積使用 20 小時後亮起閃爍</td></tr>
+  <table class="icontab">
+    <tr><th>圖示</th><th>面板原文</th><th>中文</th><th>功能</th><th>確認來源</th></tr>
+    <tr><td><svg class="tico"><use href="#k-power"/></svg></td><td>（無字）</td><td><b>開/關</b></td><td>開啟或關閉電源</td><td class="muted">原廠繁中手冊 p.270；快速指南面板圖 ①</td></tr>
+    <tr><td><svg class="tico"><use href="#k-start"/></svg></td><td>（無字）</td><td><b>開始/暫停</b></td><td>開始、暫停、繼續烹調</td><td class="muted">原廠繁中手冊 p.270；快速指南 ⑰</td></tr>
+    <tr><td><svg class="tico"><use href="#k-airfry"/></svg></td><td>（無字；快速指南稱 Airfry）</td><td><b>氣炸</b></td><td>循環熱風，外皮酥脆</td><td class="muted">原廠繁中手冊 p.270；快速指南 ⑤</td></tr>
+    <tr><td><svg class="tico"><use href="#k-steamfry"/></svg></td><td>（無字；Steamfry）</td><td><b>蒸炸</b></td><td>熱風＋蒸氣，內嫩外酥（需水箱）</td><td class="muted">原廠繁中手冊 p.270；快速指南 ④</td></tr>
+    <tr><td><svg class="tico"><use href="#k-steam"/></svg></td><td>（無字；Steam）</td><td><b>蒸氣</b></td><td>純蒸氣溫和加熱，100°C 固定（需水箱）</td><td class="muted">原廠繁中手冊 p.270；快速指南 ⑥</td></tr>
+    <tr><td><svg class="tico"><use href="#k-temp"/></svg></td><td>（無字）</td><td><b>溫度</b></td><td>點一下進入溫度調整</td><td class="muted">原廠繁中手冊 p.270；快速指南 ⑪</td></tr>
+    <tr><td><svg class="tico"><use href="#k-time"/></svg></td><td>（無字）</td><td><b>時間</b></td><td>點一下進入時間調整</td><td class="muted">原廠繁中手冊 p.270；快速指南 ⑯</td></tr>
+    <tr><td><svg class="tico"><use href="#k-up"/></svg><svg class="tico"><use href="#k-down"/></svg></td><td>（無字）</td><td><b>增加/減少</b></td><td>調整溫度與時間</td><td class="muted">原廠繁中手冊 p.270；快速指南 ⑨</td></tr>
+    <tr><td><svg class="tico"><use href="#k-shake"/></svg></td><td>（無字；Shake reminder）</td><td><b>搖晃提醒</b></td><td>開/關中途搖晃提醒；開啟時嗶一聲、按鍵閃爍</td><td class="muted">原廠繁中手冊 p.272；快速指南 ⑩</td></tr>
+    <tr><td><svg class="tico"><use href="#k-warm"/></svg></td><td>（無字）</td><td><b>保溫</b></td><td>烹調前或中途點，煮完自動轉保溫</td><td class="muted">原廠繁中手冊 p.272；快速指南 ②</td></tr>
+    <tr><td><svg class="tico"><use href="#k-light"/></svg></td><td>（無字）</td><td><b>照明燈</b></td><td>開/關烹調室內的燈</td><td class="muted">原廠繁中手冊 p.272；快速指南 ③</td></tr>
+    <tr><td><svg class="tico"><use href="#k-clean"/></svg></td><td>（無字；Steam cleaning）</td><td><b>蒸氣清潔</b></td><td>短按＋開始＝蒸氣清潔；<b>長按 2 秒＝除垢程式</b></td><td class="muted">原廠繁中手冊 p.272；快速指南 ⑦、除垢頁「2 sec」</td></tr>
+    <tr><td><svg class="tico"><use href="#k-fav"/></svg></td><td>（無字）</td><td><b>最愛</b></td><td>長按到嗶聲＝儲存目前的模式＋溫度＋時間</td><td class="muted">原廠繁中手冊 p.272；快速指南 ⑧</td></tr>
+    <tr><td><svg class="tico"><use href="#i-nowater"/></svg></td><td>（指示燈）</td><td><b>無水位刻度</b></td><td>水箱水不夠或沒裝好時亮／閃</td><td class="muted">原廠繁中手冊 p.273；快速指南 ⑬</td></tr>
+    <tr><td><svg class="tico"><use href="#i-descale"/></svg></td><td>（指示燈）</td><td><b>除垢指示</b></td><td>蒸氣類功能累積使用 20 小時後亮起</td><td class="muted">原廠繁中手冊 p.273；快速指南 ⑮</td></tr>
+    <tr><td><svg class="tico"><use href="#p-fries"/></svg></td><td>（無字）</td><td><b>冷凍薯條</b>（預設）</td><td>螢幕外圈的預設程式圖示，選模式後選用</td><td class="muted">原廠繁中手冊 p.271；快速指南面板圖 ⑭</td></tr>
+    <tr><td><svg class="tico"><use href="#p-potato"/></svg></td><td>（無字）</td><td><b>馬鈴薯塊</b>（預設）</td><td>螢幕外圈的預設程式圖示，選模式後選用</td><td class="muted">原廠繁中手冊 p.271；快速指南面板圖 ⑭</td></tr>
+    <tr><td><svg class="tico"><use href="#p-steak"/></svg></td><td>（無字）</td><td><b>肉排</b>（預設）</td><td>螢幕外圈的預設程式圖示，選模式後選用</td><td class="muted">原廠繁中手冊 p.271；快速指南面板圖 ⑭</td></tr>
+    <tr><td><svg class="tico"><use href="#p-breakfast"/></svg></td><td>（無字）</td><td><b>早餐</b>（預設）</td><td>螢幕外圈的預設程式圖示，選模式後選用</td><td class="muted">原廠繁中手冊 p.271；快速指南面板圖 ⑭</td></tr>
+    <tr><td><svg class="tico"><use href="#p-muffin"/></svg></td><td>（無字）</td><td><b>馬芬</b>（預設）</td><td>螢幕外圈的預設程式圖示，選模式後選用</td><td class="muted">原廠繁中手冊 p.271；快速指南面板圖 ⑭</td></tr>
+    <tr><td><svg class="tico"><use href="#p-drumstick"/></svg></td><td>（無字）</td><td><b>雞腿</b>（預設）</td><td>螢幕外圈的預設程式圖示，選模式後選用</td><td class="muted">原廠繁中手冊 p.271；快速指南面板圖 ⑭</td></tr>
+    <tr><td><svg class="tico"><use href="#p-veg"/></svg></td><td>（無字）</td><td><b>什錦蔬菜</b>（預設）</td><td>螢幕外圈的預設程式圖示，選模式後選用</td><td class="muted">原廠繁中手冊 p.271；快速指南面板圖 ⑭</td></tr>
+    <tr><td><svg class="tico"><use href="#p-fish"/></svg></td><td>（無字）</td><td><b>魚</b>（預設）</td><td>螢幕外圈的預設程式圖示，選模式後選用</td><td class="muted">原廠繁中手冊 p.271；快速指南面板圖 ⑭</td></tr>
+    <tr><td><svg class="tico"><use href="#p-dumpling"/></svg></td><td>（無字）</td><td><b>水餃</b>（預設）</td><td>螢幕外圈的預設程式圖示，選模式後選用</td><td class="muted">原廠繁中手冊 p.271；快速指南面板圖 ⑭</td></tr>
   </table>
   </div>
+  <p class="muted">選預設的方式：手冊只寫「請依照食材選擇相對應的預設程式」，沒寫是直接點圖示還是用 <kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd> 切換；快速指南面板圖把外圈圖示框成虛線觸控區，因此本頁寫「點螢幕外圈的食物圖示」<span class="tbc">待確認</span>。</p>
+
 </section>
 
 <!-- 三種模式 -->
@@ -288,7 +353,7 @@
 <!-- 預設 -->
 <section id="presets">
   <h2><span class="num">★</span>9 種預設程式（110V 台灣版時間）</h2>
-  <div class="box info"><strong>用法</strong>先點模式鍵（<span class="mode m-sf">蒸炸</span>／<span class="mode m-af">氣炸</span>／<span class="mode m-st">蒸氣</span>）→ 點螢幕周圍的食物圖示 → <kbd class="go">▶❚❚</kbd>。不是每個預設都支援三種模式，表中「—」＝該模式沒有此預設。</div>
+  <div class="box info"><strong>用法</strong>先點模式鍵（<span class="mode m-sf">蒸炸</span>／<span class="mode m-af">氣炸</span>／<span class="mode m-st">蒸氣</span>）→ 點螢幕周圍的食物圖示 → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。不是每個預設都支援三種模式，表中「—」＝該模式沒有此預設。</div>
   <div class="table-wrap">
   <table>
     <tr><th>預設</th><th>建議量</th><th><span class="mode m-sf">蒸炸</span></th><th><span class="mode m-af">氣炸</span></th><th><span class="mode m-st">蒸氣</span></th><th>搖晃提醒</th></tr>
@@ -311,11 +376,11 @@
   <h2><span class="num">4</span>氣炸模式（Airfry）</h2>
   <ol>
     <li>食材放入炸籃，<b>不要超過 MAX 線</b>，把炸鍋推回機器。</li>
-    <li>點 <kbd>⏻</kbd> 開機。</li>
-    <li>點 <kbd>氣炸 Airfry</kbd>。</li>
-    <li>點 <kbd>🌡 溫度</kbd>，用 <kbd>︿</kbd><kbd>﹀</kbd> 選溫度（40～200°C）。</li>
-    <li>點 <kbd>🕘 時間</kbd>，用 <kbd>︿</kbd><kbd>﹀</kbd> 選時間。<span class="muted">（或直接點預設圖示）</span></li>
-    <li>按 <kbd class="go">▶❚❚</kbd> 開始。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> 開機。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd>。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd>，用 <kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd> 選溫度（40～200°C）。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd>，用 <kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd> 選時間。<span class="muted">（或直接點預設圖示）</span></li>
+    <li>按 <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd> 開始。</li>
     <li>需要翻面時：拉出炸鍋（自動暫停）→ 放耐熱墊上搖晃或翻面 → 推回自動繼續。</li>
     <li>完成會響鈴，小心拉出炸鍋，取出食物。</li>
   </ol>
@@ -336,9 +401,9 @@
     <li>食材放入炸籃，推回機器。</li>
     <li><b>水箱裝純淨水／蒸餾水到 MAX</b>。</li>
     <li>從機身底部拉出水箱底座，<b>蓋緊水箱蓋</b>，把水箱放上底座（按壓確認裝牢）。</li>
-    <li>點 <kbd>⏻</kbd> 開機 → 點 <kbd>蒸炸 Steamfry</kbd>。</li>
-    <li>點 <kbd>🌡 溫度</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd>；點 <kbd>🕘 時間</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd>。</li>
-    <li>按 <kbd class="go">▶❚❚</kbd> 開始；需要時中途拉出翻面。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> 開機 → 點 <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd>。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd>＋<kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd>；點 <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd>＋<kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd>。</li>
+    <li>按 <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd> 開始；需要時中途拉出翻面。</li>
     <li>完成響鈴後小心拉出——<b>會有熱蒸氣冒出</b>，臉和手保持距離。</li>
   </ol>
   <p class="muted">蒸炸可設定的溫度範圍原廠手冊未寫明 <span class="tbc">待確認</span>；預設程式使用 160–200°C。</p>
@@ -351,9 +416,9 @@
   <ol>
     <li>食材放入炸籃（米飯等要裝在耐熱容器裡），推回機器。</li>
     <li>水箱加純淨水到 MAX，裝回底座、蓋好。</li>
-    <li>點 <kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd>。</li>
-    <li>點 <kbd>🕘 時間</kbd>＋<kbd>︿</kbd><kbd>﹀</kbd> 設時間。<b>蒸氣模式不能調溫度</b>（固定 100°C）。</li>
-    <li>按 <kbd class="go">▶❚❚</kbd>；完成響鈴後小心拉出。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steam"/></svg> 蒸氣</kbd>。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd>＋<kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd> 設時間。<b>蒸氣模式不能調溫度</b>（固定 100°C）。</li>
+    <li>按 <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>；完成響鈴後小心拉出。</li>
   </ol>
   <div class="box info"><strong>用完會有水</strong>烹調後烹調室內有少量凝結水是正常的，用軟濕布擦乾即可。蒸氣過程中附近牆面也可能出現水氣。</div>
 </section>
@@ -361,18 +426,18 @@
 <!-- 保溫/最愛/搖晃 -->
 <section id="extras">
   <h2><span class="num">7</span>保溫、最愛、搖晃提醒、照明</h2>
-  <h3>保溫（Keep warm）</h3>
-  <p>烹調前或烹調中點 <kbd>保溫</kbd>，煮完會自動切換到保溫。保溫溫度與時間長度原廠未寫明 <span class="tbc">待確認</span>。</p>
-  <h3>☆ 最愛（存一組常用設定）</h3>
+  <h3><svg class="ki"><use href="#k-warm"/></svg> 保溫（Keep warm）</h3>
+  <p>烹調前或烹調中點 <kbd><svg class="ki"><use href="#k-warm"/></svg> 保溫</kbd>，煮完會自動切換到保溫。保溫溫度與時間長度原廠未寫明 <span class="tbc">待確認</span>。</p>
+  <h3><svg class="ki"><use href="#k-fav"/></svg> 最愛（存一組常用設定）</h3>
   <ol>
     <li>選模式（氣炸／蒸炸／蒸氣）。</li>
     <li>設好溫度與時間。</li>
-    <li><b>長按 <kbd>☆ 最愛</kbd> 直到嗶一聲</b>＝已儲存。要改就照同樣步驟重存。</li>
+    <li><b>長按 <kbd><svg class="ki"><use href="#k-fav"/></svg> 最愛</kbd> 直到嗶一聲</b>＝已儲存。要改就照同樣步驟重存。</li>
   </ol>
-  <h3>⇆ 搖晃提醒</h3>
-  <p>點 <kbd>⇆</kbd> 開/關。開啟時中途會響鈴＋圖示閃，提醒你拉出炸鍋搖一搖或翻面，再推回去即繼續。原廠食物表有些項目建議「關閉提醒、改在指定分鐘手動搖」，見下一節。</p>
-  <h3>☼ 照明</h3>
-  <p>點 <kbd>☼</kbd> 開/關爐內燈，從上方透視窗看熟度，不用拉出炸鍋散熱。</p>
+  <h3><svg class="ki"><use href="#k-shake"/></svg> 搖晃提醒</h3>
+  <p>點 <kbd><svg class="ki"><use href="#k-shake"/></svg> 搖晃提醒</kbd> 開/關。開啟時中途會響鈴＋圖示閃，提醒你拉出炸鍋搖一搖或翻面，再推回去即繼續。原廠食物表有些項目建議「關閉提醒、改在指定分鐘手動搖」，見下一節。</p>
+  <h3><svg class="ki"><use href="#k-light"/></svg> 照明</h3>
+  <p>點 <kbd><svg class="ki"><use href="#k-light"/></svg> 照明</kbd> 開/關爐內燈，從上方透視窗看熟度，不用拉出炸鍋散熱。</p>
 </section>
 
 <!-- 料理時間表 -->
@@ -456,7 +521,7 @@
       <li><b>本來就乾、要脆的</b>（薯條、薄片披薩、餅乾類）→ <span class="mode m-af">氣炸</span>，加蒸氣反而變軟。</li>
       <li><b>有肉、有厚度、怕乾柴的</b>（炸雞、雞腿、厚披薩、煎餃）→ 先 <span class="mode m-sf">蒸炸</span> 讓裡面回濕熱透，最後 2–4 分改 <span class="mode m-af">氣炸</span> 把外皮逼脆。飛利浦官方也說這系列可用蒸炸／蒸氣／氣炸三種方式回熱剩菜。</li>
       <li><b>澱粉類、要軟的</b>（包子、饅頭、白飯、便當）→ <span class="mode m-st">蒸氣</span>。</li>
-      <li><b>兩段式怎麼按</b>：第一段時間到響鈴後，直接點 <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd><kbd>︿</kbd><kbd>﹀</kbd> → <kbd>🕘</kbd><kbd>︿</kbd><kbd>﹀</kbd> → <kbd class="go">▶❚❚</kbd>。（若螢幕已回待機，先點 <kbd>⏻</kbd> 再選模式。）</li>
+      <li><b>兩段式怎麼按</b>：第一段時間到響鈴後，直接點 <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd><kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd><kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。（若螢幕已回待機，先點 <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> 再選模式。）</li>
     </ul>
   </div>
 
@@ -473,13 +538,13 @@
     <p><b>A. 懶人：用預設</b></p>
     <ol class="steps">
       <li>冷凍薯條直接倒進炸籃（<b>不超過 MAX 線</b>，不用加油）→ 推回。</li>
-      <li><kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → 點螢幕周圍的 <kbd>冷凍薯條</kbd> 圖示（自動帶 180°C・32 分）。</li>
-      <li><kbd class="go">▶❚❚</kbd>；搖晃提醒響時拉出炸鍋搖一搖，推回自動繼續。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → 點螢幕周圍的 <kbd><svg class="ki"><use href="#p-fries"/></svg> 冷凍薯條</kbd> 圖示（自動帶 180°C・32 分）。</li>
+      <li><kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>；搖晃提醒響時拉出炸鍋搖一搖，推回自動繼續。</li>
     </ol>
-    <p><b>B. 照手冊食物表（更酥）</b>：<kbd>氣炸</kbd> → <kbd>🌡</kbd> 調到 <b>200°C</b> → <kbd>🕘</kbd> 調到 <b>22 分</b>（830 g）→ 點 <kbd>⇆</kbd> 關掉搖晃提醒 → <kbd class="go">▶❚❚</kbd> → 第 <b>11、14、17、20</b> 分各拉出搖一次。</p>
+    <p><b>B. 照手冊食物表（更酥）</b>：<kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> 調到 <b>200°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 調到 <b>22 分</b>（830 g）→ 點 <kbd><svg class="ki"><use href="#k-shake"/></svg> 搖晃提醒</kbd> 關掉搖晃提醒 → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd> → 第 <b>11、14、17、20</b> 分各拉出搖一次。</p>
     <p><b>小份量（300–400 g）</b> <span class="src s">建議值</span>：200°C・<b>14–18 分</b>，第 7、12 分搖。</p>
     <p><b>熟了沒：</b>表面金黃、邊角微焦、搖的時候發出「沙沙」清脆聲；拿一根折斷，中心鬆軟不冰。</p>
-    <p class="tip">💡 量少就縮時間，從透視窗＋<kbd>☼</kbd> 看顏色；細薯條比粗薯條快 3–5 分。</p>
+    <p class="tip">💡 量少就縮時間，從透視窗＋<kbd><svg class="ki"><use href="#k-light"/></svg> 照明</kbd> 看顏色；細薯條比粗薯條快 3–5 分。</p>
   </div>
 
   <!-- 2 冷凍雞塊 -->
@@ -494,8 +559,8 @@
     </div>
     <ol class="steps">
       <li>雞塊平鋪在炸籃，不要疊太多層 → 推回。</li>
-      <li><kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd> + <kbd>︿</kbd> 到 <b>200°C</b> → <kbd>🕘</kbd> + <kbd>︿</kbd><kbd>﹀</kbd> 到 <b>11 分</b>。</li>
-      <li>（可選）點 <kbd>⇆</kbd> 開搖晃提醒 → <kbd class="go">▶❚❚</kbd>。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> + <kbd><svg class="ki"><use href="#k-up"/></svg> 增加</kbd> 到 <b>200°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> + <kbd><svg class="ki"><use href="#k-up"/></svg><svg class="ki"><use href="#k-down"/></svg> 增加/減少</kbd> 到 <b>11 分</b>。</li>
+      <li>（可選）點 <kbd><svg class="ki"><use href="#k-shake"/></svg> 搖晃提醒</kbd> 開搖晃提醒 → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
       <li>第 6 分拉出搖一次（自動暫停），推回繼續。</li>
     </ol>
     <p><b>熟了沒：</b>外皮金黃、捏起來硬脆；切開中心冒熱氣、不冰；用溫度計中心 ≥ 75°C。</p>
@@ -514,7 +579,7 @@
     </div>
     <ol class="steps">
       <li>薯條撥散鋪平在炸籃 → 推回。</li>
-      <li><kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd> 到 <b>200°C</b> → <kbd>🕘</kbd> 到 <b>5 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> 到 <b>200°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 到 <b>5 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
       <li>第 3 分拉出搖一下 → 推回；從透視窗看到變金黃就可以提早拉出。</li>
     </ol>
     <p><b>熟了沒：</b>表面重新變硬脆、敲碗有聲音；中心熱。</p>
@@ -535,8 +600,8 @@
     <p><b>步驟（帶骨炸雞）</b></p>
     <ol class="steps">
       <li><b>水箱加純淨水到 MAX</b>、裝好。炸雞皮朝上單層放炸籃 → 推回。</li>
-      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> 到 <b>160°C</b> → <kbd>🕘</kbd> 到 <b>7 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
-      <li>響鈴後點 <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd> 到 <b>200°C</b> → <kbd>🕘</kbd> 到 <b>3 分</b> → <kbd class="go">▶❚❚</kbd>（不用翻面）。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> 到 <b>160°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 到 <b>7 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
+      <li>響鈴後點 <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> 到 <b>200°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 到 <b>3 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>（不用翻面）。</li>
     </ol>
     <p><b>熟了沒：</b>筷子插進最厚的地方停 5 秒，拔出來碰下唇是燙的；骨頭邊的肉不冰、肉汁是透明的；外皮按下去有脆聲。</p>
     <p class="tip">💡 蒸炸先讓肉「回濕熱透」，最後乾熱把麵衣的油逼出來變脆，比單純氣炸不容易乾柴。九層塔先挑掉，最後 1 分再丟回去。不要加油。</p>
@@ -555,13 +620,13 @@
     <p><b>A. 蒸餃（軟 Q）</b></p>
     <ol class="steps">
       <li>水箱加水到 MAX。冷凍水餃單層排在炸籃，<b>彼此留一點空隙</b>（會膨脹黏在一起）。</li>
-      <li><kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd> → 點 <kbd>水餃</kbd> 圖示（自動 14 分）→ <kbd class="go">▶❚❚</kbd>。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steam"/></svg> 蒸氣</kbd> → 點 <kbd><svg class="ki"><use href="#p-dumpling"/></svg> 水餃</kbd> 圖示（自動 14 分）→ <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
     </ol>
     <p><b>B. 煎餃口感（不用油鍋）</b></p>
     <ol class="steps">
       <li>水箱加水到 MAX。水餃或冷凍鍋貼排好，<b>表面薄刷或噴一層油</b>（皮才會金黃、不乾硬）。</li>
-      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → 點 <kbd>水餃</kbd> 圖示（160°C・16 分）→ <kbd class="go">▶❚❚</kbd>。</li>
-      <li><span class="src s">建議值</span> 想要底部更脆：響鈴後 <kbd>氣炸</kbd> → <b>200°C・3 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → 點 <kbd><svg class="ki"><use href="#p-dumpling"/></svg> 水餃</kbd> 圖示（160°C・16 分）→ <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
+      <li><span class="src s">建議值</span> 想要底部更脆：響鈴後 <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <b>200°C・3 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
     </ol>
     <p><b>熟了沒：</b>皮由白霧變半透明、按下去有彈性；切一顆看肉餡不帶粉紅、肉汁透明、中心燙口。</p>
     <p class="tip">💡 炸籃表面先抹一點油，餃子底部比較不會黏。份量多時寧可分兩批，疊起來的地方會不熟。</p>
@@ -585,10 +650,10 @@
     <p><b>步驟（冷掉的厚片披薩）</b></p>
     <ol class="steps">
       <li>水箱加水到 MAX。披薩單層放炸籃（不要疊）→ 推回。</li>
-      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> 到 <b>160°C</b> → <kbd>🕘</kbd> 到 <b>3 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
-      <li>響鈴 → <kbd>氣炸 Airfry</kbd> → <kbd>🌡</kbd> 到 <b>180°C</b> → <kbd>🕘</kbd> 到 <b>3 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> 到 <b>160°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 到 <b>3 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
+      <li>響鈴 → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> 到 <b>180°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 到 <b>3 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
     </ol>
-    <p><b>步驟（冷凍熟披薩）</b>：拆包裝 → 放炸籃 → <kbd>⏻</kbd> → <kbd>氣炸</kbd> → <b>180°C</b> → <b>10 分</b> → <kbd class="go">▶❚❚</kbd> → 第 8 分開 <kbd>☼</kbd> 從透視窗看。</p>
+    <p><b>步驟（冷凍熟披薩）</b>：拆包裝 → 放炸籃 → <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <b>180°C</b> → <b>10 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd> → 第 8 分開 <kbd><svg class="ki"><use href="#k-light"/></svg> 照明</kbd> 從透視窗看。</p>
     <p><b>熟了沒：</b>起司完全融化、冒小泡；餅皮底部拿起來不軟垂、敲有聲；中心不冰。</p>
     <p class="tip">💡 料多的披薩配料可能被熱風吹動，<b>不要單獨放烘焙紙</b>（會被吹到加熱元件，原廠警告）。起司滴到炸籃很正常，趁溫熱泡水好洗。</p>
   </div>
@@ -606,11 +671,11 @@
     <ol class="steps">
       <li>雞腿排用紙巾擦乾，抹鹽、胡椒（或醃 30 分），<b>皮朝上</b>平放炸籃 → 推回。</li>
       <li>水箱加水到 MAX。</li>
-      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> 到 <b>180°C</b> → <kbd>🕘</kbd> 到 <b>18 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
-      <li>響鈴 → <kbd>氣炸 Airfry</kbd> → <b>200°C</b> → <b>3 分</b> → <kbd class="go">▶❚❚</kbd>，把雞皮烤到金黃起泡。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> 到 <b>180°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 到 <b>18 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
+      <li>響鈴 → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <b>200°C</b> → <b>3 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>，把雞皮烤到金黃起泡。</li>
     </ol>
     <p><b>熟了沒：</b>最厚處用溫度計 <b>≥ 75°C</b>；沒溫度計就用筷子刺穿最厚處，流出<b>透明</b>肉汁、不帶粉紅血水。</p>
-    <p class="tip">💡 醃料有糖或蜂蜜（照燒、蜜汁）容易焦，第 2 段改 180°C。<b>帶骨棒棒腿</b>可直接用原廠 <kbd>雞腿</kbd> 預設：<span class="mode m-sf">蒸炸</span> 180°C・35 分（10 支 × 125 g，搖 2 次）<span class="src o">原廠</span>，量少時縮短到 22–26 分。</p>
+    <p class="tip">💡 醃料有糖或蜂蜜（照燒、蜜汁）容易焦，第 2 段改 180°C。<b>帶骨棒棒腿</b>可直接用原廠 <kbd><svg class="ki"><use href="#p-drumstick"/></svg> 雞腿</kbd> 預設：<span class="mode m-sf">蒸炸</span> 180°C・35 分（10 支 × 125 g，搖 2 次）<span class="src o">原廠</span>，量少時縮短到 22–26 分。</p>
   </div>
 
   <!-- 8 雞翅 -->
@@ -625,9 +690,9 @@
     </div>
     <ol class="steps">
       <li>雞翅擦乾、醃好（醃料多的先瀝乾），盡量單層、不重疊 → 推回；水箱加水到 MAX。</li>
-      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> <b>180°C</b> → <kbd>🕘</kbd> <b>16 分</b> → <kbd>⇆</kbd> 開搖晃提醒 → <kbd class="go">▶❚❚</kbd>。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> <b>180°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> <b>16 分</b> → <kbd><svg class="ki"><use href="#k-shake"/></svg> 搖晃提醒</kbd> 開搖晃提醒 → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
       <li>第 8 分（或提醒響時）拉出翻面 → 推回。</li>
-      <li>響鈴 → <kbd>氣炸 Airfry</kbd> → <b>200°C</b> → <b>4 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li>響鈴 → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <b>200°C</b> → <b>4 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
     </ol>
     <p><b>熟了沒：</b>翅膀關節處肉不帶粉紅、筷子刺入肉汁透明；外皮金黃收緊、有小泡；中心 ≥ 75°C。</p>
     <p class="tip">💡 不想用水箱：純 <span class="mode m-af">氣炸</span> 180°C・18 分（第 9 分翻）＋200°C・4 分也可以，只是肉會稍乾。皮表面拍一點點玉米粉或泡打粉會更脆。</p>
@@ -645,11 +710,11 @@
     </div>
     <ol class="steps">
       <li>鮭魚擦乾，抹少許鹽，<b>皮朝上</b>放炸籃（炸籃先抹點油防黏）→ 推回；水箱加水到 MAX。</li>
-      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> <b>160°C</b> → <kbd>🕘</kbd> <b>13 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
-      <li>（想要脆皮）響鈴 → <kbd>氣炸</kbd> → <b>200°C・2–3 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> <b>160°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> <b>13 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
+      <li>（想要脆皮）響鈴 → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <b>200°C・2–3 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
     </ol>
     <p><b>熟了沒：</b>肉色由半透明轉成不透明的粉橘色；用叉子從側面輕壓會一片片分開；中心溫度約 <b>60–63°C</b>（全熟為 63°C）。</p>
-    <p class="tip">💡 厚度超過 3 cm 每多 1 cm 加 2–3 分。整條魚用原廠 <kbd>魚</kbd> 預設：<span class="mode m-sf">蒸炸</span> 200°C・18 分（2 條 × 300–400 g）<span class="src o">原廠</span>。</p>
+    <p class="tip">💡 厚度超過 3 cm 每多 1 cm 加 2–3 分。整條魚用原廠 <kbd><svg class="ki"><use href="#p-fish"/></svg> 魚</kbd> 預設：<span class="mode m-sf">蒸炸</span> 200°C・18 分（2 條 × 300–400 g）<span class="src o">原廠</span>。</p>
   </div>
 
   <!-- 10 烤蔬菜 -->
@@ -664,8 +729,8 @@
     </div>
     <ol class="steps">
       <li>花椰菜切小朵、甜椒切 3 cm 塊，拌 <b>1 大匙油＋鹽</b>（可加蒜粉、黑胡椒）→ 倒入炸籃。</li>
-      <li><b>花椰菜／青花菜</b>：水箱加水 → <kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → 點 <kbd>什錦蔬菜</kbd> 圖示（180°C・19 分）→ <kbd class="go">▶❚❚</kbd>。梗會熟軟、花朵邊緣焦香。</li>
-      <li><b>甜椒、櫛瓜、洋蔥</b>（含水多、易熟）：<kbd>⏻</kbd> → <kbd>氣炸 Airfry</kbd> → 點 <kbd>什錦蔬菜</kbd> 圖示（180°C・12 分）→ <kbd class="go">▶❚❚</kbd>；份量少（300–400 g）改 <b>8–10 分</b> <span class="src s">建議值</span>。</li>
+      <li><b>花椰菜／青花菜</b>：水箱加水 → <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → 點 <kbd><svg class="ki"><use href="#p-veg"/></svg> 什錦蔬菜</kbd> 圖示（180°C・19 分）→ <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。梗會熟軟、花朵邊緣焦香。</li>
+      <li><b>甜椒、櫛瓜、洋蔥</b>（含水多、易熟）：<kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → 點 <kbd><svg class="ki"><use href="#p-veg"/></svg> 什錦蔬菜</kbd> 圖示（180°C・12 分）→ <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>；份量少（300–400 g）改 <b>8–10 分</b> <span class="src s">建議值</span>。</li>
       <li>搖晃提醒響時拉出搖一搖。</li>
     </ol>
     <p><b>熟了沒：</b>邊緣微焦、甜椒皮起皺；叉子可輕鬆刺入花椰菜梗。</p>
@@ -684,8 +749,8 @@
     </div>
     <ol class="steps">
       <li>地瓜洗淨、<b>連皮擦乾</b>，不用包鋁箔，單層放炸籃 → 推回；水箱加水到 MAX。</li>
-      <li><kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> <b>180°C</b> → <kbd>🕘</kbd> <b>35 分</b> → <kbd class="go">▶❚❚</kbd>；第 18 分左右翻面一次。</li>
-      <li>響鈴 → <kbd>氣炸 Airfry</kbd> → <b>200°C</b> → <b>10 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> <b>180°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> <b>35 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>；第 18 分左右翻面一次。</li>
+      <li>響鈴 → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> → <b>200°C</b> → <b>10 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
     </ol>
     <p><b>熟了沒：</b>筷子或竹籤從最粗的地方插進去<b>毫無阻力</b>；外皮起皺、有點冒糖汁。</p>
     <p class="tip">💡 粗細差很多時，細的先拿出來。蒸炸讓中心熟透綿密，氣炸段負責烤出焦糖香；純氣炸 200°C・35–45 分也可以，但比較乾。</p>
@@ -704,8 +769,8 @@
     <ol class="steps">
       <li><b>換容器</b>：飯菜放進<b>不鏽鋼便當盒、陶瓷或耐熱玻璃碗</b>（不加蓋），整個放進炸籃。<b>塑膠盒、保鮮膜、紙盒不要放</b>。</li>
       <li>白飯表面灑 <b>1 大匙水</b>，用筷子把飯撥鬆一點（中心才熱得透）。</li>
-      <li>水箱加水到 MAX。<kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd> → <kbd>🕘</kbd> + <kbd>︿</kbd> 到 <b>12 分</b> → <kbd class="go">▶❚❚</kbd>。</li>
-      <li><b>便當裡有炸排骨／雞排</b>：先夾出來，飯菜蒸完後，把炸物放炸籃 → <kbd>氣炸</kbd> <b>200°C・3–4 分</b> → 放回便當上。</li>
+      <li>水箱加水到 MAX。<kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steam"/></svg> 蒸氣</kbd> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> + <kbd><svg class="ki"><use href="#k-up"/></svg> 增加</kbd> 到 <b>12 分</b> → <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
+      <li><b>便當裡有炸排骨／雞排</b>：先夾出來，飯菜蒸完後，把炸物放炸籃 → <kbd><svg class="ki"><use href="#k-airfry"/></svg> 氣炸</kbd> <b>200°C・3–4 分</b> → 放回便當上。</li>
     </ol>
     <p><b>熟了沒：</b>筷子插進飯的正中央停 5 秒，拔出來是燙的；整盒冒熱氣；中心 ≥ 75°C。</p>
     <p class="tip">💡 綠葉青菜蒸太久會變黃，可最後 5 分再放。容器很燙，用夾子或隔熱手套拿。</p>
@@ -723,8 +788,8 @@
     </div>
     <ol class="steps">
       <li>水箱加水到 MAX。包子連<b>底紙</b>放進炸籃，<b>彼此間隔 2 cm</b>（會膨脹）→ 推回。</li>
-      <li><b>軟 Q 版</b>：<kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd> → <kbd>🕘</kbd> 到 <b>10 分</b>（冷凍 16 分）→ <kbd class="go">▶❚❚</kbd>。</li>
-      <li><b>外酥內軟版</b>（像烤饅頭）：<kbd>⏻</kbd> → <kbd>蒸炸 Steamfry</kbd> → <kbd>🌡</kbd> <b>160°C</b> → <kbd>🕘</kbd> <b>9 分</b>（冷凍 15 分）→ <kbd class="go">▶❚❚</kbd>。</li>
+      <li><b>軟 Q 版</b>：<kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steam"/></svg> 蒸氣</kbd> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 到 <b>10 分</b>（冷凍 16 分）→ <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
+      <li><b>外酥內軟版</b>（像烤饅頭）：<kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steamfry"/></svg> 蒸炸</kbd> → <kbd><svg class="ki"><use href="#k-temp"/></svg> 溫度</kbd> <b>160°C</b> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> <b>9 分</b>（冷凍 15 分）→ <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
     </ol>
     <p><b>熟了沒：</b>按壓中央會慢慢回彈、不硬；掰開中心冒熱氣、肉餡燙口。</p>
     <p class="tip">💡 <b>不要用氣炸</b>回熱包子饅頭，外皮會變硬殼。底紙被包子壓著不會飛，但不要放空的烘焙紙。</p>
@@ -744,7 +809,7 @@
     <p class="muted">以冰箱冷藏中型蛋（約 55–60 g）、單層 4–8 顆為準；室溫蛋少 1 分，大顆或放更多顆多 1–2 分。</p>
     <ol class="steps">
       <li>水箱加水到 MAX。冷藏蛋<b>直接</b>單層放炸籃（不用加水、不用容器）→ 推回。</li>
-      <li><kbd>⏻</kbd> → <kbd>蒸氣 Steam</kbd> → <kbd>🕘</kbd> 調時間（見上表）→ <kbd class="go">▶❚❚</kbd>。</li>
+      <li><kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → <kbd><svg class="ki"><use href="#k-steam"/></svg> 蒸氣</kbd> → <kbd><svg class="ki"><use href="#k-time"/></svg> 時間</kbd> 調時間（見上表）→ <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
       <li>響鈴<b>馬上</b>用夾子撈出泡<b>冰水 3–5 分</b>（止熟、好剝殼）。</li>
     </ol>
     <p id="r-eggs-onsen"><b>溫泉蛋：</b>真正的溫泉蛋需要 <b>65–68°C 低溫泡 30 分鐘左右</b>，本機蒸氣固定 100°C 做不到；最接近的是上表「流心半熟蛋」蒸 <b>5–6 分</b>後立刻泡冰水（蛋白比溫泉蛋凝固）。蒸炸能否設到 65°C 原廠未載明 <span class="tbc">待確認</span>，不建議用乾熱模式長時間低溫烤蛋。</p>
@@ -793,10 +858,10 @@
   <ol>
     <li>確認出風口沒對著插座、旁邊沒其他家電、離牆 ≥15 cm。</li>
     <li>水箱加純淨水到 MAX，裝回底座、蓋好。</li>
-    <li>點 <kbd>⏻</kbd> → 點 <kbd>蒸氣清潔</kbd> → 按 <kbd class="go">▶❚❚</kbd>。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> → 點 <kbd><svg class="ki"><use href="#k-clean"/></svg> 蒸氣清潔</kbd> → 按 <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd>。</li>
     <li>蒸氣階段結束時機器會<b>連續嗶聲、蒸氣清潔圖示閃爍</b>。</li>
     <li>戴隔熱手套拉出炸鍋與炸籃，倒掉水並清洗（油垢還在就用洗碗精＋海綿再洗）。</li>
-    <li>把炸籃與炸鍋推回 → 按 <kbd class="go">▶❚❚</kbd> 開始 <b>5 分鐘烘乾</b>。</li>
+    <li>把炸籃與炸鍋推回 → 按 <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd> 開始 <b>5 分鐘烘乾</b>。</li>
     <li>再嗶聲＝完成。</li>
   </ol>
   <p class="muted">時間：完整手冊寫「20 分鐘蒸氣＋5 分鐘烘乾，共 25 分鐘」；快速指南寫「15 分鐘後（螢幕剩 5 分）嗶聲提醒」，兩份不一致 <span class="tbc">待確認</span>，以機器嗶聲為準。蒸氣清潔時背後會冒比平常多的蒸氣，屬正常。</p>
@@ -817,11 +882,11 @@
   <ol>
     <li>水箱倒入 <b>60 ml 飛利浦除垢劑 CA6700</b>（另購），再加純淨水到 MAX，攪拌均勻。</li>
     <li>拉出水箱底座，水箱蓋蓋緊，放回底座。</li>
-    <li>點 <kbd>⏻</kbd> 開機。</li>
-    <li><b>長按 <kbd>蒸氣清潔</kbd> 2 秒</b> → 按 <kbd class="go">▶❚❚</kbd> 開始除垢。</li>
+    <li>點 <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd> 開機。</li>
+    <li><b>長按 <kbd><svg class="ki"><use href="#k-clean"/></svg> 蒸氣清潔</kbd> 2 秒</b> → 按 <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd> 開始除垢。</li>
     <li>約 25 分鐘後嗶聲 → 戴隔熱手套拉出炸鍋，<b>倒掉裡面的水</b>。</li>
     <li>倒空水箱剩下的水，<b>改裝清水</b>（純淨水）到 MAX，裝回。</li>
-    <li>炸籃、炸鍋推回 → 按 <kbd class="go">▶❚❚</kbd> 繼續（清水沖洗階段）。</li>
+    <li>炸籃、炸鍋推回 → 按 <kbd class="go"><svg class="ki"><use href="#k-start"/></svg> 開始/暫停</kbd> 繼續（清水沖洗階段）。</li>
     <li>再嗶聲＝除垢結束，除垢圖示熄滅。拉出炸籃、炸鍋，連同水箱用水沖乾淨。</li>
   </ol>
   <div class="box warn"><strong>⚠ 不能用醋</strong>不可用含硫酸、鹽酸、磺胺酸或醋酸（醋）的除垢液，會傷水路又溶不掉水垢。手冊另提到：若用檸檬酸，可用 <b>40 g 食品級檸檬酸粉＋800 ml 水</b>調成除垢液——但同一份手冊也寫「只能用 CA6700，否則保固失效」，為保固起見建議用 CA6700。</div>
@@ -837,7 +902,7 @@
     <tr><td><b>E1</b></td><td>機器放在太冷的地方</td><td>室溫靜置至少 15 分鐘再插電；仍顯示就聯絡客服</td></tr>
     <tr><td><b>E4～E12</b></td><td>裝置可能故障</td><td>拔插頭再插回；沒好就聯絡客服</td></tr>
     <tr><td><b>E15</b></td><td>內部水管堵塞</td><td>執行 <a href="#descale">除垢</a>；沒好就聯絡客服</td></tr>
-    <tr><td>💧 無水燈閃</td><td>水箱沒水／沒裝好／水管堵塞</td><td>加純淨水；按壓水箱確認裝牢；仍閃就除垢</td></tr>
+    <tr><td><svg class="ki"><use href="#i-nowater"/></svg> 無水燈閃</td><td>水箱沒水／沒裝好／水管堵塞</td><td>加純淨水；按壓水箱確認裝牢；仍閃就除垢</td></tr>
     <tr><td>除垢圖示閃</td><td>除垢提醒</td><td>執行除垢</td></tr>
   </table>
   </div>
@@ -847,7 +912,7 @@
     <tr><th>問題</th><th>可能原因</th><th>解決方法</th></tr>
     <tr><td rowspan="3">無法開機</td><td>沒插電</td><td>確認插頭插好</td></tr>
     <tr><td>同插座接太多電器</td><td>換插座、檢查保險絲／斷路器</td></tr>
-    <tr><td>沒按開關</td><td>點 <kbd>⏻</kbd></td></tr>
+    <tr><td>沒按開關</td><td>點 <kbd><svg class="ki"><use href="#k-power"/></svg> 開/關</kbd></td></tr>
     <tr><td rowspan="4">冒白煙</td><td>食材油脂多</td><td>小心倒掉炸鍋多餘的油再繼續</td></tr>
     <tr><td>炸鍋有上次的油垢</td><td>每次用完徹底清潔炸鍋與炸籃</td></tr>
     <tr><td>麵包粉／裹粉沒黏牢</td><td>裹粉後壓實</td></tr>

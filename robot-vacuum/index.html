@@ -94,9 +94,32 @@
   .panel .lbl { display: block; color: #bbb; font-size: .72rem; line-height: 1.4; margin-top: 4px; }
   .panel .big { font-size: 1.4rem; display: block; }
   .cover { display: block; max-width: 100%; border-radius: 10px; border: 1px solid var(--line); margin: 8px 0 12px; }
+  .ki { width: 1.35em; height: 1.35em; vertical-align: -.32em; }
+  .ico { width: 34px; height: 34px; color: var(--ink); vertical-align: middle; }
+  .robottop {
+    display: grid; grid-template-columns: 170px 1fr; gap: 14px; align-items: center;
+    background: #1b1c1e; color: #eceef1; border-radius: 14px; padding: 16px; margin: 10px 0 6px;
+  }
+  .robottop .cap { position: relative; width: 150px; height: 150px; margin: 0 auto; border-radius: 50%;
+    background: linear-gradient(120deg, #4a4c50 0%, #6d7075 38%, #c9ccd0 47%, #6d7075 56%, #3e4043 100%); box-shadow: 0 0 0 4px #8b8f95, 0 0 0 9px #0e0e0f; }
+  .robottop .btn { position: absolute; left: 30px; right: 30px; height: 45px; display: flex; align-items: center; justify-content: center; color: #f2f2f2; }
+  .robottop .btn.dock { top: 30px; border-radius: 45px 45px 0 0; border: 1.5px solid #9a9ea4; border-bottom: none; }
+  .robottop .btn.pwr  { bottom: 30px; border-radius: 0 0 45px 45px; border: 1.5px solid #9a9ea4; border-top: 1px solid #d8dade; }
+  .robottop .btn .kico { width: 28px; height: 28px; }
+  .robottop .legend div { display: flex; gap: 8px; align-items: flex-start; margin: 4px 0 8px; font-size: .9rem; }
+  .robottop .legend .ico { color: #d8dade; flex: none; }
+  .robottop .legend small { display: block; color: #a7aeb8; }
+  .robottop .dir { text-align: center; font-size: .72rem; color: #a7aeb8; margin: 4px 0; }
+  @media (max-width: 560px) { .robottop { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <!-- 依 X60 Track 台灣版說明書 TW-A00 第 3 頁按鍵圖＋評測實機照（雷達頂蓋上半） -->
+  <symbol id="k-dock" viewBox="0 0 40 40"><path d="M8 19.5L20 9l12 10.5M11.5 16.5V31h17V16.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <!-- 同上（雷達頂蓋下半） -->
+  <symbol id="k-power" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M13.5 12.5a11 11 0 1 0 13 0"/><path d="M20 7v12"/></g></symbol>
+</defs></svg>
 
 <header class="hero">
   <span class="tag">履帶式掃拖機器人＋全能基站</span>
@@ -128,14 +151,14 @@
   <div class="table-wrap">
   <table>
     <tr><th>我要…</th><th>怎麼做</th></tr>
-    <tr><td>開機 / 關機</td><td><b>長按</b> <kbd class="go">電源 / 清潔鍵</kbd> 3 秒。放上基站對準充電片也會自動開機。<br><span class="muted">在基站上充電時無法關機，要先把機器拿離基站。</span></td></tr>
-    <tr><td>開始全屋清掃</td><td>短按 <kbd class="go">電源 / 清潔鍵</kbd>，或 App 首頁按 <kbd class="app">開始清潔</kbd></td></tr>
-    <tr><td>暫停</td><td>清掃中按機身<b>任一鍵</b>（暫停超過 10 分鐘會自動休眠）</td></tr>
-    <tr><td>叫它回基站</td><td>短按 <kbd>回充鍵（⌂）</kbd>，或 App 按 <kbd class="app">回充</kbd></td></tr>
+    <tr><td>開機 / 關機</td><td><b>長按</b> <kbd class="go"><svg class="ki"><use href="#k-power"/></svg> 啟動／清潔</kbd> 3 秒。放上基站對準充電片也會自動開機。<br><span class="muted">在基站上充電時無法關機，要先把機器拿離基站。</span></td></tr>
+    <tr><td>開始全屋清掃</td><td>短按 <kbd class="go"><svg class="ki"><use href="#k-power"/></svg> 啟動／清潔</kbd>，或 App 首頁按 <kbd class="app">開始清潔</kbd></td></tr>
+    <tr><td>暫停</td><td>清掃中或回充中短按機身<b>任一鍵</b>（<kbd class="go"><svg class="ki"><use href="#k-power"/></svg> 啟動／清潔</kbd> 或 <kbd><svg class="ki"><use href="#k-dock"/></svg> 回充</kbd>）（暫停超過 10 分鐘會自動休眠）</td></tr>
+    <tr><td>叫它回基站</td><td>短按 <kbd><svg class="ki"><use href="#k-dock"/></svg> 回充</kbd>，或 App 按 <kbd class="app">回充</kbd></td></tr>
     <tr><td>只清某個房間 / 某一塊</td><td>App 地圖下方選 <kbd class="app">房間</kbd> 或 <kbd class="app">劃區</kbd> → 點選 / 拖框 → <kbd class="app">清潔</kbd>（可設 1～3 遍）</td></tr>
     <tr><td>只吸不拖 / 只拖不吸</td><td>App 清潔模式選 <b>掃地</b> / <b>拖地</b> / <b>掃拖</b> / <b>先掃後拖</b></td></tr>
     <tr><td>每天自動打掃</td><td>App → <kbd class="app">預約清潔</kbd> → 設時間、重複星期、房間與模式</td></tr>
-    <tr><td>機器卡住、沒反應</td><td><b>長按電源鍵 10 秒</b>強制關機 → 再長按 3 秒開機</td></tr>
+    <tr><td>機器卡住、沒反應</td><td><b>長按 <kbd class="go"><svg class="ki"><use href="#k-power"/></svg> 啟動／清潔</kbd> 10 秒</b>強制關機 → 再長按 3 秒開機</td></tr>
     <tr><td><b>每次拖地後一定要做</b></td><td>打開基站上蓋 → <b>倒掉污水箱</b>、沖一下；清水箱不夠就加<b>常溫</b>清水</td></tr>
     <tr><td>換集塵袋</td><td>打開基站前蓋 → 拉提把（會自動封口）取出 → 裝新袋 → 蓋回。App 會提醒</td></tr>
   </table>
@@ -159,7 +182,7 @@
     <li><b>拆保護材</b>：撕掉主機上的保護膜、防撞條保護片，打開主機上蓋拿掉內部保護物。</li>
     <li><b>加水與清潔液</b>：掀開基站上蓋取出<b>清水箱</b>（4L）加常溫清水裝回；打開前蓋拉出<b>清潔液盒</b>，加入原廠清潔液（雙倉：一般地板清潔液＋寵物除臭液），推回到「喀」一聲。</li>
     <li><b>裝銀離子 / 除臭模組</b>：附贈的<b>銀離子除菌模組</b>放清水箱、<b>污水箱除臭模組</b>放污水箱（有附才裝）。<span class="tbc">待確認：盒內是否兩者皆附</span></li>
-    <li><b>連 App</b>：長按電源鍵 3 秒開機 → 掀主機上蓋掃 QR Code → 照 <a href="#app">App 設定</a> 完成配網（只支援 <b>2.4 GHz Wi-Fi</b>）。</li>
+    <li><b>連 App</b>：長按 <kbd class="go"><svg class="ki"><use href="#k-power"/></svg> 啟動／清潔</kbd> 3 秒開機 → 掀主機上蓋掃 QR Code → 照 <a href="#app">App 設定</a> 完成配網（只支援 <b>2.4 GHz Wi-Fi</b>）。</li>
     <li><b>放回基站充滿電</b>：主機對準基站推上去，聽到語音提示＝開始充電。第一次建議充滿再出門。</li>
     <li><b>快速建圖</b>：App 會引導「快速建圖」，機器只跑地圖不清掃，約數分鐘～十多分鐘（約 20 坪 &lt; 10 分鐘）。<b>打開所有房門、收好地上的電線襪子玩具</b>，建圖途中不要搬動它，回到基站後地圖自動存檔。</li>
     <li><b>編輯地圖</b>：分割 / 合併 / 命名房間、標地毯、門檻、禁區（見 <a href="#app">App 設定</a>），然後就可以開始第一次清掃。</li>
@@ -178,25 +201,52 @@
 <!-- 各部位 -->
 <section id="parts">
   <h2><span class="num">2</span>各部位與按鍵</h2>
-  <h3>主機上方按鍵（2 顆）</h3>
-  <div class="panel">
-    <div><span class="big">⌂</span><span class="lbl"><b>回充鍵</b><br>短按：回基站<br>長按 3 秒：解除童鎖</span></div>
-    <div class="start"><span class="big">⏻</span><span class="lbl" style="color:#fff"><b>電源 / 清潔鍵</b><br>長按 3 秒：開 / 關機<br>短按：開始清潔<br>長按 10 秒：強制關機</span></div>
+  <h3>主機上方按鍵（2 顆，在升降雷達的圓形頂蓋上）</h3>
+  <div class="robottop">
+    <div>
+      <div class="dir">▲ 機器前方（鏡頭那側）</div>
+      <div class="cap" aria-label="雷達頂蓋按鍵示意">
+        <div class="btn dock"><svg class="kico"><use href="#k-dock"/></svg></div>
+        <div class="btn pwr"><svg class="kico"><use href="#k-power"/></svg></div>
+      </div>
+      <div class="dir">▼ 機器後方（靠基站那側）</div>
+    </div>
+    <div class="legend">
+      <div><svg class="ico"><use href="#k-dock"/></svg><span><b>靠前側：回充</b>（房子圖示）<small>短按：回基站充電<br>長按 3 秒：關閉兒童鎖</small></span></div>
+      <div><svg class="ico"><use href="#k-power"/></svg><span><b>靠後側：啟動／清潔</b>（電源圖示）<small>長按 3 秒：開機 / 關機（要先離開基站才能關機）<br>開機後短按：開始清掃<br>長按 10 秒：強制關機</small></span></div>
+      <div><span><b>外圈：環狀指示燈</b>（不亮時是一圈淺灰邊）<small>清潔或回充中，短按任一鍵＝暫停</small></span></div>
+    </div>
   </div>
-  <p class="muted">按鍵功能依 X60 系列官方說明書（X60 Ultra），Track 同系列設計 <span class="tbc">待確認：以實機紙本說明書為準</span></p>
+  <p class="muted">▲ 示意圖依<b>這台實機照片</b>畫（從機器後方往前看）：黑色機身、深銀灰金屬拉絲圓形頂蓋，中間一條短線把兩顆鍵分成前後兩半，靠基站那側是 ⏻、靠鏡頭那側是房子。按鍵功能依 X60 Track 台灣版說明書（TW-A00）第 3 頁；外圈環狀燈的顏色依說明書（實機照片裡燈沒亮）。評測網站的白色款頂蓋是香檳金，按鍵配置相同。X60 Ultra 一樣是「回充＋電源」兩顆鍵，功能相同，但頂蓋外觀和燈號顏色以本頁（Track）為準。</p>
+
+  <h3 id="icons">圖示對照表</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>圖示</th><th>說明書原文</th><th>中文</th><th>功能</th><th>確認來源</th></tr>
+    <tr><td><svg class="ico"><use href="#k-dock"/></svg></td><td>回充</td><td>回充鍵</td><td>短按回基站；長按 3 秒關閉兒童鎖</td><td><b>實機照片</b>（photos/S__45203481_0.jpg）＋Track 說明書第 3 頁</td></tr>
+    <tr><td><svg class="ico"><use href="#k-power"/></svg></td><td>啟動／清潔</td><td>電源／清潔鍵</td><td>長按 3 秒開關機；短按開始清掃；長按 10 秒強制關機</td><td><b>實機照片</b>（photos/S__45203481_0.jpg）＋Track 說明書第 3、7、16 頁</td></tr>
+    <tr><td>（不畫）</td><td>重置按鍵 / Wi-Fi 指示燈</td><td>重置鍵</td><td>掀面蓋，長按 3 秒恢復原廠設定</td><td>Track 說明書第 4 頁（位置）；按鍵印字 <span class="tbc">待確認</span></td></tr>
+    <tr><td>（無按鍵）</td><td>狀態指示燈</td><td>基座指示燈</td><td>基座沒有按鍵，只有一顆指示燈</td><td>Track 說明書第 4 頁＋實機照片（基座正面沒有按鍵）</td></tr>
+    <tr><td><kbd class="app">開始清潔</kbd> 等</td><td>—</td><td>App 按鈕</td><td>App 介面會隨版本更新，說明書沒有 App 按鈕圖示，所以本頁 App 按鈕只用文字（深色框）表示</td><td>App 圖示 <span class="tbc">待確認</span></td></tr>
+  </table>
+  </div>
 
   <h3>指示燈意思</h3>
   <div class="table-wrap">
   <table>
     <tr><th>燈號</th><th>意思</th></tr>
-    <tr><td>按鍵燈 白色恆亮</td><td>清掃中 / 清掃完成</td></tr>
-    <tr><td>按鍵燈 白色呼吸</td><td>充電中（電量正常）</td></tr>
-    <tr><td>按鍵燈 紅色恆亮</td><td>低電量待機或低電量暫停</td></tr>
-    <tr><td>按鍵燈 紅色呼吸</td><td>低電量充電中</td></tr>
-    <tr><td>紅燈<b>閃爍</b></td><td><b>故障</b> → 看 App 訊息或聽語音提示，見 <a href="#trouble">疑難排解</a></td></tr>
-    <tr><td>Wi-Fi 燈 慢閃 / 快閃 / 恆亮</td><td>待配網 / 連線中 / 已連線</td></tr>
-    <tr><td>基站燈 白色恆亮</td><td>基站已通電</td></tr>
-    <tr><td>基站燈 <b>橘色恆亮</b></td><td><b>基站異常</b>（水箱沒裝好、缺水、污水滿、集塵袋問題等，看 App）</td></tr>
+    <tr><td>按鍵燈 白色恆亮</td><td>清潔中 / 清潔完成</td></tr>
+    <tr><td>按鍵燈 白色呼吸</td><td>充電中（電量不低）</td></tr>
+    <tr><td>按鍵燈 <b>橘色</b>恆亮</td><td>低電量待機或低電量暫停</td></tr>
+    <tr><td>按鍵燈 <b>橘色</b>呼吸</td><td>低電量充電中</td></tr>
+    <tr><td>按鍵燈 / 環狀燈 <b>橘色閃爍</b></td><td><b>故障</b> → 看 App 訊息或聽語音提示，見 <a href="#trouble">疑難排解</a></td></tr>
+    <tr><td>環狀燈 藍色恆亮</td><td>工作中（要在 App 開啟）或工作完成</td></tr>
+    <tr><td>環狀燈 綠色恆亮</td><td>充電中</td></tr>
+    <tr><td>Wi-Fi 指示燈（面蓋下）慢閃 / 快閃 / 恆亮</td><td>等待連線 / 正在連線 / 已連線</td></tr>
+    <tr><td>基座燈 白色恆亮</td><td>基座已接上電源</td></tr>
+    <tr><td>基座燈 <b>橘色恆亮</b></td><td><b>基座故障</b>（水箱沒裝好、缺水、污水滿、集塵袋問題等，看 App）</td></tr>
+    <tr><td>基座燈 藍色恆亮</td><td>紫外線殺菌中（洗完拖布後）</td></tr>
+    <tr><td colspan="2" class="muted">燈號依 X60 Track 台灣版說明書第 3～4、6 頁。充滿電後主機與基座燈恆亮 10 分鐘後熄滅。</td></tr>
   </table>
   </div>
 
@@ -205,7 +255,7 @@
     <div class="chip"><b>① 升降式 LDS 雷射雷達</b><small>開闊處升起導航；進低矮處自動降下，機身最薄 9.8 cm</small></div>
     <div class="chip"><b>② AI 雙鏡頭＋LED 補光</b><small>正面，3D 魚眼雙鏡頭避障 300+ 種障礙物；暗處自動補光</small></div>
     <div class="chip"><b>③ AI 藍光髒污檢測</b><small>辨識尿液、醬油、清水等液體與乾垃圾，自動切換掃 / 拖</small></div>
-    <div class="chip"><b>④ 上蓋＋集塵盒</b><small>掀開有集塵盒與濾網、QR Code、重置鍵</small></div>
+    <div class="chip"><b>④ 上蓋＋集塵盒</b><small>掀開有集塵盒與濾網、QR Code、重置按鍵 / Wi-Fi 指示燈</small></div>
     <div class="chip"><b>⑤ 機身清水 / 污水盒</b><small>主機後方；清水約 160 ml、污水約 150 ml，拖地時邊噴邊回收</small></div>
     <div class="chip"><b>⑥ 履帶式拖布</b><small>底部，24 孔噴 45°C 溫水、下壓 18N，可拆</small></div>
     <div class="chip"><b>⑦ 鰻魚防纏雙滾刷 2.0</b><small>底部，可拆，不易纏髮</small></div>
@@ -279,11 +329,11 @@
   <ol>
     <li>App Store / Google Play 搜尋 <b>Dreamehome</b> 下載，註冊並登入。</li>
     <li>手機連上家裡的 <b>2.4 GHz Wi-Fi</b>，打開藍牙與定位權限。</li>
-    <li>長按主機 <kbd class="go">電源鍵</kbd> 3 秒開機，掀開主機上蓋找到 <b>QR Code</b>。</li>
-    <li>App 點 <kbd class="app">掃碼添加</kbd> 掃 QR Code → 輸入 Wi-Fi 密碼 → 依指示完成；Wi-Fi 燈恆亮＝連線成功。</li>
+    <li>長按主機 <kbd class="go"><svg class="ki"><use href="#k-power"/></svg> 啟動／清潔</kbd> 3 秒開機，掀開主機上蓋找到 <b>QR Code</b>。</li>
+    <li>App 點 <kbd class="app">掃碼連線</kbd> 掃 QR Code → 輸入 Wi-Fi 密碼 → 依指示完成；Wi-Fi 燈恆亮＝連線成功。</li>
     <li>完成後 App 會問一些偏好設定，不確定就先用預設，之後再改。建議開啟<b>自動韌體更新</b>。</li>
   </ol>
-  <div class="box info"><strong>重新配網 / 換路由器</strong>重做上面第 4 步即可。要讓機器<b>斷開 Wi-Fi</b>：長按上蓋內的<b>重置鍵 3 秒</b>（X60 系列說明書：長按重置鍵 3 秒＝恢復出廠網路設定）。<span class="tbc">待確認：Track 重置鍵位置</span></div>
+  <div class="box info"><strong>重新配網 / 換路由器</strong>重做上面第 4 步即可。要<b>恢復原廠設定</b>：掀開主機面蓋，長按 <kbd>重置按鍵</kbd> <b>3 秒</b>（在面蓋下方、Wi-Fi 指示燈旁；依 X60 Track 台灣版說明書）。按鍵上的印字說明書圖看不清楚，所以不畫圖示。<br><span class="muted">App 引導配網時可能會要求<b>同時按住</b> <kbd class="go"><svg class="ki"><use href="#k-power"/></svg> 啟動／清潔</kbd> ＋ <kbd><svg class="ki"><use href="#k-dock"/></svg> 回充</kbd>（評測實測畫面），照 App 畫面指示做。</span></div>
 
   <h3>4-2 首頁看得到什麼</h3>
   <ul>
@@ -324,7 +374,7 @@
     <tr><td>基站：清潔液</td><td>基站設定 → 清潔液：洗拖布 / 拖地是否加；A 倉一般清潔、B 倉寵物除臭</td></tr>
     <tr><td>基站：烘乾</td><td>基站設定 → 烘乾 2 / 3 / 4 小時、自動烘乾開關</td></tr>
     <tr><td>基站：集塵頻率</td><td>基站設定 → 自動集塵：關 / 低 / 標準 / 高</td></tr>
-    <tr><td>童鎖</td><td>通用設定 → 更多功能 → 童鎖（機身長按回充鍵 3 秒解除）</td></tr>
+    <tr><td>童鎖</td><td>通用設定 → 更多功能 → 童鎖（機身長按 <kbd><svg class="ki"><use href="#k-dock"/></svg> 回充</kbd> 3 秒解除）</td></tr>
     <tr><td>勿擾模式</td><td>預設關閉，可設時段（預設 22:00～08:00）；預約清潔照常執行</td></tr>
     <tr><td>斷點續掃</td><td>設定裡開啟後，低電量回充完會繼續未完成的工作</td></tr>
     <tr><td>耗材壽命</td><td>設定 → 耗材 / 配件：看滾刷、邊刷、濾網、拖布、集塵袋剩餘 %，換新後在這裡<b>歸零</b></td></tr>
@@ -391,11 +441,13 @@
   <h3>換履帶式拖布</h3>
   <ol>
     <li>App 叫機器回基站，或關機後拿起主機；<b>翻面時放在軟布上</b>，避免刮傷雷達與上蓋。</li>
-    <li>按履帶模組的卡扣把<b>履帶拖布模組</b>拆下（評測確認滾刷與履帶拖布都可拆卸）。</li>
-    <li>取下舊履帶布，套上新的 <b>X60 Track / Aqua 10 Pro Track 專用耐高溫履帶式拖布</b>，確認對齊、沒有扭轉。</li>
-    <li>裝回到「喀」一聲 → App 耗材歸零。</li>
+    <li>依說明書圖示方向<b>撥動「拖布組件釋放鍵」</b>（主機底部後方、污水箱旁），取下<b>拖布組件</b>。</li>
+    <li>從<b>拖布支架</b>上取下舊拖布，用適當工具清掉纏在拖布支架上的毛髮。</li>
+    <li>把新的 <b>X60 Track / Aqua 10 Pro Track 專用耐高溫履帶式拖布</b>套上支架，確認裝到位後，<b>雙手按壓釋放鍵</b>固定拖布。</li>
+    <li>拖布組件取下時，順便清理主機上的<b>拖布組件腔體與濾網</b>，避免堵塞。</li>
+    <li>拖布組件對準插孔<b>往內推入</b>，聽到「喀噠」聲＝裝好 → App 耗材歸零。</li>
   </ol>
-  <p class="muted">拆裝細節（卡扣位置、方向）請對照紙本說明書圖示 <span class="tbc">待確認</span></p>
+  <p class="muted">步驟依 X60 Track 台灣版說明書（TW-A00）P.13～14「拖布組件」與「拖布組件腔體及濾網」。</p>
 
   <h3>清 / 換滾刷</h3>
   <ol>
@@ -443,7 +495,7 @@
 <!-- 疑難排解 -->
 <section id="trouble">
   <h2><span class="num">8</span>疑難排解</h2>
-  <div class="box info"><strong>先看哪裡</strong>X60 Track 的故障會以<b>App 推播訊息＋語音提示</b>告訴你原因（紅燈閃爍＝主機故障、基站橘燈＝基站異常）。照 App 指示處理最快；不需要背錯誤碼。</div>
+  <div class="box info"><strong>先看哪裡</strong>X60 Track 的故障會以<b>App 推播訊息＋語音提示</b>告訴你原因（主機按鍵燈或環狀燈<b>橘色閃爍</b>＝主機故障、基站<b>橘色恆亮</b>＝基站異常）。照 App 指示處理最快；不需要背錯誤碼。</div>
   <div class="table-wrap">
   <table>
     <tr><th>問題</th><th>可能原因</th><th>解決方法</th></tr>
@@ -452,8 +504,8 @@
     <tr><td>清洗盤濾網沒裝好、坡道打滑</td><td>濾網裝到位；基站放磁磚 / 石材地板，坡道延長墊裝好</td></tr>
     <tr><td>不充電 / 充很慢</td><td>電源沒插好、接點髒；環境太冷太熱</td><td>電源線往上插到底、擦接點；低電量充滿約 3 小時，溫度過高過低會變慢</td></tr>
     <tr><td>連不上 Wi-Fi</td><td>用了 5 GHz、密碼錯、訊號弱</td><td>只支援 <b>2.4 GHz</b>；確認密碼；基站移近路由器</td></tr>
-    <tr><td>關不了機</td><td>在基站上充電中</td><td>拿離基站再長按電源鍵 3 秒；還不行就長按 10 秒強制關機</td></tr>
-    <tr><td>沒反應、當機</td><td>—</td><td>長按電源鍵 10 秒強制關機 → 長按 3 秒開機；更新韌體</td></tr>
+    <tr><td>關不了機</td><td>在基站上充電中</td><td>拿離基站再長按 <kbd class="go"><svg class="ki"><use href="#k-power"/></svg> 啟動／清潔</kbd> 3 秒；還不行就長按 10 秒強制關機</td></tr>
+    <tr><td>沒反應、當機</td><td>—</td><td>長按 <kbd class="go"><svg class="ki"><use href="#k-power"/></svg> 啟動／清潔</kbd> 10 秒強制關機 → 長按 3 秒開機；更新韌體</td></tr>
     <tr><td>滾刷 / 邊刷卡住</td><td>纏髮、吸到線或襪子</td><td>關機拆下清理；清掃前先收好地上的線</td></tr>
     <tr><td>主輪卡住 / 受困</td><td>卡在家具下、門檻太高</td><td>搬到空曠處重新開始；在 App 設禁區或標低矮區域 / 門檻</td></tr>
     <tr><td>吸力變弱</td><td>集塵盒滿、濾網髒或濕、集塵袋滿</td><td>清集塵盒與濾網（要全乾）、換集塵袋</td></tr>
@@ -540,13 +592,14 @@
   <a href="https://www.dreametech.com.tw/products/x60-track" target="_blank" rel="noopener">追覓台灣官網 X60 Track 商品頁</a>・
   <a href="https://www.dreametech.com.tw/categories/dreame-x60-track-%E9%85%8D%E4%BB%B6" target="_blank" rel="noopener">官網 X60 Track 配件</a>・
   <a href="https://www.dreametech.com.tw/pages/x60-track-guide" target="_blank" rel="noopener">官網 X60 Track 使用指南</a>・
+  <a href="https://drive.google.com/file/d/1qQmNNM9xu3U2YrR8eH9dJw6E5on2WQQv/view" target="_blank" rel="noopener">X60 Track 台灣版使用說明書 PDF（官網使用指南頁提供）</a>・
   <a href="https://support.dreametech.com/hc/en-us/articles/17134680083471-Dreame-X60-Series-Official-User-Manual-Setup-App-Maintenance" target="_blank" rel="noopener">Dreame X60 系列官方指南（App / 保養）</a>・
   <a href="https://manuals.plus/dreame/x60-ultra-robot-vacuum-and-mop-manual" target="_blank" rel="noopener">X60 Ultra 使用說明書（按鍵、燈號、保養）</a>・
   <a href="https://sslife.tw/dreame-x60-track-ai" target="_blank" rel="noopener">小夫妻開箱</a>・
   <a href="https://applealmond.com/posts/310531" target="_blank" rel="noopener">蘋果仁評測</a>・
   <a href="https://www.youtube.com/watch?v=G9YSbGnpGIE" target="_blank" rel="noopener">YouTube 履帶解析</a>・
   <a href="https://24h.pchome.com.tw/prod/DMBL3E-A900K37AV" target="_blank" rel="noopener">PChome 商品頁</a>
-  <br>X60 Track 官方台灣電子說明書目前無法線上取得，按鍵、燈號、保養步驟部分參考同系列 X60 Ultra 說明書；標「待確認」者請以實機紙本說明書為準。標示「一般經驗」者非原廠說明。整理日期 2026-12-05。
+  <br>按鍵、按鍵圖示與燈號依 X60 Track 台灣版使用說明書（TW-A00）及實機評測照片；其餘部分保養步驟參考同系列 X60 Ultra 說明書；標「待確認」者請以實機紙本說明書為準。標示「一般經驗」者非原廠說明。整理日期 2026-12-05。
 </footer>
 
 
