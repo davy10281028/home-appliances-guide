@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ninja BLAST 隨行果汁機 18oz（BC151 系列）使用手冊（中文速查）</title>
+<style>
+  :root {
+    --bg: #f6f5fa; --card: #ffffff; --ink: #1c1d26; --muted: #5f6070;
+    --accent: #6b3fc4; --accent-soft: #efe9fb; --line: #e1dfea;
+    --warn: #b3261e; --warn-soft: #fdecea; --ok: #1e7a4c; --ok-soft: #e6f4ec;
+    --info: #1d5fa8; --info-soft: #e8f0fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141319; --card: #1e1d26; --ink: #ecebf2; --muted: #aaa8ba;
+      --accent: #a88af0; --accent-soft: #2a2340; --line: #34323f;
+      --warn: #ff8a80; --warn-soft: #3d2322; --ok: #7dd3a8; --ok-soft: #1f3329;
+      --info: #8fb8ee; --info-soft: #1d2a3b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.7; font-size: 16px;
+  }
+  header.hero { background: linear-gradient(135deg, #111114, #2e2a3a); color: #fff; padding: 28px 20px 22px; }
+  header.hero h1 { margin: 0 0 4px; font-size: 1.5rem; letter-spacing: .02em; }
+  header.hero p { margin: 0; opacity: .85; font-size: .95rem; }
+  header.hero .tag { display: inline-block; background: #6b3fc4; color: #fff; border-radius: 999px; padding: 2px 10px; font-size: .8rem; margin-bottom: 8px; }
+  nav.toc {
+    position: sticky; top: 0; z-index: 10; background: var(--card);
+    border-bottom: 1px solid var(--line); overflow-x: auto; white-space: nowrap;
+    padding: 8px 12px; -webkit-overflow-scrolling: touch;
+  }
+  nav.toc a { display: inline-block; color: var(--ink); text-decoration: none; font-size: .9rem; padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); margin-right: 6px; }
+  nav.toc a:hover { background: var(--accent); color: #fff; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 10px; margin: 16px 0; }
+  h2 { margin: 0 0 10px; font-size: 1.25rem; display: flex; align-items: center; gap: 8px; }
+  h2 .num { background: var(--accent); color: #fff; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: .9rem; flex: none; }
+  h3 { font-size: 1.05rem; margin: 18px 0 6px; }
+  ol, ul { padding-left: 1.3em; margin: 6px 0 12px; }
+  li { margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: .93rem; }
+  th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); white-space: nowrap; }
+  .table-wrap { overflow-x: auto; }
+  .box { border-radius: 10px; padding: 10px 14px; margin: 10px 0 14px; font-size: .95rem; }
+  .box.warn { background: var(--warn-soft); border-left: 4px solid var(--warn); }
+  .box.tip  { background: var(--ok-soft);   border-left: 4px solid var(--ok); }
+  .box.info { background: var(--info-soft); border-left: 4px solid var(--info); }
+  .box strong:first-child { display: block; margin-bottom: 2px; }
+  kbd { display: inline-block; font-family: inherit; font-size: .85em; font-weight: 600; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; padding: 0 6px; background: var(--bg); white-space: nowrap; }
+  kbd.go { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin: 10px 0 14px; }
+  .chip { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: var(--bg); }
+  .chip b { display: block; }
+  .chip small { color: var(--muted); }
+  .muted { color: var(--muted); font-size: .88rem; }
+  .tbc { display: inline-block; background: #fff4d6; color: #7a5300; border-radius: 6px; padding: 0 6px; font-size: .8em; font-weight: 700; white-space: nowrap; }
+  @media (prefers-color-scheme: dark) { .tbc { background: #3d3216; color: #f3d48a; } }
+  footer { text-align: center; color: var(--muted); font-size: .82rem; padding: 10px 16px 40px; }
+  footer a, section a { color: var(--accent); }
+  .photo { display: block; width: 100%; max-width: 320px; margin: 6px auto 12px; border-radius: 12px; border: 1px solid var(--line); }
+  /* LED 燈號點 */
+  .led { display: inline-block; width: .95em; height: .95em; border-radius: 50%; vertical-align: -.12em; margin-right: 4px; border: 1px solid rgba(0,0,0,.25); }
+  .l-purple { background: #8a4dff; } .l-white { background: #fff; } .l-orange { background: #ff8a1f; }
+  .l-red { background: #e5322d; } .l-green { background: #2fbf5b; } .l-yellow { background: #f4cf1d; } .l-blue { background: #2f7bff; }
+  .blink { animation: blink 1s steps(2, start) infinite; }
+  @keyframes blink { to { visibility: hidden; } }
+  @media (prefers-reduced-motion: reduce) { .blink { animation: none; outline: 2px dashed currentColor; } }
+  /* 機身面板示意 */
+  .unit { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; justify-content: center; margin: 8px 0 14px; }
+  .base { width: 150px; background: linear-gradient(#2b2b30, #1a1a1e); border-radius: 18px 18px 26px 26px; padding: 16px 12px 22px; color: #eee; text-align: center; border-bottom: 6px solid #9a9aa2; }
+  .base .logo { font-weight: 800; letter-spacing: .12em; font-size: .9rem; margin-bottom: 10px; }
+  .base .ss { width: 64px; height: 64px; margin: 0 auto 12px; border-radius: 14px; border: 3px solid #8a4dff; box-shadow: 0 0 10px #8a4dff88; display: flex; align-items: center; justify-content: center; font-size: .66rem; line-height: 1.2; font-weight: 700; }
+  .base .pw { width: 34px; height: 34px; margin: 0 auto; border-radius: 9px; background: #111; border: 1px solid #555; display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+  .base small { display: block; color: #aaa; font-size: .62rem; margin-top: 4px; }
+  .legend { flex: 1 1 260px; font-size: .92rem; }
+  .legend ol { margin: 0; }
+  /* 食譜卡 */
+  .recipe { border-top: 1px dashed var(--line); padding: 6px 0 4px; margin-top: 14px; scroll-margin-top: 64px; }
+  .recipe h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 8px 0 10px; }
+  .facts div { border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; background: var(--bg); font-size: .9rem; }
+  .facts b { display: block; color: var(--muted); font-size: .78rem; font-weight: 600; }
+  ol.steps li { margin: 5px 0; }
+  ol.load { counter-reset: none; }
+  .recipe p.tip { background: var(--ok-soft); border-left: 4px solid var(--ok); border-radius: 8px; padding: 6px 12px; font-size: .93rem; }
+  .src { display: inline-block; border-radius: 6px; padding: 0 6px; font-size: .74em; font-weight: 700; white-space: nowrap; }
+  .src.o { background: var(--ok-soft); color: var(--ok); border: 1px solid var(--ok); }
+  .src.s { background: #fff4d6; color: #7a5300; border: 1px solid #e6c46b; }
+  @media (prefers-color-scheme: dark) { .src.s { background: #3d3216; color: #f3d48a; border-color: #7a6326; } }
+  .rlist { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+  .rlist a { text-decoration: none; font-size: .88rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--accent); }
+  .rlist a:hover { background: var(--accent); color: #fff; }
+  .cyc { display: inline-block; background: var(--accent); color: #fff; border-radius: 999px; padding: 0 8px; font-size: .78em; font-weight: 700; white-space: nowrap; }
+  /* 裝料順序 */
+  .layers { display: flex; flex-direction: column-reverse; max-width: 360px; margin: 8px auto 14px; border: 3px solid var(--line); border-top: none; border-radius: 0 0 18px 18px; overflow: hidden; font-size: .9rem; }
+  .layers div { padding: 6px 12px; border-top: 1px solid rgba(0,0,0,.08); }
+  .layers .n { font-weight: 800; margin-right: 6px; }
+  .y1 { background: #d8ecff; } .y2 { background: #ffe1c7; } .y3 { background: #d9f2d0; } .y4 { background: #f2e6cf; } .y5 { background: #e7f6ff; }
+  .layers div { color: #1c1d26; }
+  .layers .blade { background: #3a3a40; color: #fff; text-align: center; font-size: .8rem; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="tag">隨行果汁機 · Ninja</span>
+  <h1>Ninja BLAST 隨行果汁機 18oz（BC151 系列）</h1>
+  <p>USB-C 充電無線果汁機：一顆 Start/Stop 鍵跑 30 秒攪打、吸嘴蓋可直接喝、杯身與蓋可洗碗機。中文速查＋常用食譜。</p>
+</header>
+
+<nav class="toc">
+  <a href="#quick">⚡ 快速上手</a>
+  <a href="#model">型號確認</a>
+  <a href="#parts">部位與按鍵</a>
+  <a href="#charge">充電與電量燈</a>
+  <a href="#assemble">組裝與鎖定</a>
+  <a href="#use">操作步驟</a>
+  <a href="#load">裝料順序與容量</a>
+  <a href="#frozen">冷凍水果與冰塊</a>
+  <a href="#recipes">★ 常用食譜</a>
+  <a href="#clean">清潔</a>
+  <a href="#trouble">疑難排解／燈號</a>
+  <a href="#safety">安全</a>
+  <a href="#buy">配件</a>
+  <a href="#spec">規格</a>
+  <a href="#sources">來源</a>
+</nav>
+
+<main>
+
+<section id="quick">
+  <h2><span class="num">⚡</span>最常用快速上手</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>我要…</th><th>怎麼做</th></tr>
+    <tr><td>開機／關機</td><td><b>按住</b> <kbd>⏻ Power 電源鍵</kbd>（下面那顆小的）直到 Start/Stop 周圍的燈亮起；關機同樣按住到燈熄。</td></tr>
+    <tr><td>打一杯果昔</td><td>杯身先鎖上機座（背面箭頭對齊）→ 開機看到 <span class="led l-purple"></span><b>紫燈恆亮</b> → 依序放：<b>液體到 MIN 線 → 新鮮水果 → 葉菜 → 粉/醬 → 冷凍料或冰塊最上面</b> → 鎖上吸嘴蓋 → 按 <kbd class="go">START/STOP</kbd>（自動跑 30 秒）</td></tr>
+    <tr><td>還不夠細</td><td>30 秒跑完再按一次 <kbd class="go">START/STOP</kbd>；卡住就先搖一搖或補一點液體。<a href="#trouble">卡刀處理 →</a></td></tr>
+    <tr><td>提前停止</td><td>運轉中再按一次 <kbd class="go">START/STOP</kbd></td></tr>
+    <tr><td>邊走邊喝</td><td>打完先<b>按住 ⏻ 關機</b>，再打開吸嘴蓋喝（沒插電也會轉，關機才安全）。</td></tr>
+    <tr><td>充電</td><td>機座背面 USB-C 孔，用附的線＋<b>5V 3A</b> 充電頭，約 <b>2 小時</b>充飽，<span class="led l-green"></span>綠燈恆亮＝滿電。<a href="#charge">燈號 →</a></td></tr>
+    <tr><td>快速洗杯</td><td>加溫水到 MIN／4oz 線＋1 小滴洗碗精 → 鎖蓋 → 按 <kbd class="go">START/STOP</kbd> → 倒掉沖乾淨。<a href="#clean">詳細 →</a></td></tr>
+    <tr><td>燈在閃</td><td><span class="led l-white blink"></span>白閃＝杯沒對齊；<span class="led l-orange blink"></span>橘閃＝刀被卡住；<span class="led l-red"></span>紅燈＝要充電。<a href="#trouble">完整燈號表 →</a></td></tr>
+    <tr><td>常用飲品</td><td>香蕉牛奶、木瓜牛奶、芒果冰沙、鳳梨冰沙、芭樂汁、豆漿… <a href="#recipes">★ 逐步食譜 →</a></td></tr>
+  </table>
+  </div>
+  <div class="box warn"><strong>⚠ 最重要的三條</strong>
+    <ol>
+      <li><b>不能打熱的或有氣泡的</b>（熱豆漿、熱湯、汽水、氣泡水、啤酒）：會產生壓力噴出、燙傷或割傷。</li>
+      <li><b>刀片裝在機座上</b>，杯子拆下後刀是外露的；沒裝蓋時刀也可能被啟動 → 拆杯、清洗、喝之前都先<b>關機</b>。</li>
+      <li><b>液體至少到 MIN 線（6 oz ≈ 180 ml）、總量不超過 MAX 線（16 oz ≈ 470 ml）</b>，不能空轉、不能乾打。</li>
+    </ol>
+  </div>
+</section>
+
+<section id="model">
+  <h2><span class="num">1</span>型號確認</h2>
+  <img class="photo" src="photos/box.png" alt="Ninja BLAST Portable Blender 18oz 外盒">
+  <ul>
+    <li>外盒標示：<b>Ninja BLAST Portable Blender、18oz</b>，盒底小字「<b>*16 oz max fill capacity</b>」。圖示：Water resistant USB-C（防潑水 USB-C）、30-second Blend Mode（30 秒攪打模式）、Sip spout（吸嘴）、Dishwasher safe lid &amp; vessel（蓋與杯可洗碗機）。</li>
+    <li>容量用 oz 標示、宣傳詞「Smoother smoothies vs. BlendJet2」，判斷是<b>美／加規 BC151 系列</b>（18oz 杯、16oz MAX）。英國／歐洲版是 BC151UK／BC151EU（530 ml 杯、470 ml MAX），機身與操作相同。</li>
+    <li>BC151 後面的兩個字母是顏色（例如 BC151BK＝黑、BC151NV＝海軍藍、BC151WH＝白、BC151EM＝綠）。照片上這台是深灰／黑色機身，<span class="tbc">完整型號待確認</span>，請看機座底部的銘牌。</li>
+    <li>充電走 USB-C 5V，台灣 110V 插座接一般 USB-C 充電頭就可以用，<b>不需要變壓器</b>。</li>
+  </ul>
+</section>
+
+<section id="parts">
+  <h2><span class="num">2</span>部位與按鍵</h2>
+  <div class="unit">
+    <div class="base" aria-label="機座面板示意">
+      <div class="logo">NINJA</div>
+      <div class="ss">START<br>／<br>STOP</div>
+      <div class="pw">⏻</div>
+      <small>背面：USB-C 充電孔</small>
+    </div>
+    <div class="legend">
+      <ol>
+        <li><b>START/STOP（開始／停止）</b>：上面那顆大的方形鍵，四周有一圈 LED。按一下跑 <b>30 秒攪打</b>，運轉中再按一下就停止。LED 的顏色和動態就是狀態指示（見<a href="#trouble">燈號表</a>）。</li>
+        <li><b>⏻ Power（電源）</b>：下面那顆小的。<b>按住</b>開機／關機。電源鍵和攪打鍵分開，可以避免誤觸啟動。</li>
+        <li><b>USB-C 充電孔</b>：機座背面，防潑水（可以沖水，但不能泡水）。</li>
+      </ol>
+    </div>
+  </div>
+  <div class="table-wrap">
+  <table>
+    <tr><th>部位</th><th>說明</th></tr>
+    <tr><td>Sip Lid 吸嘴蓋</td><td>防漏蓋，掀開吸嘴可以直接喝。順時針鎖在杯口。</td></tr>
+    <tr><td>Carry Handle 提把</td><td>蓋子上的可摺式提帶。</td></tr>
+    <tr><td>Blending Vessel 杯身</td><td>18 oz（≈530 ml）。內壁有肋條，可以製造漩渦。杯身上有 <b>MIN LIQUID</b> 和 <b>MAX FILL</b> 刻度線。不可微波、不可冷凍。</td></tr>
+    <tr><td>Motor Base 機座＋BlastBlade 刀組</td><td>7.4V 鋰電池機座，<b>刀片固定在機座上</b>（不是在杯子上），不可拆、不可磨。</td></tr>
+    <tr><td>Vessel Cap 杯底蓋／Blade Cover 刀蓋</td><td>把杯子拆下帶著走時，用杯底蓋封住杯子、刀蓋蓋住刀片。<span class="tbc">美規盒內是否附贈待確認</span>（英規有附；美國官網另有零件組販售）。</td></tr>
+    <tr><td>USB-C 充電線</td><td>原廠附。充電頭要用 5V 3A。</td></tr>
+  </table>
+  </div>
+</section>
+
+<section id="charge">
+  <h2><span class="num">3</span>充電與電量燈號</h2>
+  <ol>
+    <li>第一次使用前先<b>充飽</b>，電量足的時候攪打效果最好。</li>
+    <li>USB-C 線插在機座背面，接 <b>5V 3A</b> 的充電頭（手機充電頭如果功率不夠，可能出現紅藍閃燈）。</li>
+    <li>充電中燈會<b>閃爍</b>（實機影片看到是綠色閃燈），約 <b>2 小時</b>後變成 <span class="led l-green"></span><b>綠燈恆亮＝充飽</b>。</li>
+  </ol>
+  <div class="table-wrap">
+  <table>
+    <tr><th>燈號</th><th>意思</th></tr>
+    <tr><td><span class="led l-green blink"></span>閃爍</td><td>充電中</td></tr>
+    <tr><td><span class="led l-green"></span>綠色恆亮</td><td>電量滿</td></tr>
+    <tr><td><span class="led l-yellow"></span>黃色恆亮</td><td>電量低，快點去充</td></tr>
+    <tr><td><span class="led l-red"></span>紅色恆亮</td><td>需要充電，這時不能攪打</td></tr>
+    <tr><td><span class="led l-red blink"></span><span class="led l-blue blink"></span>紅藍交替閃</td><td>充電頭異常 → 拔掉，換成 5V 3A 的充電頭</td></tr>
+    <tr><td><span class="led l-white blink"></span><span class="led l-red blink"></span>充電時白紅交替閃</td><td>電池或充電異常 → 聯絡客服</td></tr>
+  </table>
+  </div>
+  <ul>
+    <li>充飽電最多可以打 <b>約 15 次</b>（美國 FAQ；英國官網寫 10 次以上，實際依食材軟硬而定）。</li>
+    <li><b>插著電也能打</b>，但攪打時會暫停充電，打完自動繼續充。</li>
+    <li>電池不可拆、不可更換；懷疑電池有問題就找客服。</li>
+    <li>充電前確認 USB-C 孔是<b>乾的</b>（剛沖洗過要先擦乾）。</li>
+  </ul>
+</section>
+
+<section id="assemble">
+  <h2><span class="num">4</span>組裝與鎖定</h2>
+  <ol>
+    <li>機座放在<b>平穩乾燥</b>的桌面上（刀片朝上），如果有刀蓋就先逆時針轉開拿掉。</li>
+    <li>杯身<b>開口朝上</b>放在機座上，螺紋對好讓杯子平放，<b>順時針鎖緊</b>，鎖到<b>杯身背面的箭頭和機座背面的箭頭對齊</b>。</li>
+    <li>開機後 <span class="led l-purple"></span><b>紫燈恆亮</b>就是鎖好了；<span class="led l-white blink"></span><b>白燈閃</b>＝沒對齊，再轉緊一點。（機器用磁鐵感應杯子，沒裝好就不能啟動，這是安全互鎖，<b>不要想辦法繞過</b>。）</li>
+    <li>放好食材後，把吸嘴蓋放在杯口，螺紋對平，<b>順時針鎖到密封</b>。<b>沒蓋蓋子不能打。</b></li>
+  </ol>
+  <h3>打完要分開帶走（杯子和機座分開放）</h3>
+  <ol>
+    <li>確定吸嘴蓋鎖緊 → 先關機 → <b>整台倒過來</b>（蓋子朝下）。</li>
+    <li>機座<b>逆時針</b>轉下來。</li>
+    <li>杯底蓋（平蓋）順時針鎖在杯子底部；刀蓋逆時針轉上，蓋住機座的刀片。</li>
+  </ol>
+  <div class="box info"><strong>平常收納</strong>直立放、<b>杯子鎖在機座上</b>（這樣刀片才不會外露），杯子上面不要疊東西。</div>
+</section>
+
+<section id="use">
+  <h2><span class="num">5</span>操作步驟（30 秒攪打模式）</h2>
+  <ol>
+    <li>確認電量足夠（綠燈或紫燈，不是黃燈或紅燈）。</li>
+    <li>杯身鎖在機座上、箭頭對齊。</li>
+    <li><b>按住</b> <kbd>⏻ Power</kbd> 直到 Start/Stop 的燈亮 → <span class="led l-purple"></span>紫燈恆亮＝可以打了。（評測提到開機後大約要等幾秒才能按攪打鍵。）</li>
+    <li>依<a href="#load">裝料順序</a>放食材：<b>先放液體到 MIN 線</b>，冰塊和冷凍料最後放，<b>不超過 MAX 線</b>。</li>
+    <li>鎖上吸嘴蓋。</li>
+    <li>按 <kbd class="go">START/STOP</kbd> → LED <span class="led l-purple"></span><b>紫燈順時針繞圈</b>＝正在打，30 秒後自動停。要提前停就再按一次。</li>
+    <li>還不夠細就再按一次 <kbd class="go">START/STOP</kbd>（冰沙、冷凍水果、堅果醬類通常要 2 次）。</li>
+    <li>打完<b>按住 ⏻ 關機</b>，再掀開吸嘴喝，或轉開蓋子倒到別的杯子。<b>杯子裝滿的時候不要從機座拆下來</b>，倒空了再拆。</li>
+  </ol>
+  <div class="box tip"><strong>💡 讓它打得更順</strong>
+    <ul>
+      <li>食材切成 <b>約 2.5 cm（1 吋）</b>的小塊。</li>
+      <li>打的時候<b>拿起來輕輕搖</b>，幫助食材往下掉。</li>
+      <li>卡住時把整台<b>倒過來</b>按 START/STOP 啟動，再轉正繼續打。</li>
+      <li>如果 30 秒還沒到就自己停了 → 液體不夠，補一點液體。</li>
+      <li><b>分段打</b>：先打軟的讓體積往下沉，再加冷凍水果或冰塊打第二次。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="load">
+  <h2><span class="num">6</span>裝料順序與最大容量</h2>
+  <p>原廠指定的順序（<b>從杯底往上</b>，刀片在最下面）：</p>
+  <div class="layers" aria-label="裝料順序示意（下到上）">
+    <div class="blade">▲ BlastBlade 刀片（機座）</div>
+    <div class="y1"><span class="n">①</span>液體／優格：到 <b>MIN LIQUID 線（6 oz ≈ 180 ml）</b>，要蓋過刀片</div>
+    <div class="y2"><span class="n">②</span>新鮮水果、蔬菜（切 2.5 cm 小塊）</div>
+    <div class="y3"><span class="n">③</span>葉菜、香草（菠菜、羽衣甘藍、薄荷）</div>
+    <div class="y4"><span class="n">④</span>乾的／黏的：蛋白粉、堅果醬、種子、燕麥、可可粉</div>
+    <div class="y5"><span class="n">⑤</span>冰塊、冷凍水果<b>放最上面</b>（不超過 <b>MAX FILL 16 oz ≈ 470 ml</b>）</div>
+  </div>
+  <div class="table-wrap">
+  <table>
+    <tr><th>刻度</th><th>容量</th><th>說明</th></tr>
+    <tr><td>杯子總容量</td><td>18 oz ≈ 530 ml</td><td>到杯口的容量，<b>不能裝到這裡</b></td></tr>
+    <tr><td>MAX FILL 最高刻度</td><td>16 oz ≈ 470 ml</td><td>所有食材（含冰）加起來不能超過，超過會打不動</td></tr>
+    <tr><td>MIN LIQUID 最低液體線</td><td>6 oz ≈ 180 ml</td><td>液體至少到這條線，要蓋過刀片</td></tr>
+  </table>
+  </div>
+  <p class="muted">換算：1 美式 oz ≈ 29.6 ml；食譜上的 1 cup（杯）≈ 240 ml、1 大匙 ≈ 15 ml、1 小匙 ≈ 5 ml。</p>
+  <div class="box info"><strong>這台的順序跟大台的 Ninja 果汁機相反</strong>大台的果汁機是刀在杯子上、倒過來裝，所以冷凍料要放在靠近刀的地方；這台的刀在機座、杯子正著放，所以是<b>液體先放、冰最後放</b>。</div>
+</section>
+
+<section id="frozen">
+  <h2><span class="num">7</span>冷凍水果與冰塊注意事項</h2>
+  <ul>
+    <li><b>一定要先放液體</b>才能打冰塊或冷凍水果，絕對不能只放冰塊乾打。</li>
+    <li>冰塊或冷凍料<b>放最上面</b>，原廠食譜大約用 <b>1/4–1 杯（60–240 ml 體積）</b>。冰越多，液體要越多。</li>
+    <li>冷凍水果<b>切小塊</b>（約 2.5 cm）再冷凍，或從冷凍庫拿出來<b>放 3–5 分鐘稍微退冰</b>再打（一般經驗），比較不會卡刀。</li>
+    <li>冰沙類通常要按 <b>2 次 30 秒</b>；中間搖一搖。</li>
+    <li>如果出現 <span class="led l-orange blink"></span><b>橘燈閃 5 秒</b>＝刀被卡住：補液體、搖一搖、倒過來打，或關機後用長湯匙撥開。</li>
+    <li>連續打很多杯冰沙，出現 <span class="led l-orange"></span><b>橘燈順時針繞圈</b>＝馬達過熱保護 → 放在室溫 <b>15 分鐘</b>再用。</li>
+    <li><b>杯子和機座都不能放冷凍庫或冰箱</b>，想要冰涼就用冰塊或冷凍水果。</li>
+    <li>可以先把食材裝好帶出門、到了再打，但<b>不要放太久</b>：有些食材會發酵產生氣體，在密封杯裡會累積壓力。</li>
+  </ul>
+</section>
+
+<section id="recipes">
+  <h2><span class="num">★</span>常用食譜（裝料順序＋按幾次 30 秒）</h2>
+  <div class="box info"><strong>怎麼看這一節</strong>
+    每一道都照「① 杯子鎖上機座 → ② 依序裝料 → ③ 鎖蓋 → ④ 開機 → ⑤ 按 START/STOP 幾次」來寫。標 <span class="src o">原廠</span> 的是 Ninja BLAST 原廠快速指南（BC100／BC151 同系列）裡的食譜，份量從美式量杯換算成 ml／g；標 <span class="src s">建議值</span> 的是依台灣常見做法和本機容量（液體 ≥180 ml、總量 ≤470 ml）整理的，<b>依口味微調</b>。<span class="cyc">×1</span> 代表按 1 次 30 秒。
+  </div>
+  <div class="rlist">
+    <a href="#r-green">綠色能量果昔</a><a href="#r-coffee">咖啡蛋白飲</a><a href="#r-strawberry">草莓檸檬冰沙</a><a href="#r-vinaigrette">蘋果醋油醋醬</a><a href="#r-salsa">酪梨莎莎醬</a><a href="#r-banana-milk">香蕉牛奶</a><a href="#r-papaya-milk">木瓜牛奶</a><a href="#r-mango">芒果牛奶冰沙</a><a href="#r-pineapple">鳳梨冰沙</a><a href="#r-guava">芭樂汁</a><a href="#r-soy">香蕉燕麥豆漿</a><a href="#r-avocado-milk">酪梨牛奶</a>
+  </div>
+
+  <!-- 1 -->
+  <div class="recipe" id="r-green">
+    <h3>🥬 綠色能量果昔 Green Power Smoothie <span class="src o">原廠</span></h3>
+    <div class="facts">
+      <div><b>份量</b>1 杯（16 oz ≈ 470 ml）</div>
+      <div><b>準備</b>5 分鐘</div>
+      <div><b>攪打</b><span class="cyc">×1</span>（不夠細再加 1 次）</div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>柳橙汁 1/2 杯（120 ml）→ 椰奶 1/2 杯（120 ml）→ 嫩菠菜 1/2 杯（約 15 g）→ 香蕉 1/2 根（切兩段）→ 冷凍芒果丁 1/2 杯（約 80 g）</b>。</li>
+      <li>鎖上吸嘴蓋 → 按住 ⏻ 開機（紫燈）→ 按 <kbd class="go">START/STOP</kbd> 打 30 秒。</li>
+      <li>打完按住 ⏻ 關機再喝。</li>
+    </ol>
+    <p class="tip">💡 台灣買不到嫩菠菜，可以用一小把菠菜葉（去掉粗梗）或地瓜葉嫩葉代替；椰奶也可以換成鮮奶或燕麥奶。</p>
+  </div>
+
+  <!-- 2 -->
+  <div class="recipe" id="r-coffee">
+    <h3>☕ 咖啡蛋白飲 Coffee Protein Shake <span class="src o">原廠</span></h3>
+    <div class="facts">
+      <div><b>份量</b>1 杯（16 oz ≈ 470 ml）</div>
+      <div><b>準備</b>5 分鐘</div>
+      <div><b>攪打</b><span class="cyc">×1</span></div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>龍舌蘭糖漿 1 大匙（可省略）→ 冰咖啡 1/2 杯（120 ml，一定要放涼）→ 杏仁奶 1/2 杯（120 ml）→ 冷凍香蕉 1/2 根（切兩段）→ 巧克力蛋白粉 1 匙 → 冰塊 1/4 杯（約 3–4 顆）</b>。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒 → 關機。</li>
+    </ol>
+    <p class="tip">💡 <b>剛煮好的熱咖啡不能直接倒進去打</b>，要先冷藏，或用超商的冰美式。龍舌蘭糖漿可以換成蜂蜜或果糖。</p>
+  </div>
+
+  <!-- 3 -->
+  <div class="recipe" id="r-strawberry">
+    <h3>🍓 草莓檸檬冰沙 Strawberry Lemonade <span class="src o">原廠（調酒版）</span></h3>
+    <div class="facts">
+      <div><b>份量</b>1 杯（16 oz）</div>
+      <div><b>準備</b>5 分鐘</div>
+      <div><b>攪打</b><span class="cyc">×2</span></div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>伏特加 1/4 杯（60 ml）→ 檸檬汁飲料 lemonade 1/4 杯（60 ml）→ 整顆冷凍草莓 1 杯（約 150 g）</b>。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒 → 跑完<b>再按 1 次</b>打 30 秒 → 關機。</li>
+    </ol>
+    <p><b>無酒精版</b> <span class="src s">建議值</span>：伏特加換成冷開水，液體合計補到 <b>180 ml 以上</b>（例如檸檬汁 2 大匙＋冷開水 150 ml＋蜂蜜 1 大匙）→ 冷凍草莓 150 g → <span class="cyc">×2</span>。</p>
+    <p class="tip">💡 原廠版液體只有 120 ml，低於 MIN 線，打不動的話再補 60 ml 液體。<b>不要用氣泡水或汽水</b>代替。</p>
+  </div>
+
+  <!-- 4 -->
+  <div class="recipe" id="r-vinaigrette">
+    <h3>🥗 蘋果醋油醋醬 Apple Cider Vinaigrette <span class="src o">原廠</span></h3>
+    <div class="facts">
+      <div><b>份量</b>約 1 杯（240 ml），可以拌好幾次沙拉</div>
+      <div><b>準備</b>5 分鐘</div>
+      <div><b>攪打</b><span class="cyc">×1</span></div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>橄欖油 1/2 杯（120 ml）→ 蘋果醋 1/2 杯（120 ml）→ 蒜末 2 小匙 → 龍舌蘭糖漿 1.5 大匙 → 第戎芥末醬 1/2 小匙 → 鹽 1 小匙 → 黑胡椒 1 小匙</b>。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒 → 關機。</li>
+      <li>倒進玻璃瓶裡冷藏，<b>不要一直放在果汁杯裡</b>。</li>
+    </ol>
+    <p class="tip">💡 打完杯子會有油，用溫水加洗碗精自清一次（<a href="#clean">方法</a>）。</p>
+  </div>
+
+  <!-- 5 -->
+  <div class="recipe" id="r-salsa">
+    <h3>🥑 酪梨莎莎醬 Creamy Avocado Salsa <span class="src o">原廠</span></h3>
+    <div class="facts">
+      <div><b>份量</b>約 1.5 杯（360 ml）</div>
+      <div><b>準備</b>5 分鐘</div>
+      <div><b>攪打</b><span class="cyc">×2</span></div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>萊姆汁 2 大匙 → 牛奶 1/4 杯（60 ml）→ 鹽 1 小匙 → 黑胡椒 1 小匙 → 墨西哥辣椒 1/2 根（去籽切丁）→ 香菜 1/4 杯（葉和梗）→ 酸奶油 1/4 杯 → 美乃滋 1/4 杯 → 酪梨 1 顆（去皮去籽切丁）</b>。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒 → 跑完<b>再按 1 次</b> → 關機。</li>
+      <li>關機後轉開蓋子，用湯匙舀出來，配玉米片吃。</li>
+    </ol>
+    <p class="tip">💡 很濃稠，容易卡刀：卡住時關機，用長湯匙撥一下再打；或倒過來打。墨西哥辣椒可以換成 1/2 根青辣椒，酸奶油可以換成無糖優格。</p>
+  </div>
+
+  <!-- 6 -->
+  <div class="recipe" id="r-banana-milk">
+    <h3>🍌 香蕉牛奶 <span class="src s">建議值</span></h3>
+    <div class="facts">
+      <div><b>份量</b>約 350 ml（1 人）</div>
+      <div><b>攪打</b><span class="cyc">×1</span>（加冰 ×2）</div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>鮮奶 240 ml → 香蕉 1 根（約 100 g，切 2–3 cm 段）→（可選）蜂蜜 1 小匙 →（可選）冰塊 3 顆</b>。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒；有加冰就再按 1 次 → 關機。</li>
+    </ol>
+    <p class="tip">💡 把熟透的香蕉切段冷凍起來，用 1 根冷凍香蕉取代冰塊，口感會像奶昔、也不會變淡。</p>
+  </div>
+
+  <!-- 7 -->
+  <div class="recipe" id="r-papaya-milk">
+    <h3>🧡 木瓜牛奶 <span class="src s">建議值</span></h3>
+    <div class="facts">
+      <div><b>份量</b>約 400 ml（1 人大杯）</div>
+      <div><b>攪打</b><span class="cyc">×1</span>（加冰 ×2）</div>
+    </div>
+    <ol class="steps">
+      <li>木瓜去皮去籽，切 2–3 cm 丁，約 <b>150 g（1 碗）</b>。</li>
+      <li>杯子鎖上機座，依序放：<b>鮮奶 200 ml → 木瓜丁 150 g → 砂糖或蜂蜜 1–2 小匙 → 冰塊 3–4 顆</b>（不超過 MAX 線）。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒；有冰塊就再按 1 次 → 關機。</li>
+    </ol>
+    <p class="tip">💡 <b>打好馬上喝</b>：木瓜加牛奶放久會變苦、分層。木瓜籽一定要挖乾淨。</p>
+  </div>
+
+  <!-- 8 -->
+  <div class="recipe" id="r-mango">
+    <h3>🥭 芒果牛奶冰沙 <span class="src s">建議值</span></h3>
+    <div class="facts">
+      <div><b>份量</b>約 400 ml</div>
+      <div><b>攪打</b><span class="cyc">×2</span>，中間搖一搖</div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>鮮奶 200 ml →（可選）原味優格 2 大匙 → 蜂蜜 1 小匙 → 冷凍芒果丁 1 杯（約 150 g）</b>放最上面。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒 → 拿起來搖一搖 → <b>再按 1 次</b> → 關機。</li>
+    </ol>
+    <p class="tip">💡 夏天買新鮮愛文芒果，切丁冷凍起來備用最方便。用新鮮芒果就放在牛奶後面，冰塊 3–4 顆放最上面。</p>
+  </div>
+
+  <!-- 9 -->
+  <div class="recipe" id="r-pineapple">
+    <h3>🍍 鳳梨冰沙 <span class="src s">建議值</span></h3>
+    <div class="facts">
+      <div><b>份量</b>約 400 ml</div>
+      <div><b>攪打</b><span class="cyc">×2</span></div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>冷開水或椰子水 180 ml → 新鮮鳳梨丁 1 杯（約 150 g）→ 蜂蜜 1 小匙（看甜度）→ 冰塊 1/2 杯（約 5 顆）</b>。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒 → 搖一搖 → <b>再按 1 次</b> → 關機。</li>
+    </ol>
+    <p class="tip">💡 鳳梨心纖維比較粗，可以切掉或切得更細。想要「鳳梨牛奶」就把水換成鮮奶、冰塊減到 3 顆。</p>
+  </div>
+
+  <!-- 10 -->
+  <div class="recipe" id="r-guava">
+    <h3>🍈 芭樂汁 <span class="src s">建議值</span></h3>
+    <div class="facts">
+      <div><b>份量</b>約 380 ml</div>
+      <div><b>攪打</b><span class="cyc">×2–3</span></div>
+    </div>
+    <ol class="steps">
+      <li>芭樂 1/2 顆（約 150 g）洗淨，<b>切 2 cm 小丁</b>（籽可以一起打，怕顆粒就挖掉籽囊）。</li>
+      <li>杯子鎖上機座，依序放：<b>冷開水 240 ml → 芭樂丁 → 蜂蜜 1 小匙 或 梅子粉一小撮 →（可選）冰塊 2–3 顆</b>。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒，<b>共 2–3 次</b>，每次中間搖一搖 → 關機。</li>
+    </ol>
+    <p class="tip">💡 隨行杯的轉速打不碎全部的芭樂籽，喜歡口感細滑就用濾網過濾一次。紅心芭樂打出來顏色比較漂亮。</p>
+  </div>
+
+  <!-- 11 -->
+  <div class="recipe" id="r-soy">
+    <h3>🥛 香蕉燕麥豆漿 <span class="src s">建議值</span></h3>
+    <div class="facts">
+      <div><b>份量</b>約 380 ml（早餐一杯）</div>
+      <div><b>攪打</b><span class="cyc">×2</span></div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>冷藏無糖豆漿 240 ml → 香蕉 1 根（切段）→ 即食燕麥片 2 大匙 或 黑芝麻粉 1 大匙 →（可選）冰塊 2 顆</b>。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒 → <b>再按 1 次</b>讓燕麥打細 → 關機。</li>
+    </ol>
+    <p class="tip">⚠ <b>只能用冷的或室溫的豆漿</b>，早餐店的熱豆漿不能打（熱的液體會讓杯內壓力升高，可能噴出燙傷）。燕麥先泡在豆漿裡 5 分鐘再打，會更細。</p>
+  </div>
+
+  <!-- 12 -->
+  <div class="recipe" id="r-avocado-milk">
+    <h3>🥑 酪梨牛奶 <span class="src s">建議值</span></h3>
+    <div class="facts">
+      <div><b>份量</b>約 350 ml</div>
+      <div><b>攪打</b><span class="cyc">×1–2</span></div>
+    </div>
+    <ol class="steps">
+      <li>杯子鎖上機座，依序放：<b>鮮奶 240 ml → 熟酪梨 1/2 顆（約 80 g，挖成小塊）→ 蜂蜜或煉乳 1 大匙 → 冰塊 3 顆</b>。</li>
+      <li>鎖蓋 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打 30 秒；太濃就補 30–50 ml 鮮奶再按 1 次 → 關機。</li>
+    </ol>
+    <p class="tip">💡 酪梨很濃稠，液體一定要到 MIN 線以上；容易黏在杯壁，打完趁早清洗。</p>
+  </div>
+</section>
+
+<section id="clean">
+  <h2><span class="num">8</span>清潔保養</h2>
+  <div class="box warn"><strong>⚠ 清潔前先關機</strong>拆掉蓋子後刀片還是可能被啟動；清洗時<b>拔掉充電線</b>，手不要直接碰刀刃，用有柄的刷子刷。</div>
+  <h3>A. 每次喝完：自清（最快）</h3>
+  <ol>
+    <li>先用清水沖掉杯子裡的殘渣。</li>
+    <li>杯子鎖在機座上，加<b>溫水到 MIN 線</b>（快速指南寫 4 oz≈120 ml，FAQ 寫 MIN 線 6 oz≈180 ml）＋<b>1 小滴洗碗精</b>。</li>
+    <li>鎖上蓋子 → 開機 → 按 <kbd class="go">START/STOP</kbd> 打一次 → 倒掉 → 用清水沖乾淨。</li>
+  </ol>
+  <h3>B. 深度清潔</h3>
+  <ul>
+    <li><b>杯身、吸嘴蓋</b>：可放洗碗機<b>上層</b>，<b>不要用強力（Heavy）洗程和高溫烘乾</b>；放進去之前先從機座上拆下來。也可以用溫的肥皂水手洗。</li>
+    <li><b>機座＋刀片</b>：刀片朝上，<b>在水龍頭下沖洗</b>，用有柄的刷子刷刀片；機身外殼用濕布擦。USB-C 孔防潑水，<b>可以沖但不能泡水、不能放洗碗機</b>。</li>
+    <li>所有零件沖乾淨後<b>自然風乾</b>；USB-C 孔<b>完全乾了</b>才能充電。</li>
+  </ul>
+  <div class="table-wrap">
+  <table>
+    <tr><th>頻率</th><th>做什麼</th></tr>
+    <tr><td>每次用完</td><td>沖水＋洗碗精自清（A），不要讓果泥乾掉在刀片上</td></tr>
+    <tr><td>打完油、堅果醬、酪梨</td><td>自清後再手洗蓋子的吸嘴和螺紋</td></tr>
+    <tr><td>每週</td><td>杯身、吸嘴蓋放洗碗機上層，或拆開吸嘴仔細刷洗</td></tr>
+    <tr><td>每次使用前</td><td>檢查刀片有沒有彎曲、缺損；有問題就聯絡 SharkNinja 換新，<b>不要自己磨刀</b></td></tr>
+  </table>
+  </div>
+  <ul>
+    <li>打完的飲料或還沒打的食材<b>不要長時間放在杯子裡</b>（尤其是鎖在機座上的時候）。</li>
+    <li>收納：直立放，杯子鎖在機座上，上面不要壓東西。</li>
+  </ul>
+</section>
+
+<section id="trouble">
+  <h2><span class="num">9</span>疑難排解與燈號意思</h2>
+  <h3>LED 燈號總表</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>燈號</th><th>意思</th><th>怎麼處理</th></tr>
+    <tr><td><span class="led l-purple"></span>紫色恆亮</td><td>就緒，杯子已正確鎖上</td><td>可以按 START/STOP</td></tr>
+    <tr><td><span class="led l-purple"></span>紫色順時針繞圈</td><td>30 秒攪打中</td><td>正常。30 秒內就停 → 液體不夠，補液體</td></tr>
+    <tr><td><span class="led l-white blink"></span>白色閃爍</td><td>杯子和機座沒對齊</td><td>重新順時針鎖緊，對齊背面兩個箭頭，直到變紫燈</td></tr>
+    <tr><td><span class="led l-orange blink"></span>橘色閃爍（約 5 秒）</td><td>刀片被卡住</td><td>①確認沒超過 MAX 線、液體有蓋過刀片 ②搖一搖 ③倒過來按 START/STOP 啟動再轉正 ④關機，用長湯匙撥開卡住的食材，再開機重打</td></tr>
+    <tr><td><span class="led l-orange"></span>橘色順時針繞圈</td><td>馬達過熱，冷卻保護</td><td>關機，放在室溫 <b>15 分鐘</b>再用</td></tr>
+    <tr><td><span class="led l-yellow"></span>黃色恆亮</td><td>電量低</td><td>盡快充電</td></tr>
+    <tr><td><span class="led l-red"></span>紅色恆亮</td><td>需要充電</td><td>用 USB-C 線＋5V 3A 充電頭充電，約 2 小時充飽</td></tr>
+    <tr><td><span class="led l-green blink"></span>閃爍（充電中）</td><td>充電中</td><td>正常</td></tr>
+    <tr><td><span class="led l-green"></span>綠色恆亮</td><td>充飽了</td><td>可以拔掉</td></tr>
+    <tr><td><span class="led l-red blink"></span><span class="led l-blue blink"></span>紅藍交替閃</td><td>充電頭異常</td><td>拔掉，換成 5V 3A 的充電頭</td></tr>
+    <tr><td><span class="led l-white blink"></span><span class="led l-red blink"></span>充電時白紅交替閃</td><td>充電故障</td><td>聯絡客服</td></tr>
+    <tr><td><span class="led l-red blink"></span>攪打時左下＋右上紅燈閃</td><td>機器故障</td><td>停止使用，聯絡客服</td></tr>
+  </table>
+  </div>
+  <p class="muted">燈號依英國版 Owner's Guide（BC151UK）＋原廠快速指南（BC100 系列）＋美國官網 FAQ 整理；充電中閃燈的顏色原廠沒寫，影片看到是綠色。</p>
+  <h3>常見狀況</h3>
+  <div class="table-wrap">
+  <table>
+    <tr><th>狀況</th><th>處理</th></tr>
+    <tr><td>按 START/STOP 沒反應</td><td>先確認有開機（按住 ⏻ 到燈亮）；是紫燈才可以打。白閃＝重鎖杯子；紅燈＝充電。開機後等幾秒再按。</td></tr>
+    <tr><td>關不了機</td><td>電源鍵要<b>按住</b>，不是點一下。</td></tr>
+    <tr><td>打不均勻、食材卡在上面</td><td>照順序重裝：液體到 MIN 線 → 新鮮蔬果 → 葉菜 → 粉／醬 → 冰或冷凍料。補液體、邊打邊搖，或倒過來打。</td></tr>
+    <tr><td>打不到 30 秒就自己停了</td><td>液體太少或太濃 → 補液體再打。</td></tr>
+    <tr><td>吸嘴蓋很難鎖</td><td>整台放在平的桌面上，蓋子平放，螺紋對準後順時針轉到密封，不要斜著硬轉。</td></tr>
+    <tr><td>杯子很難鎖上機座</td><td>機座放平，杯子平放、螺紋對準，順時針轉到底；鎖好時燈會變紫色恆亮。</td></tr>
+    <tr><td>充不進電</td><td>換原廠線、5V 3A 充電頭；確認 USB-C 孔乾燥、沒有果汁殘留。充電時白紅交替閃就找客服。</td></tr>
+    <tr><td>打完會漏</td><td>蓋子沒鎖緊或密封圈沒裝好；杯子不要裝超過 MAX 線。</td></tr>
+  </table>
+  </div>
+</section>
+
+<section id="safety">
+  <h2><span class="num">10</span>安全注意事項（原廠重點）</h2>
+  <ul>
+    <li><b>刀片很利</b>：只能握著機座拿刀組；手、頭髮、衣服不要靠近杯子裡面。</li>
+    <li><b>不能打熱的、會起泡的、碳酸飲料</b>，會產生壓力，可能割傷或燙傷。</li>
+    <li>湯匙等餐具打之前<b>一定要拿出來</b>，不然杯子可能破裂。</li>
+    <li>不能空轉、不能乾打（沒加液體）、不能研磨（咖啡豆、穀物乾磨）。</li>
+    <li>不能超過 MAX 線；<b>只能蓋著吸嘴蓋</b>打。</li>
+    <li>刀還在轉的時候不要拆杯子或蓋子，等完全停下來。</li>
+    <li>沒有電源線，所以<b>喝的時候、不用的時候都要關機</b>，避免誤觸啟動。</li>
+    <li>不要繞過杯子感應的安全互鎖。</li>
+    <li>機座<b>不能泡水</b>、不能放在戶外淋雨；不要放冰箱或冷凍庫。</li>
+    <li>杯子和配件<b>不可微波</b>，也不要有急遽溫差（例如從冷凍庫拿出來直接沖熱水）。</li>
+    <li>過熱時會自動斷電：關機，等 15 分鐘冷卻。</li>
+    <li>不要讓小孩操作或當玩具；使用時不要離開。</li>
+    <li>鋰電池：不要丟進火裡、遠離迴紋針、鑰匙、硬幣等金屬；如果電池漏液，碰到就用水沖，進到眼睛要就醫。報廢時依鋰電池回收。</li>
+    <li>只能用原廠或 SharkNinja 建議的配件。</li>
+  </ul>
+</section>
+
+<section id="buy">
+  <h2><span class="num">11</span>配件與購買</h2>
+  <ul>
+    <li>美國官網（ninjakitchen.com）BC151 頁面的零件：<b>18oz 杯身</b>、16oz 杯身、<b>吸嘴蓋（含提把）</b>、<b>USB-C 充電線</b>、<b>機座刀蓋＋杯底蓋組</b>。</li>
+    <li>英國／歐洲版杯子是 530 ml（470 ml MAX），螺紋規格是否和美規通用 <span class="tbc">待確認</span>。</li>
+    <li>電池不能更換；機座或刀片壞了要找原廠。</li>
+    <li>保固：美規官網標示 1 年（台灣購買管道和保固 <span class="tbc">待確認</span>）。</li>
+  </ul>
+</section>
+
+<section id="spec">
+  <h2><span class="num">12</span>規格</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>項目</th><th>規格</th></tr>
+    <tr><td>型號</td><td>Ninja BLAST Portable Blender BC151 系列（美規 18oz 杯）；顏色字尾 <span class="tbc">待確認</span></td></tr>
+    <tr><td>杯身容量</td><td>18 oz ≈ 530 ml；MAX FILL 16 oz ≈ 470 ml；MIN LIQUID 6 oz ≈ 180 ml</td></tr>
+    <tr><td>程式</td><td>1 種：30 秒攪打模式（START/STOP 鍵）</td></tr>
+    <tr><td>電池</td><td>7.4V 鋰電池（不可拆）</td></tr>
+    <tr><td>充電</td><td>USB-C，5V 3A（輸入 5V 0.5–3A）；約 2 小時充飽</td></tr>
+    <tr><td>續航</td><td>一次充飽最多約 15 次攪打</td></tr>
+    <tr><td>尺寸</td><td>約 9 × 9 × 27.2 cm（官網 3.54 × 3.54 × 10.71 吋；FAQ 另寫 2.35 × 2.35 × 10.07 吋，<span class="tbc">以官網商品頁為準</span>）</td></tr>
+    <tr><td>重量</td><td>約 0.79 kg（1.74 lb）</td></tr>
+    <tr><td>材質</td><td>所有配件不含 BPA；刀組為不鏽鋼 BlastBlade</td></tr>
+    <tr><td>可洗碗機</td><td>杯身、吸嘴蓋（上層，不要用強力洗程、高溫烘乾）；機座不行</td></tr>
+    <tr><td>防水</td><td>USB-C 孔防潑水（可以沖、不能泡）</td></tr>
+  </table>
+  </div>
+</section>
+
+<section id="sources">
+  <h2><span class="num">13</span>資料來源</h2>
+  <ul>
+    <li><a href="https://manuals.plus/m/3cf1a6c6e55329b6755a35cc83b743541a3e703ccaae2c21c3bd5ad6b3db4b53">Ninja Blast Portable Blender BC151UK Series Owner's Guide（英規原廠說明書，manuals.plus 轉載）</a></li>
+    <li><a href="https://media.binglee.com.au/2/1/1/3/21131a000f5df962a3150433f9cc34448492728c_BC100___Quick_Start_Guide.pdf">Ninja Blast BC100 Series Quick Start Guide＋Inspiration Guide（原廠快速指南與 5 道食譜，PDF）</a></li>
+    <li><a href="https://support.ninjakitchen.com/hc/en-us/articles/8175207203996-BC100-BC150-Series-Ninja-Blast-Portable-Blender-FAQs">SharkNinja 美國官方 FAQ：BC100/BC150 Series Ninja Blast Portable Blender</a></li>
+    <li><a href="https://www.ninjakitchen.com/ninja-blast-portable-blender-black-zidBC151BK">ninjakitchen.com BC151BK 商品頁（規格：7.4V、1.74 lb、尺寸）</a></li>
+    <li><a href="https://ninjakitchen.co.uk/product/ninja-blast-cordless-portable-blender-white-bc151ukwh-zidBC151UKWH">ninjakitchen.co.uk BC151UK 商品頁（530 ml／470 ml、盒內配件）</a></li>
+    <li><a href="https://www.youtube.com/watch?v=19RCXLPyZHY">Ninja Kitchen 官方影片：Getting Started (Ninja Blast Portable Blender)</a></li>
+  </ul>
+  <p class="muted">台灣水果食譜（香蕉牛奶、木瓜牛奶、芒果、鳳梨、芭樂、豆漿、酪梨牛奶）不是原廠食譜，是依原廠的裝料順序和容量限制整理的建議值。</p>
+</section>
+
+</main>
+
+<footer>
+  依 Ninja BLAST BC151UK 原廠說明書、BC100 系列快速指南與美國官方 FAQ 整理；標「建議值」的不是原廠數值，標「待確認」的是原廠資料沒寫或不一致。整理日期 2026-12-10。
+</footer>
+
+<a href="../index.html" id="hub-back" style="position:fixed;right:14px;bottom:14px;z-index:99;background:#2f6f5e;color:#fff;padding:9px 14px;border-radius:999px;text-decoration:none;font:600 14px/1 -apple-system,'Microsoft JhengHei',sans-serif;box-shadow:0 3px 10px rgba(0,0,0,.25)">🏠 全部家電</a>
+</body>
+</html>
